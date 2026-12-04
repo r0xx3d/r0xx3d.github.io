@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-04T09:32:07.626Z",
+  "generated_at": "2026-12-04T20:29:31.289Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-139934",
+        "vendorProject": "Microsoft",
+        "product": "Azure API Management (APIM)",
+        "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+        "cwes": [
+          "CWE-863"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-80325",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+        "cwes": [
+          "CWE-732"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-80326",
+        "vendorProject": "Ping Identity",
+        "product": "PingIDM",
+        "vulnerabilityName": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+        "dateAdded": "2026-12-04",
+        "shortDescription": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-07",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+        "cwes": [
+          "CWE-281"
+        ]
+      },
       {
         "cveID": "CVE-2026-87887",
         "vendorProject": "Acronis",
@@ -196,149 +244,129 @@
         "cwes": [
           "CWE-636"
         ]
-      },
-      {
-        "cveID": "CVE-2026-133275",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-28",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-        "cwes": [
-          "CWE-434"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-133311",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Weak Authentication Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-09",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
-        "cwes": [
-          "CWE-1390"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-133303",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab XML Injection Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-28",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-        "cwes": [
-          "CWE-91"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:13:49 GMT",
+      "source": "BBC",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+    },
+    {
+      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 20:05:19 +0000",
+      "source": "Al Jazeera",
+      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US."
+    },
+    {
+      "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 19:34:49 +0000",
+      "source": "Al Jazeera",
+      "summary": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back."
+    },
+    {
+      "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 19:28:06 +0000",
+      "source": "Al Jazeera",
+      "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn."
+    },
+    {
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "pubDate": "Fri, 04 Dec 2026 19:17:46 +0000",
+      "source": "NYT World",
+      "summary": "A  small plane dropped papers over the Cuban capital, calling for the fall of the government. The pilot appeared to have also promoted plans to drop beef jerky and other items to help Cubans in the humanitarian crisis."
+    },
+    {
+      "title": "US judge says Kennedy Center can close in bump for Trump",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:53:21 +0000",
+      "source": "Al Jazeera",
+      "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness."
+    },
+    {
+      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:47:22 +0000",
+      "source": "Al Jazeera",
+      "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility."
+    },
+    {
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:34:47 GMT",
+      "source": "BBC",
+      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 18:24:10 GMT",
+      "source": "BBC",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected."
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 09:21:24 GMT",
+      "pubDate": "Fri, 04 Dec 2026 18:19:52 GMT",
       "source": "BBC",
-      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern."
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility."
     },
     {
-      "title": "Five staff killed in ‘incident’ at Russian nuclear research centre",
-      "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:54:56 +0000",
-      "source": "Al Jazeera",
-      "summary": "Emergency services say radiation levels are within normal range after incident."
-    },
-    {
-      "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
-      "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:28:11 +0000",
-      "source": "Al Jazeera",
-      "summary": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club."
-    },
-    {
-      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:22:12 +0000",
-      "source": "Al Jazeera",
-      "summary": "World's billionaires command nearly $20 trillion between them, according to annual wealth report by UBS."
-    },
-    {
-      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-      "link": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:20:17 +0000",
-      "source": "Al Jazeera",
-      "summary": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her."
-    },
-    {
-      "title": "Marseille fan charged after violence at Europa League match against Levski",
-      "link": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 08:01:18 +0000",
-      "source": "Al Jazeera",
-      "summary": "Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes."
-    },
-    {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "pubDate": "Fri, 04 Dec 2026 07:45:53 +0000",
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "pubDate": "Fri, 04 Dec 2026 17:47:34 +0000",
       "source": "NYT World",
-      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader."
+      "summary": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party."
     },
     {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
-      "source": "BBC",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
-    },
-    {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 07:12:22 GMT",
-      "source": "BBC",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
-    },
-    {
-      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
-      "pubDate": "Fri, 04 Dec 2026 05:01:15 +0000",
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "pubDate": "Fri, 04 Dec 2026 17:28:55 +0000",
       "source": "NYT World",
-      "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government."
+      "summary": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed."
     },
     {
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-      "pubDate": "Fri, 04 Dec 2026 05:01:07 +0000",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "pubDate": "Fri, 04 Dec 2026 16:33:03 +0000",
       "source": "NYT World",
-      "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors."
+      "summary": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
     },
     {
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
+      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
+      "pubDate": "Fri, 04 Dec 2026 13:18:15 +0000",
+      "source": "The Intercept",
+      "summary": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests.\nThe post What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans? appeared first on The Inte"
+    },
+    {
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "pubDate": "Fri, 04 Dec 2026 11:19:33 +0000",
+      "source": "NYT World",
+      "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway."
+    },
+    {
+      "title": "Socialist Down: Spanish Elections and the Global Far Right",
+      "link": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "source": "The Intercept",
+      "summary": "With Spanish Prime Minister Pedro Sánchez’s loss, is social democracy waning? Major upcoming EU elections will tell.\nThe post Socialist Down: Spanish Elections and the Global Far Right appeared first on The Intercept."
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "pubDate": "Fri, 04 Dec 2026 04:38:48 GMT",
       "source": "BBC",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
-    },
-    {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 04:22:31 GMT",
-      "source": "BBC",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death."
     },
     {
       "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
@@ -355,39 +383,11 @@
       "summary": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?”\nThe post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared first on The Intercept."
     },
     {
-      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-      "pubDate": "Thu, 03 Dec 2026 20:21:11 +0000",
-      "source": "NYT World",
-      "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors."
-    },
-    {
-      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "pubDate": "Thu, 03 Dec 2026 13:48:13 +0000",
-      "source": "NYT World",
-      "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses."
-    },
-    {
       "title": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
       "link": "https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/",
       "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
       "source": "The Intercept",
       "summary": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so.\nThe post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It appeared first on The Intercept."
-    },
-    {
-      "title": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
-      "link": "https://theintercept.com/2026/12/03/trump-fort-hood-nidal-hasan-execution-stay/",
-      "pubDate": "Thu, 03 Dec 2026 05:41:48 +0000",
-      "source": "The Intercept",
-      "summary": "Despite an order allowing the Fort Hood shooter to challenge his case in federal court, the Trump administration plans to execute him on Saturday.\nThe post Trump Is on the Verge of Executing Nidal Hasan by Firing Squad appeared first on The Intercept"
-    },
-    {
-      "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
-      "link": "https://theintercept.com/2026/12/02/israel-gaza-myanmar-rohingya-genocide/",
-      "pubDate": "Wed, 02 Dec 2026 20:01:48 +0000",
-      "source": "The Intercept",
-      "summary": "Pro-Israel writers worry the Myanmar ruling sets a risky precedent for potential accountability over Gaza, “given the genocide libel about Israel.”\nThe post Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked. appeared first on The I"
     },
     {
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -427,6 +427,20 @@
   ],
   "syndication": [
     {
+      "title": "Pluralistic: Regulating, fast and slow (04 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/04/quick-fixes/",
+      "pubDate": "Fri, 04 Dec 2026 13:05:24 +0000",
+      "author": "Pluralistic",
+      "content": "Today's links Regulating, fast and slow: How competition and enforcement make each other stronger. Hey look at this: Delights to delectate. Object permanence: Bruce Sterling on cryptography; Canada's secret police loves torture; Swiss government loves file-sharing; What's a \"counterfeit electronic?\""
+    },
+    {
+      "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+      "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+      "pubDate": "2026-12-04T12:02:30.000Z",
+      "author": "Schneier on Security",
+      "content": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting:\nMore details from the dev:\n“SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within "
+    },
+    {
       "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
       "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "pubDate": "2026-12-03T12:25:37.000Z",
@@ -455,25 +469,11 @@
       "content": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile"
     },
     {
-      "title": "Location Detection Using Quantum Mechanics",
-      "link": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
-      "pubDate": "2026-12-02T12:04:37.000Z",
-      "author": "Schneier on Security",
-      "content": "Totally impractical, but interesting:\nHere’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a phishing scam. You and a trusted second party are the “verifiers,” whereas whoever made the cal"
-    },
-    {
       "title": "Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)",
       "link": "https://pluralistic.net/2026/12/02/too-busy-writing/",
       "pubDate": "Wed, 02 Dec 2026 10:23:46 +0000",
       "author": "Pluralistic",
       "content": "Today's links Every book I reviewed in 2026: A shorter list than usual, to my lasting regret. Hey look at this: Delights to delectate. Object permanence: Time Cube; Steve Albini v RIAA; V&A drops reproduction fees; Egyptian port workers refuse to handle tear-gas; Little Printer; Bandwidth hogs aren'"
-    },
-    {
-      "title": "Pluralistic: Personal computing (30 Nov 2026)",
-      "link": "https://pluralistic.net/2026/11/30/rainbows-end/",
-      "pubDate": "Mon, 30 Nov 2026 12:19:31 +0000",
-      "author": "Pluralistic",
-      "content": "Today's links Personal computing: Vibe coding fixes all the things, but where will the FLOSS developers come from? Hey look at this: Delights to delectate. Object permanence: Obama's bailout records; Taxes v billionaires; Elvis Costello: \"Steal my record\"; Burzynski v critics; People such at compute"
     },
     {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -491,6 +491,78 @@
     }
   ],
   "syndicate_journal": [
+    {
+      "title": "Super El Niño’s Monstrous Kelvin Waves Roil the Pacific in NASA Satellite Images",
+      "link": "https://nautil.us/super-el-ninos-monstrous-kelvin-waves-roil-the-pacific-in-nasa-satellite-images-1287357/",
+      "summary": "The deep pulses hug the coastlines, threatening flooding\nThe post Super El Niño’s Monstrous Kelvin Waves Roil the Pacific in NASA Satellite Images appeared first on Nautilus.",
+      "pubDate": "Fri, 04 Dec 2026 20:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Anti-Billionaire Rhetoric Isn’t Enough",
+      "link": "https://jacobin.com/2026/12/democrats-midterms-progressive-economic-policy",
+      "summary": "In the 2026 midterms, Democrats became, at least rhetorically, the party of , and the populist turn reached deep into the party’s moderate wing. New Hampshire’s Chris Pappas, one of the most economically moderate Senate nominees in the field,  to “stand up to Donald Trump and people that have rigged",
+      "pubDate": "2026-12-04T19:51:05.282Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "When Smells Cross Language Barriers",
+      "link": "https://nautil.us/when-smells-cross-language-barriers-1287361/",
+      "summary": "Across cultures, our words for scents share common features\nThe post When Smells Cross Language Barriers appeared first on Nautilus.",
+      "pubDate": "Fri, 04 Dec 2026 19:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Scott Colom and Mississippi’s Radical Black Past",
+      "link": "https://jacobin.com/2026/12/colom-mississippi-civil-rights-black-belt",
+      "summary": "Scott Colom’s victory in the Mississippi Senate race remains, nearly a month later, shocking. That a Democrat — nevermind a black Democrat — won a Senate seat from the Magnolia State has pushed many to reconsider previous assumptions about the Southern United States and the current power of black vo",
+      "pubDate": "2026-12-04T17:07:53.844Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "Hundreds of Black Holes Are Revealing Secrets of the Universe",
+      "link": "https://nautil.us/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-1287351/",
+      "summary": "The answers to the biggest questions about black holes may finally be answered\nThe post Hundreds of Black Holes Are Revealing Secrets of the Universe appeared first on Nautilus.",
+      "pubDate": "Fri, 04 Dec 2026 17:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "The New Congress Can End Campus Attacks on Palestine Activism",
+      "link": "https://jacobin.com/2026/12/congress-palestine-universities-civil-liberties",
+      "summary": "With last month’s resignation announcement of top Justice Department (DOJ) civil rights official Harmeet Dhillon, broader congressional shifts, and the increased number of Democratic governors (from twenty-four to thirty,  of governorships for the first time in sixteen years), Democrats have major o",
+      "pubDate": "2026-12-04T15:57:50.495Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.            \nThe post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
+      "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
+      "domain": "science",
+      "source": "Quanta"
+    },
+    {
+      "title": "How to Evaluate Online Sources with Lateral Reading",
+      "link": "https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/",
+      "summary": "Build information literacy skills by investigating the credibility of authors and their claims.\nThe post How to Evaluate Online Sources with Lateral Reading appeared first on JSTOR Daily.",
+      "pubDate": "Fri, 04 Dec 2026 14:32:00 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
+    },
+    {
+      "title": "When I vanished",
+      "link": "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+      "summary": "A seizure dissolved my sense of self, yet awareness remained. Years later, a philosopher helped me understand what I had glimpsed\n- by Webb Wright\nRead on Aeon",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 GMT",
+      "domain": "philosophy",
+      "source": "Aeon"
+    },
     {
       "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
       "link": "https://arxiv.org/abs/2612.04372",
@@ -516,60 +588,12 @@
       "source": "arXiv: cs.AI"
     },
     {
-      "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
-      "link": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
-      "summary": "Just how great was he?\nThe post Mathematicians Take on the Siege Warfare Strategies of Alexander the Great appeared first on Nautilus.",
-      "pubDate": "Fri, 04 Dec 2026 00:30:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Can “Beginner’s Mind” Help AI with Creativity?",
-      "link": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
-      "summary": "Less data may be more when it comes to certain kinds of AI problem solving\nThe post Can “Beginner’s Mind” Help AI with Creativity? appeared first on Nautilus.",
-      "pubDate": "Thu, 03 Dec 2026 22:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "The Molecular Secrets of the Water Bear’s Remarkable Resilience",
-      "link": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313/",
-      "summary": "How tardigrades survive drying out\nThe post The Molecular Secrets of the Water Bear’s Remarkable Resilience appeared first on Nautilus.",
-      "pubDate": "Thu, 03 Dec 2026 21:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Is Turkey’s Labor Movement Rising Again?",
-      "link": "https://jacobin.com/2026/12/turkey-labor-movement-class-struggle",
-      "summary": "Two gatherings a week apart are sharpening the question of whether Turkey’s labor movement is at a turning point. The mobilization for the November 29  in Istanbul’s Kartal district, called by fourteen unions affiliated with the Confederation of Progressive Trade Unions of Turkey (DİSK) alongside so",
-      "pubDate": "2026-12-03T17:15:21.131Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "The Iran War Could End — If Democrats Choose to End It",
-      "link": "https://jacobin.com/2026/12/iran-war-trump-democrats-shutdown",
-      "summary": "While the contests for House speaker and Senate majority leader have nearly monopolized attention the past month, the most important fight of the year in Congress is the one happening over the next week: the effort to defund the Iran War.\nThough some mainstream news coverage has misleadingly framed ",
-      "pubDate": "2026-12-03T17:03:59.210Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "Cyclic Attractors, Semantic Collapse, or … ?",
       "link": "https://languagelog.ldc.upenn.edu/nll/?p=74714&utm_source=rss&utm_medium=rss&utm_campaign=cyclic-attractors-semantic-collapse-or",
       "summary": "Following up on \"Cyclic linguistic attractors?\", 4/2/2026, there's now a conference-proceedings paper (Jiarui Li & Mark Liberman, \"Cyclic Attractors in Iterated LLM-Based Symbolic Music Style Transfer\", ISMIR 2026): ABSTRACT: Large Language Models (LLMs) are increasingly employed as zero-shot tools ",
       "pubDate": "Thu, 03 Dec 2026 15:53:49 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "Adolph Reed on the Class Politics of Black Leadership",
-      "link": "https://jacobin.com/2026/12/civil-rights-class-confronting-capitalism",
-      "summary": "The victories of the civil rights movement fundamentally changed black political involvement in the United States for the better. But since then, a stratum of professionals and elites have come to dominate what black politics means and who it represents.\nOn this latest episode of the  podcast , Vive",
-      "pubDate": "2026-12-03T15:51:35.218Z",
-      "domain": "politics",
-      "source": "Jacobin"
     },
     {
       "title": "The Curious World of Winter Holidays",
@@ -612,28 +636,12 @@
       "source": "JSTOR Daily"
     },
     {
-      "title": "Gold man",
-      "link": "https://aeon.co/videos/staying-gold-is-a-blessing-and-a-burden-for-a-local-celebrity-in-india",
-      "summary": "A few days in the life of the ‘Gold Man of Bihar’ make for a satirical look at our fascination with opulence and status\n- by Aeon Video\nWatch on Aeon",
-      "pubDate": "Wed, 02 Dec 2026 11:01:00 GMT",
-      "domain": "philosophy",
-      "source": "Aeon"
-    },
-    {
       "title": "Word boundary jokes",
       "link": "https://languagelog.ldc.upenn.edu/nll/?p=74705&utm_source=rss&utm_medium=rss&utm_campaign=word-boundary-jokes",
       "summary": "There have been two recent SMBC strips whose humor depends on word-boundary ambiguity, starting with this one: Mouseover Title: \"Sorry.\" And the After Comic: More recently, this one: Mouseover Title: \"What did you think we were crazy? No self? Jesus.\" The After Comic:",
       "pubDate": "Tue, 01 Dec 2026 18:22:36 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "Making Fashion for the Soviet Citizen",
-      "link": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/",
-      "summary": "Once dismissed as a bourgeois indulgence, clothing design became a tool for shaping socialist society in the USSR.\nThe post Making Fashion for the Soviet Citizen appeared first on JSTOR Daily.",
-      "pubDate": "Tue, 01 Dec 2026 14:41:49 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
     },
     {
       "title": "The Launch of Our End-of-Year Fundraiser!\n",
@@ -658,14 +666,6 @@
       "pubDate": "Mon, 30 Nov 2026 14:31:34 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-      "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-      "summary": "Scientists are inventing new ways to search for the missing mass of the universe.            \nThe post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-      "pubDate": "Wed, 25 Nov 2026 14:00:49 +0000",
-      "domain": "science",
-      "source": "Quanta"
     },
     {
       "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854\n",
@@ -758,64 +758,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "headline": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
       "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
-      "splice": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home meanwhile there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
-      "seed": 20261213
+      "splice": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions while there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "seed": 20261224
     },
     {
-      "headline": "Marseille fan charged after violence at Europa League match against Levski",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "Marseille fan charged after violence at Europa League match against Levski as if in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261214
+      "headline": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "Why is Jared Kushner suing over a book about his Middle East dealings? within which simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261225
     },
     {
-      "headline": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-      "fragment": "The technocrat is the natural friend of the dictator—computers and dictatorship.",
-      "splice": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns underneath the technocrat is the natural friend of the dictator—computers and dictatorship.",
-      "seed": 20261215
+      "headline": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "fragment": "It is the real, and not the map, whose vestiges persist here and there in the deserts that are no longer those of the Empire, but ours. The desert of the real itself.",
+      "splice": "Decoding the NSA’s Cryptic Cryptography Press Release despite it is the real, and not the map, whose vestiges persist here and there in the deserts that are no longer those of the Empire, but ours. The desert of the real itself.",
+      "seed": 20261226
     },
     {
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "headline": "Israel Says It Killed Armed Militants in Southern Syria",
+      "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "splice": "Israel Says It Killed Armed Militants in Southern Syria the system notes that there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "seed": 20261227
+    },
+    {
+      "headline": "Five killed in explosion at Russian nuclear centre, officials say",
       "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge insofar as art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "seed": 20261216
+      "splice": "Five killed in explosion at Russian nuclear centre, officials say in the void where art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261228
     },
     {
-      "headline": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked. despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261217
+      "headline": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "fragment": "It is worth recalling that what is currently called realistic was itself once 'impossible': the slew of privatizations that took place since the 1980s would have been unthinkable only a decade earlier.",
+      "splice": "Russia's claims of Burnham-Macron call 'a new low', say UK and France meanwhile it is worth recalling that what is currently called realistic was itself once 'impossible': the slew of privatizations that took place since the 1980s would have been unthinkable only a decade earlier.",
+      "seed": 20261229
     },
     {
-      "headline": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
       "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
-      "splice": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back. in the void where the revolutionary lives in the gap which separates technical progress from social totality.",
-      "seed": 20261218
+      "splice": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans? consequently the revolutionary lives in the gap which separates technical progress from social totality.",
+      "seed": 20261230
     },
     {
-      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261219
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
+      "fragment": "To dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
+      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  therefore to dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
+      "seed": 20261231
     },
     {
-      "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261220
+      "headline": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
+      "splice": "Pakistani female squash star: ‘Turn your deafness into a strength’ despite we live in a world where there is more and more information, and less and less meaning.",
+      "seed": 20261232
     },
     {
-      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
-      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "splice": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "seed": 20261221
-    },
-    {
-      "headline": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One. because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261222
+      "headline": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
+      "splice": "What is Sarov, and why is it central to Russia’s nuclear weapons programme? despite it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
+      "seed": 20261233
     }
   ]
 }
