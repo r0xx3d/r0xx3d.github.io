@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-03T17:04:52.666Z",
+  "generated_at": "2026-12-04T09:32:07.626Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-87887",
+        "vendorProject": "Acronis",
+        "product": "Acronis Backup",
+        "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-12-03",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-17",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+        "cwes": [
+          "CWE-863"
+        ]
+      },
       {
         "cveID": "CVE-2026-125160",
         "vendorProject": "TYPO3",
@@ -228,122 +244,127 @@
         "cwes": [
           "CWE-91"
         ]
-      },
-      {
-        "cveID": "CVE-2026-133323",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-28",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-        "cwes": [
-          "CWE-78"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 16:49:43 GMT",
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 09:21:24 GMT",
       "source": "BBC",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern."
     },
     {
-      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "pubDate": "Thu, 03 Dec 2026 16:48:54 +0000",
+      "title": "Five staff killed in ‘incident’ at Russian nuclear research centre",
+      "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 08:54:56 +0000",
+      "source": "Al Jazeera",
+      "summary": "Emergency services say radiation levels are within normal range after incident."
+    },
+    {
+      "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
+      "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 08:28:11 +0000",
+      "source": "Al Jazeera",
+      "summary": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club."
+    },
+    {
+      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 08:22:12 +0000",
+      "source": "Al Jazeera",
+      "summary": "World's billionaires command nearly $20 trillion between them, according to annual wealth report by UBS."
+    },
+    {
+      "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+      "link": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 08:20:17 +0000",
+      "source": "Al Jazeera",
+      "summary": "Prosecutors say the model was embroiled in a financial dispute with the trio before they killed and dismembered her."
+    },
+    {
+      "title": "Marseille fan charged after violence at Europa League match against Levski",
+      "link": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 08:01:18 +0000",
+      "source": "Al Jazeera",
+      "summary": "Marseille's UEFA Europa League match against Levski Sofia was the focus of attention after allegations of Nazi salutes."
+    },
+    {
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "pubDate": "Fri, 04 Dec 2026 07:45:53 +0000",
       "source": "NYT World",
-      "summary": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen."
+      "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader."
     },
     {
-      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-      "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 16:46:35 GMT",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
       "source": "BBC",
-      "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
+      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns."
     },
     {
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 16:18:50 +0000",
-      "source": "Al Jazeera",
-      "summary": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive."
-    },
-    {
-      "title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-      "link": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 16:14:19 +0000",
-      "source": "Al Jazeera",
-      "summary": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking."
-    },
-    {
-      "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
-      "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:53:12 +0000",
-      "source": "Al Jazeera",
-      "summary": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles."
-    },
-    {
-      "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-      "pubDate": "Thu, 03 Dec 2026 15:51:24 +0000",
-      "source": "NYT World",
-      "summary": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track."
-    },
-    {
-      "title": "Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth",
-      "link": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:42:21 +0000",
-      "source": "Al Jazeera",
-      "summary": "US president says report is ‘false and completely without merit’ as Pentagon chief faces mounting scrutiny."
-    },
-    {
-      "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
-      "link": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-      "pubDate": "Thu, 03 Dec 2026 15:37:40 +0000",
-      "source": "NYT World",
-      "summary": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests."
-    },
-    {
-      "title": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-      "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:35:08 +0000",
-      "source": "Al Jazeera",
-      "summary": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai."
-    },
-    {
-      "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-      "link": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-      "pubDate": "Thu, 03 Dec 2026 15:18:17 +0000",
-      "source": "NYT World",
-      "summary": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago."
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:12:22 GMT",
       "source": "BBC",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA."
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer."
     },
     {
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 13:51:18 GMT",
+      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+      "pubDate": "Fri, 04 Dec 2026 05:01:15 +0000",
+      "source": "NYT World",
+      "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government."
+    },
+    {
+      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "pubDate": "Fri, 04 Dec 2026 05:01:07 +0000",
+      "source": "NYT World",
+      "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors."
+    },
+    {
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 04:38:48 GMT",
       "source": "BBC",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join."
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death."
+    },
+    {
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 04:22:31 GMT",
+      "source": "BBC",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+    },
+    {
+      "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
+      "link": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+      "pubDate": "Fri, 04 Dec 2026 00:59:57 +0000",
+      "source": "The Intercept",
+      "summary": "With language so opaque it sparked a panic, the NSA urged system engineers to update old cryptographic protocols.\nThe post Decoding the NSA’s Cryptic Cryptography Press Release appeared first on The Intercept."
+    },
+    {
+      "title": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
+      "link": "https://theintercept.com/2026/12/03/trump-eeoc-zandi-women-iud-ivf-abortion/",
+      "pubDate": "Thu, 03 Dec 2026 21:57:33 +0000",
+      "source": "The Intercept",
+      "summary": "“So we have to confirm you without knowing anything about your personal opinions on cases that involve many, many women in this country?”\nThe post Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF appeared first on The Intercept."
+    },
+    {
+      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+      "pubDate": "Thu, 03 Dec 2026 20:21:11 +0000",
+      "source": "NYT World",
+      "summary": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors."
     },
     {
       "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
       "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "pubDate": "Thu, 03 Dec 2026 13:48:12 +0000",
+      "pubDate": "Thu, 03 Dec 2026 13:48:13 +0000",
       "source": "NYT World",
       "summary": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses."
     },
@@ -353,13 +374,6 @@
       "pubDate": "Thu, 03 Dec 2026 11:00:00 +0000",
       "source": "The Intercept",
       "summary": "Democratic voters have made clear they want the war to end now, but their leaders refuse to use their most powerful tool to do so.\nThe post Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It appeared first on The Intercept."
-    },
-    {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 03 Dec 2026 09:49:12 GMT",
-      "source": "BBC",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says."
     },
     {
       "title": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
@@ -374,20 +388,6 @@
       "pubDate": "Wed, 02 Dec 2026 20:01:48 +0000",
       "source": "The Intercept",
       "summary": "Pro-Israel writers worry the Myanmar ruling sets a risky precedent for potential accountability over Gaza, “given the genocide libel about Israel.”\nThe post Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked. appeared first on The I"
-    },
-    {
-      "title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
-      "link": "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
-      "pubDate": "Wed, 02 Dec 2026 13:29:38 +0000",
-      "source": "The Intercept",
-      "summary": "After halting joint operations with Ecuador, the U.S. still wants to upgrade facilities for “ghost” planes favored by Special Ops.\nThe post U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations appeared first on The Intercept."
-    },
-    {
-      "title": "Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Free Speech Grounds",
-      "link": "https://theintercept.com/2026/12/01/protest-buffer-zone-settlements-israel-palestine/",
-      "pubDate": "Tue, 01 Dec 2026 22:08:07 +0000",
-      "source": "The Intercept",
-      "summary": "Critics say the bill was targeted at demonstrations against Israeli settlements, but opposition from abortion rights groups may ultimately doom it.\nThe post Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Fre"
     },
     {
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -492,12 +492,68 @@
   ],
   "syndicate_journal": [
     {
-      "title": "This “Forgotten Organ” Plays a Key Role in Ovarian Development",
-      "link": "https://nautil.us/this-forgotten-organ-plays-a-key-role-in-ovarian-development-1287295/",
-      "summary": "Meet rete ovarii\nThe post This “Forgotten Organ” Plays a Key Role in Ovarian Development appeared first on Nautilus.",
-      "pubDate": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "link": "https://arxiv.org/abs/2612.04372",
+      "summary": "arXiv:2612.04372v1 Announce Type: new \nAbstract: Science is cumulative. The abundant results now generated by AI agents are therefore useful for the advancement of science only if they compress knowledge effectively enough to be reused in later work. Shared libraries of formal mathematics now allow ",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
+    },
+    {
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "link": "https://arxiv.org/abs/2612.04420",
+      "summary": "arXiv:2612.04420v1 Announce Type: new \nAbstract: AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are s",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
+    },
+    {
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "link": "https://arxiv.org/abs/2612.04441",
+      "summary": "arXiv:2612.04441v1 Announce Type: new \nAbstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resour",
+      "pubDate": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
+    },
+    {
+      "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+      "link": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
+      "summary": "Just how great was he?\nThe post Mathematicians Take on the Siege Warfare Strategies of Alexander the Great appeared first on Nautilus.",
+      "pubDate": "Fri, 04 Dec 2026 00:30:00 +0000",
       "domain": "science",
       "source": "Nautilus"
+    },
+    {
+      "title": "Can “Beginner’s Mind” Help AI with Creativity?",
+      "link": "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316/",
+      "summary": "Less data may be more when it comes to certain kinds of AI problem solving\nThe post Can “Beginner’s Mind” Help AI with Creativity? appeared first on Nautilus.",
+      "pubDate": "Thu, 03 Dec 2026 22:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "The Molecular Secrets of the Water Bear’s Remarkable Resilience",
+      "link": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313/",
+      "summary": "How tardigrades survive drying out\nThe post The Molecular Secrets of the Water Bear’s Remarkable Resilience appeared first on Nautilus.",
+      "pubDate": "Thu, 03 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Is Turkey’s Labor Movement Rising Again?",
+      "link": "https://jacobin.com/2026/12/turkey-labor-movement-class-struggle",
+      "summary": "Two gatherings a week apart are sharpening the question of whether Turkey’s labor movement is at a turning point. The mobilization for the November 29  in Istanbul’s Kartal district, called by fourteen unions affiliated with the Confederation of Progressive Trade Unions of Turkey (DİSK) alongside so",
+      "pubDate": "2026-12-03T17:15:21.131Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "The Iran War Could End — If Democrats Choose to End It",
+      "link": "https://jacobin.com/2026/12/iran-war-trump-democrats-shutdown",
+      "summary": "While the contests for House speaker and Senate majority leader have nearly monopolized attention the past month, the most important fight of the year in Congress is the one happening over the next week: the effort to defund the Iran War.\nThough some mainstream news coverage has misleadingly framed ",
+      "pubDate": "2026-12-03T17:03:59.210Z",
+      "domain": "politics",
+      "source": "Jacobin"
     },
     {
       "title": "Cyclic Attractors, Semantic Collapse, or … ?",
@@ -516,36 +572,12 @@
       "source": "Jacobin"
     },
     {
-      "title": "New Species of Clam Found in the Gullet of an Urchin",
-      "link": "https://nautil.us/new-species-of-clam-found-in-the-gullet-of-an-urchin-1287298/",
-      "summary": "This “throat inhabitant” is one of the few known bivalve species that live inside their hosts \nThe post New Species of Clam Found in the Gullet of an Urchin appeared first on Nautilus.",
-      "pubDate": "Thu, 03 Dec 2026 15:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Socialists in Congress Can Lead the Fight for Democracy",
-      "link": "https://jacobin.com/2026/12/dsa-congress-democratic-reform-constitution",
-      "summary": "After the midterms, the United States finds itself in a strange predicament. Voters delivered a massive rebuke to Donald Trump and Trumpism in the elections, giving Democrats both chambers of Congress and a majority of state governorships. The Democrats would have won  House seats — perhaps even a v",
-      "pubDate": "2026-12-03T14:48:11.287Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "The Curious World of Winter Holidays",
       "link": "https://daily.jstor.org/editors-picks-winter-holidays/",
       "summary": "Get into the festive spirit with a collection of stories that offer fresh perspectives on familiar traditions.\nThe post The Curious World of Winter Holidays appeared first on JSTOR Daily.",
       "pubDate": "Thu, 03 Dec 2026 14:45:00 +0000",
       "domain": "history",
       "source": "JSTOR Daily"
-    },
-    {
-      "title": "Marine Le Pen’s Cross-Class Appeal Has Its Limits",
-      "link": "https://jacobin.com/2026/12/le-pen-far-right-race-class-electorate",
-      "summary": "Marine Le Pen is heading into France’s presidential elections next spring in an unquestionably strong position. Credited with around one-third of the vote in most opinion polls for the April 18, 2027, first round, her far-right Rassemblement National (RN) party has eclipsed France’s traditional cons",
-      "pubDate": "2026-12-03T13:47:22.098Z",
-      "domain": "politics",
-      "source": "Jacobin"
     },
     {
       "title": "A people’s history of cement",
@@ -562,14 +594,6 @@
       "pubDate": "Thu, 03 Dec 2026 11:00:00 GMT",
       "domain": "philosophy",
       "source": "Aeon"
-    },
-    {
-      "title": "Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines?",
-      "link": "https://nautil.us/can-physics-help-you-avoid-getting-sick-from-long-holiday-shopping-lines-1287290/",
-      "summary": "Just when you thought standing in lines couldn’t get worse\nThe post Can Physics Help You Avoid Getting Sick From Long Holiday Shopping Lines? appeared first on Nautilus.",
-      "pubDate": "Wed, 02 Dec 2026 22:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
@@ -708,25 +732,25 @@
       "source": "Sapiens"
     },
     {
-      "title": "Navigating the double-edged sword of generative AI: techno-efficacy, techno-stress, and cognitive crafting in university teachers’ professional development",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1945994",
-      "summary": "The rapid integration of Generative Artificial Intelligence (GAI) presents profound challenges to the Continuing Professional Development (CPD) of university educators. Grounded in the Sense-Think-Act (STA) paradigm, this study investigates the psychological and cognitive mechanisms underlying teach",
+      "title": "A PERMA-informed gratitude writing intervention in early adolescence: an active-control quasi-experimental study",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1975459",
+      "summary": "IntroductionGratitude-based positive psychology interventions have received increasing attention as potential approaches for promoting adolescent psychological resources, yet controlled evidence regarding their specific effects beyond nonspecific participation remains limited.MethodsThis active-cont",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Bridging social support and psychological detachment in critical care nursing: work engagement as a key moderator",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1949030",
-      "summary": "BackgroundCritical care nurses are frequently exposed to demanding work environments that may hinder psychological recovery. This study examined the relationship between social support and psychological detachment and investigated the moderating role of work engagement among critical care nurses in ",
+      "title": "Enjoyment during basketball small-sided games and accompanying perceived exertion: a systematic review of controlled comparisons",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2054846",
+      "summary": "ObjectiveTo examine choosing basketball small-sided games (SSGs) over other activities and modifying their constraints, prioritizing enjoyment.MethodsThis systematic review searched PubMed, Scopus, and Web of Science through 20 October 2026 and checked the references. Controlled SSG studies assessin",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Paternal involvement during the perinatal period: an exploratory mixed-methods study of emotions, care, and identity",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2026836",
-      "summary": "IntroductionFathers are increasingly expected to participate in perinatal care, while services may provide limited recognition of their needs. Objective: This exploratory mixed-methods study aimed to describe self-reported paternal involvement and explore the emotions, caregiving practices, and mean",
+      "title": "Talent management and employee retention: the roles of workplace wellbeing, managerial support, HR digitalization, and fair management of age differences",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1943960",
+      "summary": "This study examines how talent management, supportive leadership behavior, and HR digitalization are associated with employees’ workplace wellbeing and intention to stay, and whether these associations vary with the perceived fairness of age-difference management. Drawing on conservation of resource",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -734,64 +758,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261220
+      "headline": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "splice": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home meanwhile there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "seed": 20261213
     },
     {
-      "headline": "Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Free Speech Grounds",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Republicans Ram Anti-Protest “Buffer Zone” Bill Through Committee — Despite Objections on Free Speech Grounds despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261221
+      "headline": "Marseille fan charged after violence at Europa League match against Levski",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Marseille fan charged after violence at Europa League match against Levski as if in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261214
     },
     {
-      "headline": "Record-breaking El Niño pushes global temperatures to new heights",
-      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "splice": "Record-breaking El Niño pushes global temperatures to new heights while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "seed": 20261222
-    },
-    {
-      "headline": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Trump Is on the Verge of Executing Nidal Hasan by Firing Squad because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261223
-    },
-    {
-      "headline": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked. consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261224
-    },
-    {
-      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "seed": 20261225
-    },
-    {
-      "headline": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261226
-    },
-    {
-      "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261227
+      "headline": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+      "fragment": "The technocrat is the natural friend of the dictator—computers and dictatorship.",
+      "splice": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns underneath the technocrat is the natural friend of the dictator—computers and dictatorship.",
+      "seed": 20261215
     },
     {
       "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261228
+      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge insofar as art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261216
     },
     {
-      "headline": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261229
+      "headline": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked. despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261217
+    },
+    {
+      "headline": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+      "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
+      "splice": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back. in the void where the revolutionary lives in the gap which separates technical progress from social totality.",
+      "seed": 20261218
+    },
+    {
+      "headline": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "Trump EEOC Pick Won’t Say If Women Can Be Fired for IUDs, IVF the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261219
+    },
+    {
+      "headline": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261220
+    },
+    {
+      "headline": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It",
+      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "splice": "Schumer and Jeffries Claim They Oppose the Iran War — But Refuse to Defund It while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "seed": 20261221
+    },
+    {
+      "headline": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One. because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261222
     }
   ]
 }
