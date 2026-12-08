@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-07T12:51:55.486Z",
+  "generated_at": "2026-12-08T04:04:30.053Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-145693",
+        "vendorProject": "Microsoft",
+        "product": "Exchange Server",
+        "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+        "dateAdded": "2026-12-07",
+        "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-10",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588?utm_source=chatgpt.com ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+        "cwes": [
+          "CWE-79"
+        ]
+      },
       {
         "cveID": "CVE-2026-139934",
         "vendorProject": "Microsoft",
@@ -228,96 +244,129 @@
         "cwes": [
           "CWE-20"
         ]
-      },
-      {
-        "cveID": "CVE-2026-133324",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Not Failing Securely Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-28",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-        "cwes": [
-          "CWE-636"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 03:26:32 +0000",
+      "source": "Al Jazeera",
+      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue."
+    },
+    {
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 02:51:36 +0000",
+      "source": "Al Jazeera",
+      "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements."
+    },
+    {
+      "title": "Australian police arrest citizen accused of spying for China",
+      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 02:29:42 +0000",
+      "source": "Al Jazeera",
+      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security."
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 02:14:29 +0000",
+      "source": "Al Jazeera",
+      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader"
+    },
+    {
+      "title": "The Nigerian girls filming their way back to school",
+      "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "pubDate": "Tue, 08 Dec 2026 01:52:11 +0000",
+      "source": "Al Jazeera",
+      "summary": "Teenage filmmakers in northern Nigeria challenge child marriage and advocate for education of girls."
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Mon, 07 Dec 2026 21:16:30 GMT",
+      "source": "BBC",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair."
+    },
+    {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Mon, 07 Dec 2026 20:04:54 GMT",
+      "source": "BBC",
+      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
+    },
+    {
+      "title": "Andreas Malm’s Deportation From France Is an All-Out Attack on the Left",
+      "link": "https://theintercept.com/2026/12/07/andreas-malm-arrest-deportation-france/",
+      "pubDate": "Mon, 07 Dec 2026 18:23:26 +0000",
+      "source": "The Intercept",
+      "summary": "The “How to Blow Up a Pipeline” author’s expulsion for supporting Palestine shows the hollowness of Western powers’ posturing as beacons of freedom.\nThe post Andreas Malm’s Deportation From France Is an All-Out Attack on the Left appeared first on Th"
+    },
+    {
+      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+      "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
+      "pubDate": "Mon, 07 Dec 2026 17:57:12 +0000",
+      "source": "NYT World",
+      "summary": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States to places where they have no ties."
+    },
+    {
+      "title": "Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians",
+      "link": "https://theintercept.com/2026/12/07/boat-strike-250-deaths/",
+      "pubDate": "Mon, 07 Dec 2026 17:25:21 +0000",
+      "source": "The Intercept",
+      "summary": "“Everything about these attacks is criminal,” a defense official said. “And one day, Hegseth is going to be forced to answer for it.”\nThe post Hegseth’s Boat Strike Campaign Has Killed More Than 250 Civilians appeared first on The Intercept."
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Mon, 07 Dec 2026 17:08:23 GMT",
+      "source": "BBC",
+      "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+    },
+    {
+      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+      "pubDate": "Mon, 07 Dec 2026 16:31:24 +0000",
+      "source": "NYT World",
+      "summary": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim."
+    },
+    {
+      "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "pubDate": "Mon, 07 Dec 2026 16:01:51 +0000",
+      "source": "NYT World",
+      "summary": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition."
+    },
+    {
       "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
       "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:48:42 GMT",
+      "pubDate": "Mon, 07 Dec 2026 15:21:07 GMT",
       "source": "BBC",
       "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
     },
     {
       "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
       "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-      "pubDate": "Mon, 07 Dec 2026 12:39:15 +0000",
+      "pubDate": "Mon, 07 Dec 2026 15:15:10 +0000",
       "source": "NYT World",
       "summary": "Facing steep U.S. tariffs again, Vietnam is favoring a project in Hanoi that enriches the Trump family, on land linked to the developer of a Trump golf course."
     },
     {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:37:34 GMT",
-      "source": "BBC",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history."
-    },
-    {
-      "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:33:25 +0000",
-      "source": "Al Jazeera",
-      "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan."
-    },
-    {
-      "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-      "pubDate": "Mon, 07 Dec 2026 12:31:20 +0000",
-      "source": "NYT World",
-      "summary": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition."
-    },
-    {
-      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-      "pubDate": "Mon, 07 Dec 2026 12:15:33 +0000",
-      "source": "Al Jazeera",
-      "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran."
-    },
-    {
-      "title": "The Ultimate Timeless Wedding? Couples Can Marry at Stonehenge Next Year",
+      "title": "The Hottest Destination Wedding of 2027: Stonehenge",
       "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-      "pubDate": "Mon, 07 Dec 2026 12:14:32 +0000",
+      "pubDate": "Mon, 07 Dec 2026 14:40:07 +0000",
       "source": "NYT World",
-      "summary": "The famed Neolithic monument in southern England will play host to legal civil marriage ceremonies for the first time, from 2027."
+      "summary": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year."
     },
     {
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "link": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-      "pubDate": "Mon, 07 Dec 2026 11:53:24 +0000",
-      "source": "Al Jazeera",
-      "summary": "State TV shows citizens donating electronically to build warships as Pyongyang accelerates naval expansion."
-    },
-    {
-      "title": "Does the US have an exit strategy for the Iran war?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war?traffic_source=rss",
-      "pubDate": "Mon, 07 Dec 2026 11:29:04 +0000",
-      "source": "Al Jazeera",
-      "summary": "Despite hectic diplomacy from mediators, no breakthrough appears in sight. So what does Trump do next?"
-    },
-    {
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 11:28:46 GMT",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Mon, 07 Dec 2026 13:10:26 GMT",
       "source": "BBC",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history."
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
     },
     {
       "title": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
@@ -325,41 +374,6 @@
       "pubDate": "Mon, 07 Dec 2026 11:07:00 +0000",
       "source": "The Intercept",
       "summary": "The long U.S. push for Israeli dominance in the Middle East deepened ties with Morocco — so much that Moroccan soldiers are headed to Rafah.\nThe post Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza appeared first on The Intercept."
-    },
-    {
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
-      "link": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-      "pubDate": "Mon, 07 Dec 2026 11:02:46 +0000",
-      "source": "Al Jazeera",
-      "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily."
-    },
-    {
-      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 10:49:32 GMT",
-      "source": "BBC",
-      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft."
-    },
-    {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 07 Dec 2026 10:47:52 GMT",
-      "source": "BBC",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems."
-    },
-    {
-      "title": "India’s Quota for Women in Parliament to Test History of Inequality",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-      "pubDate": "Mon, 07 Dec 2026 05:44:18 +0000",
-      "source": "NYT World",
-      "summary": "A new law promises women a third of seats in Parliament, but longstanding gender discrimination and sexual violence are bigger challenges."
-    },
-    {
-      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-      "pubDate": "Mon, 07 Dec 2026 05:01:16 +0000",
-      "source": "NYT World",
-      "summary": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda."
     },
     {
       "title": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza",
@@ -381,20 +395,6 @@
       "pubDate": "Sat, 05 Dec 2026 15:58:33 +0000",
       "source": "Bellingcat",
       "summary": "This article was co-published with the US nonprofit newsroom 100 Days in Appalachia. The last day of Frank Catone’s life seemed like an ordinary one. The 63-year-old was in his pale blue home in Knoxville, Tennessee, with his housemate, Theresa Hemph"
-    },
-    {
-      "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
-      "link": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
-      "pubDate": "Sat, 05 Dec 2026 09:03:00 +0000",
-      "source": "The Intercept",
-      "summary": "Jared Kushner’s weak-sauce lawsuit against a new book got assigned to a judge who writes opinions that read like Truth Social posts.\nThe post Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope appeared first on The Intercept"
-    },
-    {
-      "title": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
-      "link": "https://theintercept.com/2026/12/04/supreme-court-ar-15-gun-control/",
-      "pubDate": "Fri, 04 Dec 2026 13:18:15 +0000",
-      "source": "The Intercept",
-      "summary": "Liberals make weak arguments and think too narrowly about reforms. Going after the gun industry requires interrogating corporate interests.\nThe post What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans? appeared first on The Inte"
     },
     {
       "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
@@ -492,6 +492,70 @@
   ],
   "syndicate_journal": [
     {
+      "title": "Did Galileo Secretly Invent a Four-Lens Telescope?",
+      "link": "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427/",
+      "summary": "Unearthed manuscript reveals tantalizing clues\nThe post Did Galileo Secretly Invent a Four-Lens Telescope? appeared first on Nautilus.",
+      "pubDate": "Mon, 07 Dec 2026 23:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space",
+      "link": "https://nautil.us/check-out-the-first-stage-of-alpenglow-as-captured-by-an-iphone-from-space-1287424/",
+      "summary": "A light show put on by nature\nThe post Check Out the First Stage of “Alpenglow” as Captured by an iPhone from Space appeared first on Nautilus.",
+      "pubDate": "Mon, 07 Dec 2026 22:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "First Impressions Aren’t Just about Body Language After All",
+      "link": "https://nautil.us/first-impressions-arent-just-about-body-language-after-all-1287419/",
+      "summary": "Your words matter as much or more than your looks\nThe post First Impressions Aren’t Just about Body Language After All appeared first on Nautilus.",
+      "pubDate": "Mon, 07 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "The Case for Public Housing",
+      "link": "https://jacobin.com/2026/12/public-council-housing-uk-us",
+      "summary": "I was a housing worker in London for over thirty years. From 2011 to 2021, I managed a council estate, the approximate equivalent of a US public housing development. The experience brought vivid insights into the many qualities of nonmarket, publicly owned, rented housing and some of the essential v",
+      "pubDate": "2026-12-07T18:21:18.517Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "Socialism for Friends",
+      "link": "https://jacobin.com/2026/12/friends-paternity-bereavement-leave-guette",
+      "summary": "No one questions the importance of friendship or how much we rely on it in our lives. Yet friends are rarely granted the same status as biological family members, however close or distant these relationships are in practice. Take the case of inheritance, the priority that is given to family when it ",
+      "pubDate": "2026-12-07T17:55:48.620Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "M. John Harrison Shatters the Dreams of Neoliberalism  ",
+      "link": "https://jacobin.com/2026/12/harrison-booker-science-fiction-politics",
+      "summary": "On November 9, M. John Harrison was awarded the Booker Prize for  (2026). The next morning, headline writers felt compelled to mention that, at eighty-one, he was its oldest ever winner. It was as if they couldn’t think of anything else to say. After all, Marlon James was the betting favorite, and H",
+      "pubDate": "2026-12-07T16:56:17.814Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "summary": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick.            \nThe post What Can We Learn From the Absurdity of Boltzmann Brains? first appeared on Quanta Magazine",
+      "pubDate": "Mon, 07 Dec 2026 15:30:54 +0000",
+      "domain": "science",
+      "source": "Quanta"
+    },
+    {
+      "title": "When Argentina Recruited Nazi Scientists",
+      "link": "https://daily.jstor.org/when-argentina-recruited-nazi-scientists/",
+      "summary": "Juan Perón dreamed of turning his country into a Cold War superpower, but his ambitious technological experiments ended in failure.\nThe post When Argentina Recruited Nazi Scientists appeared first on JSTOR Daily.",
+      "pubDate": "Mon, 07 Dec 2026 14:51:34 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
+    },
+    {
       "title": "\"Friendly fire\"",
       "link": "https://languagelog.ldc.upenn.edu/nll/?p=74740&utm_source=rss&utm_medium=rss&utm_campaign=friendly-fire",
       "summary": "Sean James, \"Trump Approves Defense Department Ditching ‘Friendly Fire’ Term After F-16 Shot Down\", Mediaite 12/6/2026: The Defense Department is ditching the term “friendly fire,” with Chief Pentagon spokesperson Sean Parnell announcing the move was approved by President Donald Trump on Sunday even",
@@ -540,60 +604,12 @@
       "source": "arXiv: cs.AI"
     },
     {
-      "title": "20 Years Ago, NASA Announced Strong Evidence of Water on Mars",
-      "link": "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391/",
-      "summary": "Mars research was changed forever\nThe post 20 Years Ago, NASA Announced Strong Evidence of Water on Mars appeared first on Nautilus.",
-      "pubDate": "Sun, 06 Dec 2026 15:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Israeli Settlers Aren’t a Break From the Zionist Project",
-      "link": "https://jacobin.com/2026/12/palestine-west-bank-israeli-settlements-zionism",
-      "summary": "“I’d just look away,” Mohammad Barakat, who works with the Green Olive Collective, told me as a settler left Carmel and took the village’s dirt road. “She’s already filming you.”\nI had been in the Palestinian Bedouin village of Umm al-Khair the day before with activists doing “solidarity presence,” ",
-      "pubDate": "2026-12-06T14:00:00.043Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Nietzsche’s Politics Have Been Whitewashed",
-      "link": "https://jacobin.com/2026/12/review-montinari-nietzsche-anti-egalitarian-philosophy",
-      "summary": "In April 1961, the Italian communist Mazzino Montinari arrived in Weimar, East Germany, to sift through thousands of pages of Friedrich Nietzsche’s unpublished papers at the Goethe and Schiller Archive. Weimar became his base for much of the next decade, and his former teacher, the Italian antifasci",
-      "pubDate": "2026-12-06T13:30:00.026Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Elections Without Democracy in France’s Ex-Colonies",
-      "link": "https://jacobin.com/2026/12/france-neocolonialism-africa-elections-democracy",
-      "summary": "“France takes us ,” Imam Abdoulaziz Abdoulaye Amadou told BBC reporters in 2023, as he explained why he supported the recent coup against the elected government in his native Niger. Amadou decried the hypocrisy of French authorities’ refusal to recognize Niger’s new military government, even as they",
-      "pubDate": "2026-12-06T13:00:00.247Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Brains Keep Time with Thousands of Cellular Clocks",
-      "link": "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384/",
-      "summary": "There is, though, still much to learn about how the brain tells time and makes predictions\nThe post Brains Keep Time with Thousands of Cellular Clocks appeared first on Nautilus.",
-      "pubDate": "Sun, 06 Dec 2026 13:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
       "title": "\"Unpick\" ?",
       "link": "https://languagelog.ldc.upenn.edu/nll/?p=74734&utm_source=rss&utm_medium=rss&utm_campaign=unpick",
       "summary": "From Fortune magazine on 12/4: Nasdaq 100 futures were down 1.24% prior to the open in New York after traders continued to react to warnings from major tech companies that AI and quantum computing may soon develop ways to unpick standard digital encryption security. I was briefly taken aback by that",
       "pubDate": "Sun, 06 Dec 2026 12:18:15 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
-      "link": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/",
-      "summary": "An exciting discovery from samples returned in 2023\nThe post Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu appeared first on Nautilus.",
-      "pubDate": "Sat, 05 Dec 2026 15:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "The NAME of it all",
@@ -644,28 +660,12 @@
       "source": "Quanta"
     },
     {
-      "title": "Why American Schools Always Look Like Something Else",
-      "link": "https://daily.jstor.org/why-american-schools-always-look-like-something-else/",
-      "summary": "A collection of photographs and architectural plans shows how American schools have borrowed the forms—and ambitions—of the institutions around them.\nThe post Why American Schools Always Look Like Something Else appeared first on JSTOR Daily.",
-      "pubDate": "Wed, 02 Dec 2026 14:55:00 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
-    },
-    {
       "title": "The Launch of Our End-of-Year Fundraiser!\n",
       "link": "https://publicdomainreview.org/blog/2026/12/launch-of-end-of-year-fundraiser-2026",
       "summary": "Our End-of-Year Fundraiser is launched, and the new postcards theme will be The Mind.",
       "pubDate": "Tue, 01 Dec 2026 06:07:00 GMT",
       "domain": "history",
       "source": "Public Domain Review"
-    },
-    {
-      "title": "Does Behavior Emerge From Beyond the Physical World?",
-      "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.            \nThe post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
-      "pubDate": "Mon, 30 Nov 2026 15:14:15 +0000",
-      "domain": "science",
-      "source": "Quanta"
     },
     {
       "title": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854\n",
@@ -732,9 +732,17 @@
       "source": "Sapiens"
     },
     {
-      "title": "Assessing parental skill levels: development and preliminary reliability of an emotion-focused parenting skills scale",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1959337",
-      "summary": "ObjectiveEmotion Focused Skills Training for Parents (EFST) is designed to equip parents to provide adequate emotional support to their children. However, the extent to which parents modify their attitudes and behaviors in accordance with the EFST manual during treatment, remains underexplored. This",
+      "title": "Correction: Too good to resist? Affective engagement and a competence–regulation gap predict self-reported over-reliance on generative AI among vocational foreign-language learners",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2075684",
+      "summary": "",
+      "pubDate": "",
+      "domain": "psychology",
+      "source": "Frontiers Psychology"
+    },
+    {
+      "title": "Within- and between-person associations of core self-evaluation and core affect with domineering and abandoning coach behaviour: an intensive longitudinal study of coach- and athlete-rated coach behaviour",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1999541",
+      "summary": "IntroductionDespite the presence of need-thwarting coach behaviour in sport, current literature on correlates of these types of coach behaviour is scarce and situated at between-person level. This study investigates whether coach-rated core self-evaluation (CSE) and core affect (CA) were related to ",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -746,76 +754,68 @@
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
-    },
-    {
-      "title": "Teacher autonomy in human–AI interaction: self-regulation, critical evaluative agency, and professional decision-making among Chinese EFL teachers",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2014568",
-      "summary": "IntroductionGenerative artificial intelligence (AI) is increasingly embedded in teachers' professional work, yet its implications for professional autonomy remain poorly understood. Existing research has largely emphasized AI adoption, competence, and pedagogical affordances, while giving less atten",
-      "pubDate": "",
-      "domain": "psychology",
-      "source": "Frontiers Psychology"
     }
   ],
   "misinfo_toilet": [
     {
-      "headline": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261219
+      "headline": "Reports of up to 100 killed in southern Somalia",
+      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "splice": "Reports of up to 100 killed in southern Somalia insofar as art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261212
     },
     {
-      "headline": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
+      "headline": "Australian police arrest citizen accused of spying for China",
       "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261220
+      "splice": "Australian police arrest citizen accused of spying for China despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261213
     },
     {
-      "headline": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "splice": "The Americans Who Believe They’ll Find a Better Life in Russia while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "seed": 20261221
+      "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
+      "splice": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM in the void where the revolutionary lives in the gap which separates technical progress from social totality.",
+      "seed": 20261214
+    },
+    {
+      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261215
     },
     {
       "headline": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza",
       "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261222
+      "splice": "Inside the Secret Grand Jury Fishing for Info on Fergie Chambers’s Posts About Gaza despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261216
+    },
+    {
+      "headline": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
+      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "splice": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "seed": 20261217
+    },
+    {
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261218
     },
     {
       "headline": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution",
       "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
       "splice": "Witnesses React to Nidal Hasan’s “Surreal” Firing Squad Execution consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261223
+      "seed": 20261219
     },
     {
-      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
+      "headline": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
       "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "seed": 20261224
+      "splice": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261220
     },
     {
-      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "headline": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
       "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261225
-    },
-    {
-      "headline": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261226
-    },
-    {
-      "headline": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans?",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "What If Gun Control Advocates Are to Blame for the Failures of AR-15 Bans? ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261227
-    },
-    {
-      "headline": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Why Trump’s “Board of Peace” Is Sending Moroccan Troops to Gaza therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261228
+      "splice": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261221
     }
   ]
 }
