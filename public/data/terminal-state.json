@@ -1,7 +1,39 @@
 {
-  "generated_at": "2026-12-09T20:13:27.352Z",
+  "generated_at": "2026-12-10T09:15:13.657Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-23871",
+        "vendorProject": "Meta Platforms",
+        "product": "WhatsApp",
+        "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-23",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+        "cwes": [
+          "CWE-20"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-52910",
+        "vendorProject": "Linux",
+        "product": "Kernel",
+        "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+        "dateAdded": "2026-12-09",
+        "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-12",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+        "cwes": [
+          "CWE-362"
+        ]
+      },
       {
         "cveID": "CVE-2026-142748",
         "vendorProject": "Microsoft",
@@ -211,84 +243,115 @@
         "cwes": [
           "CWE-863"
         ]
-      },
-      {
-        "cveID": "CVE-2026-136716",
-        "vendorProject": "Drupal",
-        "product": "Core",
-        "vulnerabilityName": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-        "dateAdded": "2026-11-27",
-        "shortDescription": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-30",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.drupal.org/sa-core-2026-019 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-        "cwes": [
-          "CWE-754"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-103406",
-        "vendorProject": "Hewlett Packard Enterprise (HPE)",
-        "product": "Juniper Session Smart Conductor and Session Smart Router",
-        "vulnerabilityName": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-        "dateAdded": "2026-11-25",
-        "shortDescription": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-11-28",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-        "cwes": [
-          "CWE-78"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "US House passes stopgap funding bill as government shutdown looms",
-      "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 20:02:41 +0000",
+      "title": "Women footballers want better tournament pay, conditions: FIFPRO",
+      "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 08:22:24 +0000",
       "source": "Al Jazeera",
-      "summary": "Unclear if measure, which does not include limits on Iran war funding, will proceed in Senate before Friday deadline."
+      "summary": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments."
     },
     {
-      "title": "Nipah virus outbreak kills five people in southern India",
-      "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:48:54 +0000",
+      "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+      "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 08:05:01 +0000",
       "source": "Al Jazeera",
-      "summary": "Authorities believe the outbreak may have been caused by people consuming a contaminated alcoholic drink at a gathering."
+      "summary": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state."
     },
     {
-      "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-      "link": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:40:20 +0000",
+      "title": "Eisenkot’s minority government set for confidence vote",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 08:04:55 +0000",
       "source": "Al Jazeera",
-      "summary": "Manal al-Tamimi reflects on her role in the first Intifada and its enduring impact on Palestinian resistance today."
+      "summary": "Eisenkot’s minority government set for confidence vote"
     },
     {
-      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-      "pubDate": "Wed, 09 Dec 2026 19:38:42 +0000",
-      "source": "NYT World",
-      "summary": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday."
-    },
-    {
-      "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:33:19 +0000",
-      "source": "Al Jazeera",
-      "summary": "US Secretary of State Marco Rubio has called Ukrainian President Zelenskyy’s criticism of Trump 'ungreatful'."
-    },
-    {
-      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-      "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:29:10 GMT",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 07:27:46 GMT",
       "source": "BBC",
-      "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record."
+      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools."
+    },
+    {
+      "title": "Storms claim more victims as they batter Gaza’s displaced population",
+      "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 07:25:54 +0000",
+      "source": "Al Jazeera",
+      "summary": "At least 15 people have died as a result of the winds and rain lashing the enclave."
+    },
+    {
+      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+      "pubDate": "Thu, 10 Dec 2026 07:06:52 +0000",
+      "source": "Al Jazeera",
+      "summary": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power."
+    },
+    {
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 05:49:20 GMT",
+      "source": "BBC",
+      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister."
+    },
+    {
+      "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+      "pubDate": "Thu, 10 Dec 2026 05:45:50 +0000",
+      "source": "NYT World",
+      "summary": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies."
+    },
+    {
+      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "pubDate": "Thu, 10 Dec 2026 05:01:10 +0000",
+      "source": "NYT World",
+      "summary": "Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling."
+    },
+    {
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+      "pubDate": "Thu, 10 Dec 2026 05:01:07 +0000",
+      "source": "NYT World",
+      "summary": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit."
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 03:59:52 GMT",
+      "source": "BBC",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations."
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 10 Dec 2026 00:27:23 GMT",
+      "source": "BBC",
+      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?"
+    },
+    {
+      "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 09 Dec 2026 23:05:22 GMT",
+      "source": "BBC",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds."
+    },
+    {
+      "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
+      "link": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
+      "pubDate": "Wed, 09 Dec 2026 22:51:18 +0000",
+      "source": "The Intercept",
+      "summary": "Democrats are joining Republicans to sideline the next Congress and grant the Trump administration a three-year extension of FISA Section 702.\nThe post Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills appeared first on T"
+    },
+    {
+      "title": "The Far Right AfD’s Win in Germany Rattles Europe",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "pubDate": "Wed, 09 Dec 2026 21:44:43 +0000",
+      "source": "NYT World",
+      "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled."
     },
     {
       "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
@@ -298,20 +361,6 @@
       "summary": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say."
     },
     {
-      "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-      "link": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:28:05 +0000",
-      "source": "Al Jazeera",
-      "summary": "If Smotrich's 'settlement administration' is abolished, authority of the occupied West Bank goes to Defence Ministry."
-    },
-    {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-      "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 19:25:51 GMT",
-      "source": "BBC",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia."
-    },
-    {
       "title": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
       "link": "https://theintercept.com/2026/12/09/youth-crime-killing-nyc-liang-jie-cai-omari-harrell/",
       "pubDate": "Wed, 09 Dec 2026 18:54:47 +0000",
@@ -319,53 +368,11 @@
       "summary": "The attack on Liang Jie Cai came days before teen Omari Harrell died in juvenile detention. Incarcerating more kids has shown no signs of stopping youth violence.\nThe post Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. appeared first "
     },
     {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 18:53:01 GMT",
-      "source": "BBC",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
-    },
-    {
-      "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
-      "pubDate": "Wed, 09 Dec 2026 17:46:33 +0000",
-      "source": "NYT World",
-      "summary": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March."
-    },
-    {
-      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:45:58 GMT",
-      "source": "BBC",
-      "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt."
-    },
-    {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 09 Dec 2026 12:49:43 GMT",
-      "source": "BBC",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure."
-    },
-    {
-      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
-      "pubDate": "Wed, 09 Dec 2026 12:17:18 +0000",
-      "source": "NYT World",
-      "summary": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting."
-    },
-    {
       "title": "Trading Away Our Humanity to Artificial Intelligence",
       "link": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/",
       "pubDate": "Wed, 09 Dec 2026 11:04:00 +0000",
       "source": "The Intercept",
       "summary": "Our constant awareness — and my wariness — of a future mediated by AI technology.\nThe post Trading Away Our Humanity to Artificial Intelligence appeared first on The Intercept."
-    },
-    {
-      "title": "The Far-Right AfD’s Win in Germany Rattles Europe",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "pubDate": "Wed, 09 Dec 2026 10:09:29 +0000",
-      "source": "NYT World",
-      "summary": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled."
     },
     {
       "title": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
@@ -380,13 +387,6 @@
       "pubDate": "Tue, 08 Dec 2026 21:09:52 +0000",
       "source": "The Intercept",
       "summary": "With Rep. Alexandria Ocasio-Cortez running for Senate, the left has to seize an urgent opportunity that may not come again.\nThe post There’s No Time to Mourn President AOC appeared first on The Intercept."
-    },
-    {
-      "title": "NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby",
-      "link": "https://theintercept.com/2026/12/08/museum-city-new-york-israel-lobby-book/",
-      "pubDate": "Tue, 08 Dec 2026 18:27:21 +0000",
-      "source": "The Intercept",
-      "summary": "The Museum of the City of New York said the event was “outside the scope” of its programming, but it’s hosted plenty of pro-Israel events.\nThe post NYC Museum Backs Out Last Minute From Event for Book About Israel Lobby appeared first on The Intercep"
     },
     {
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
@@ -491,6 +491,14 @@
   ],
   "syndicate_journal": [
     {
+      "title": "Why Robots Can Do a Backflip but Can’t Change a Diaper",
+      "link": "https://nautil.us/why-robots-can-do-a-backflip-but-cant-change-a-diaper-1287499/",
+      "summary": "A conversation with a roboticist working to give machines a sense of touch\nThe post Why Robots Can Do a Backflip but Can’t Change a Diaper appeared first on Nautilus.",
+      "pubDate": "Wed, 09 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
       "title": "Do Planthopper Insects Save Their Own Butts by Excreting Dew?",
       "link": "https://nautil.us/do-planthopper-insects-save-their-own-butts-by-excreting-dew-1287486/",
       "summary": "Madagascan geckos eat the anal excretions while sparing the insect\nThe post Do Planthopper Insects Save Their Own Butts by Excreting Dew? appeared first on Nautilus.",
@@ -539,14 +547,6 @@
       "source": "Quanta"
     },
     {
-      "title": "The Button",
-      "link": "https://nautil.us/the-button-1287453/",
-      "summary": "Would you push it?\nThe post The Button appeared first on Nautilus.",
-      "pubDate": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
       "title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World\n",
       "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
       "summary": "In 1912, Rainer Maria Rilke travelled to Spain after an Unknown Woman materialised during a Duino Castle séance, promising to meet him in Toledo, on a bridge flanked by towers. To mark the centenary of the poet’s death, Sandra Richter recounts the Spanish adventure, during which Rilke feasted on the",
@@ -577,30 +577,6 @@
       "pubDate": "Wed, 09 Dec 2026 11:01:00 GMT",
       "domain": "philosophy",
       "source": "Aeon"
-    },
-    {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "summary": "arXiv:2612.11759v1 Announce Type: new \nAbstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, a",
-      "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "link": "https://arxiv.org/abs/2612.11765",
-      "summary": "arXiv:2612.11765v1 Announce Type: new \nAbstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The stud",
-      "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "link": "https://arxiv.org/abs/2612.11766",
-      "summary": "arXiv:2612.11766v1 Announce Type: new \nAbstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational r",
-      "pubDate": "Wed, 09 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
     },
     {
       "title": "Licence to Share: A Q&amp;A with Creative Commons at 25\n",
@@ -731,6 +707,14 @@
       "source": "Sapiens"
     },
     {
+      "title": "Fear for the occupation, doubt about the self: AI self-efficacy as a moderator among IT professionals",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1953362",
+      "summary": "IntroductionArtificial intelligence (AI) can perform tasks that IT professionals once considered central to their expertise, threatening occupation and identity. Drawing on Job Demands–Resources and Social Cognitive Theory, this study examined how AI-induced occupation insecurity (content, COIS, and",
+      "pubDate": "",
+      "domain": "psychology",
+      "source": "Frontiers Psychology"
+    },
+    {
       "title": "How cognitive–motivational profiles relate to self-regulated language learning with LLM chatbots: an epistemic network analysis",
       "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1979237",
       "summary": "LLM chatbots increasingly support out-of-class self-regulated language learning (SRLL), but learners may respond differently depending on cognitive demands, basic psychological need (BPN) satisfaction, and germane cognitive investment. This study examined cognitive–motivational profiles and correspo",
@@ -745,76 +729,68 @@
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
-    },
-    {
-      "title": "A preliminary study exploring the perceived credibility of personal accounts of a car accident among community members of East Asian and Western European cultural backgrounds",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2022982",
-      "summary": "BackgroundCulture shapes how narratives of personal memories are shared. However, little is known regarding how cultural differences in narrative style are associated with the perceived credibility of these accounts.ObjectiveThe aim of this preliminary study was to investigate the perceived credibil",
-      "pubDate": "",
-      "domain": "psychology",
-      "source": "Frontiers Psychology"
     }
   ],
   "misinfo_toilet": [
     {
-      "headline": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261229
+      "headline": "Storms claim more victims as they batter Gaza’s displaced population",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "Storms claim more victims as they batter Gaza’s displaced population the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261219
     },
     {
-      "headline": "Nipah virus outbreak kills five people in southern India",
-      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "splice": "Nipah virus outbreak kills five people in southern India the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "seed": 20261230
-    },
-    {
-      "headline": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261231
-    },
-    {
-      "headline": "The Far-Right AfD’s Win in Germany Rattles Europe",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "The Far-Right AfD’s Win in Germany Rattles Europe insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261232
+      "headline": "There’s No Time to Mourn President AOC",
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "There’s No Time to Mourn President AOC despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261220
     },
     {
       "headline": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261233
+      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "splice": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
+      "seed": 20261221
     },
     {
       "headline": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261234
+      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "splice": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
+      "seed": 20261222
     },
     {
-      "headline": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "headline": "Trading Away Our Humanity to Artificial Intelligence",
       "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261235
+      "splice": "Trading Away Our Humanity to Artificial Intelligence consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261223
     },
     {
-      "headline": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state despite why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261236
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
+      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261224
+    },
+    {
+      "headline": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway.",
+      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "splice": "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261225
+    },
+    {
+      "headline": "Women footballers want better tournament pay, conditions: FIFPRO",
+      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "splice": "Women footballers want better tournament pay, conditions: FIFPRO insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "seed": 20261226
     },
     {
       "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261237
+      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "splice": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "seed": 20261227
     },
     {
-      "headline": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261238
+      "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "splice": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "seed": 20261228
     }
   ]
 }
