@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-11T05:31:09.863Z",
+  "generated_at": "2026-12-11T23:01:09.842Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-140097",
+        "vendorProject": "Vite",
+        "product": "Vite",
+        "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-12-11",
+        "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-14",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+        "cwes": [
+          "CWE-116"
+        ]
+      },
       {
         "cveID": "CVE-2026-136858",
         "vendorProject": "JetBrains",
@@ -225,117 +241,129 @@
         "cwes": [
           "CWE-281"
         ]
-      },
-      {
-        "cveID": "CVE-2026-87887",
-        "vendorProject": "Acronis",
-        "product": "Acronis Backup",
-        "vulnerabilityName": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-        "dateAdded": "2026-12-03",
-        "shortDescription": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-17",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://security-advisory.acronis.com/advisories/SEC-12645 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-        "cwes": [
-          "CWE-863"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-      "link": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
-      "pubDate": "Fri, 11 Dec 2026 05:20:11 +0000",
-      "source": "Al Jazeera",
-      "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi's alleged transnational crimes."
-    },
-    {
-      "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-      "pubDate": "Fri, 11 Dec 2026 05:11:05 +0000",
-      "source": "Al Jazeera",
-      "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement."
-    },
-    {
-      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-      "pubDate": "Fri, 11 Dec 2026 05:04:56 +0000",
-      "source": "Al Jazeera",
-      "summary": "Yemen's government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company."
-    },
-    {
-      "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-      "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
-      "pubDate": "Fri, 11 Dec 2026 05:04:08 +0000",
-      "source": "Al Jazeera",
-      "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka'ak al-Quds bakers."
-    },
-    {
-      "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-      "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-      "pubDate": "Fri, 11 Dec 2026 05:02:53 +0000",
-      "source": "Al Jazeera",
-      "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again."
-    },
-    {
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:44:15 GMT",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 22:21:56 GMT",
       "source": "BBC",
-      "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
     },
     {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 22:08:16 GMT",
+      "source": "BBC",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+    },
+    {
+      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:57:05 +0000",
+      "source": "Al Jazeera",
+      "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety."
+    },
+    {
+      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:26:44 +0000",
+      "source": "Al Jazeera",
+      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays."
+    },
+    {
+      "title": "The Democrats Just Doubled Down on Gerontocracy",
+      "link": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/",
+      "pubDate": "Fri, 11 Dec 2026 21:17:03 +0000",
+      "source": "The Intercept",
+      "summary": "With all the momentum at their backs, House Democrats chose seven members over 70 to lead the country into its next era. \nThe post The Democrats Just Doubled Down on Gerontocracy appeared first on The Intercept."
+    },
+    {
+      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:15:44 +0000",
+      "source": "Al Jazeera",
+      "summary": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people."
+    },
+    {
+      "title": "Police swarm scene of Milwaukee mosque shooting",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:15:32 +0000",
+      "source": "Al Jazeera",
+      "summary": "Police are responding to a shooting at a mosque in Milwaukee, in the US state of Wisconsin."
+    },
+    {
+      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+      "pubDate": "Fri, 11 Dec 2026 21:11:36 +0000",
+      "source": "Al Jazeera",
+      "summary": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister."
+    },
+    {
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "pubDate": "Fri, 11 Dec 2026 21:05:26 +0000",
+      "source": "NYT World",
+      "summary": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting."
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 20:56:01 GMT",
+      "source": "BBC",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+    },
+    {
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "pubDate": "Fri, 11 Dec 2026 19:06:06 +0000",
+      "source": "NYT World",
+      "summary": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank."
+    },
+    {
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 11 Dec 2026 18:56:18 GMT",
+      "source": "BBC",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+    },
+    {
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "pubDate": "Fri, 11 Dec 2026 18:52:52 +0000",
+      "source": "NYT World",
+      "summary": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine."
+    },
+    {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "pubDate": "Fri, 11 Dec 2026 18:38:08 +0000",
+      "source": "NYT World",
+      "summary": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years."
+    },
+    {
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "pubDate": "Fri, 11 Dec 2026 16:44:01 +0000",
+      "source": "NYT World",
+      "summary": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade."
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 11 Dec 2026 04:22:31 GMT",
+      "pubDate": "Fri, 11 Dec 2026 11:40:39 GMT",
       "source": "BBC",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump."
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
     },
     {
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 11 Dec 2026 03:11:04 GMT",
-      "source": "BBC",
-      "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami."
-    },
-    {
-      "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-      "pubDate": "Fri, 11 Dec 2026 03:09:44 +0000",
-      "source": "NYT World",
-      "summary": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister."
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 11 Dec 2026 00:12:22 GMT",
-      "source": "BBC",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-    },
-    {
-      "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-      "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
-      "pubDate": "Thu, 10 Dec 2026 23:40:01 +0000",
-      "source": "NYT World",
-      "summary": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns."
-    },
-    {
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 10 Dec 2026 21:05:53 GMT",
-      "source": "BBC",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer."
-    },
-    {
-      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "pubDate": "Thu, 10 Dec 2026 20:40:48 +0000",
-      "source": "NYT World",
-      "summary": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies."
+      "title": "How Should the Left Respond to Youth Crime?",
+      "link": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
+      "pubDate": "Fri, 11 Dec 2026 11:00:00 +0000",
+      "source": "The Intercept",
+      "summary": "The killing of Liang “Jacky” Jie Cai in New York City has supercharged an ugly debate.\nThe post How Should the Left Respond to Youth Crime? appeared first on The Intercept."
     },
     {
       "title": "Palestinians Doubt New Israeli Leader Will Stop Settler Attacks",
@@ -343,20 +371,6 @@
       "pubDate": "Thu, 10 Dec 2026 20:36:46 +0000",
       "source": "The Intercept",
       "summary": "Palestinians said they welcome Benjamin Netanyahu’s political demise but remain skeptical that Gadi Eisenkot’s new government will impose meaningful changes.\nThe post Palestinians Doubt New Israeli Leader Will Stop Settler Attacks appeared first on T"
-    },
-    {
-      "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-      "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-      "pubDate": "Thu, 10 Dec 2026 20:36:03 +0000",
-      "source": "NYT World",
-      "summary": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours."
-    },
-    {
-      "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-      "pubDate": "Thu, 10 Dec 2026 19:29:13 +0000",
-      "source": "NYT World",
-      "summary": "The travel visa ban is the first that Britain has imposed on an entire country. A cabinet minister said the African nation had refused to take back failed asylum seekers."
     },
     {
       "title": "Customs and Border Protection Ordered to Make App for Hunting Down U.S. Citizens",
@@ -371,20 +385,6 @@
       "pubDate": "Wed, 09 Dec 2026 22:51:18 +0000",
       "source": "The Intercept",
       "summary": "Democrats are joining Republicans to sideline the next Congress and grant the Trump administration a three-year extension of FISA Section 702.\nThe post Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills appeared first on T"
-    },
-    {
-      "title": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
-      "link": "https://theintercept.com/2026/12/09/youth-crime-killing-nyc-liang-jie-cai-omari-harrell/",
-      "pubDate": "Wed, 09 Dec 2026 18:54:47 +0000",
-      "source": "The Intercept",
-      "summary": "The attack on Liang Jie Cai came days before teen Omari Harrell died in juvenile detention. Incarcerating more kids has shown no signs of stopping youth violence.\nThe post Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. appeared first "
-    },
-    {
-      "title": "Trading Away Our Humanity to Artificial Intelligence",
-      "link": "https://theintercept.com/2026/12/09/humanity-artificial-intelligence/",
-      "pubDate": "Wed, 09 Dec 2026 11:04:00 +0000",
-      "source": "The Intercept",
-      "summary": "Our constant awareness — and my wariness — of a future mediated by AI technology.\nThe post Trading Away Our Humanity to Artificial Intelligence appeared first on The Intercept."
     },
     {
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
@@ -424,6 +424,27 @@
   ],
   "syndication": [
     {
+      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+      "pubDate": "2026-12-11T22:06:33.000Z",
+      "author": "Schneier on Security",
+      "content": "Nice photo.\nAs usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.\nBlog moderation policy."
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
+      "author": "KrebsOnSecurity",
+      "content": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a"
+    },
+    {
+      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+      "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+      "pubDate": "2026-12-11T12:04:04.000Z",
+      "author": "Schneier on Security",
+      "content": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money.\nThis scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts y"
+    },
+    {
       "title": "Character.ai Wants to Sell Its Personal Data",
       "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
       "pubDate": "2026-12-10T12:03:43.000Z",
@@ -436,13 +457,6 @@
       "pubDate": "Thu, 10 Dec 2026 09:20:33 +0000",
       "author": "Pluralistic",
       "content": "Today's links Swindle or scam: Sometimes, the spammers are the (unsympathetic) victims, too. Hey look at this: Delights to delectate. Object permanence: \"Nature Girl\"; Dead authors x more copyright; \"Rumpole at Christmas\"; \"How to Fix Copyright\"; Apple's missing taxes are all in T-bills; \"Electrify\""
-    },
-    {
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "pubDate": "2026-12-09T12:03:32.000Z",
-      "author": "Schneier on Security",
-      "content": "This essay originally appeared in The Guardian.\nIt’s been a crazy week for cryptography and AI.\nFor those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be interce"
     },
     {
       "title": "Pluralistic: 2027's public domain is a MONSTER (09 Dec 2026)",
@@ -459,13 +473,6 @@
       "content": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v"
     },
     {
-      "title": "What Apple Knows About Its Users",
-      "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "pubDate": "2026-12-08T12:07:27.000Z",
-      "author": "Schneier on Security",
-      "content": "Interesting:\nWhat if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what "
-    },
-    {
       "title": "Pluralistic: Ben Hatke's \"Home/World\" (07 Dec 2026)",
       "link": "https://pluralistic.net/2026/12/07/phineas-fogged/",
       "pubDate": "Mon, 07 Dec 2026 10:01:18 +0000",
@@ -478,55 +485,104 @@
       "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000",
       "author": "KrebsOnSecurity",
       "content": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile"
-    },
-    {
-      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
-      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "pubDate": "Sat, 21 Nov 2026 00:36:39 +0000",
-      "author": "KrebsOnSecurity",
-      "content": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers "
     }
   ],
   "syndicate_journal": [
     {
-      "title": "How Humpback Whale Fins Act Like Radiators",
-      "link": "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504/",
-      "summary": "It allows them to move from cooler to warmer waters and back\nThe post How Humpback Whale Fins Act Like Radiators appeared first on Nautilus.",
-      "pubDate": "Thu, 10 Dec 2026 23:00:00 +0000",
+      "title": "Some Deer Tails Glow in the Dark",
+      "link": "https://nautil.us/some-deer-tails-glow-in-the-dark-1287582/",
+      "summary": "But why?\nThe post Some Deer Tails Glow in the Dark appeared first on Nautilus.",
+      "pubDate": "Fri, 11 Dec 2026 23:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
     {
-      "title": "The Genetic Secrets of the Immortal Jellyfish",
-      "link": "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532/",
-      "summary": "When it gets stressed, it retreats to childhood\nThe post The Genetic Secrets of the Immortal Jellyfish appeared first on Nautilus.",
-      "pubDate": "Thu, 10 Dec 2026 21:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "What Happens in Your Brain When You Make a Budget?",
-      "link": "https://nautil.us/what-happens-in-your-brain-when-you-make-a-budget-1287529/",
-      "summary": "A new signature of complex reasoning in monkeys\nThe post What Happens in Your Brain When You Make a Budget? appeared first on Nautilus.",
-      "pubDate": "Thu, 10 Dec 2026 20:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Socialism for Elites, Capitalism for the Rest of Us",
-      "link": "https://jacobin.com/2026/12/state-intervention-class-inequality-health",
-      "summary": "When the livelihood of a billionaire is threatened, the machinery of the state can seemingly be mobilized with extraordinary haste. However, when the livelihood of a working-class family is threatened, the state is seemingly immobile and immovable.\nThe  of Donald Trump in the reinstatement of Nvidia",
-      "pubDate": "2026-12-10T19:28:19.780Z",
+      "title": "NYC Is Poised to Pass a Major Win for Amazon Workers",
+      "link": "https://jacobin.com/2026/12/new-york-dpa-amazon-teamsters",
+      "summary": "After months of negotiations and a  lobbying campaign by Amazon, New York City Council Speaker Julie Menin  Thursday that the council will vote on the Delivery Protection Act (DPA) on December 17. The legislation, a priority for Mayor Zohran Mamdani and the International Brotherhood of Teamsters, wo",
+      "pubDate": "2026-12-11T21:05:51.978Z",
       "domain": "politics",
       "source": "Jacobin"
     },
     {
-      "title": "Construction Unions Are Seeking Compromise on Data Centers",
-      "link": "https://jacobin.com/2026/12/building-trade-unions-data-centers-ai",
-      "summary": "Grinding through fifty-eight-hour workweeks to build an Amazon data center at the edge of Silicon Valley, Electrical Workers (IBEW) steward Andres Gutierrez couldn’t wait to get off the job. “We’re working on top of each other — guys end up yelling at each other all the time to move ladders,” he sai",
-      "pubDate": "2026-12-10T17:46:51.899Z",
+      "title": "Spinosaurs Engaged in Fierce Face-Biting Battles",
+      "link": "https://nautil.us/spinosaurs-engaged-in-fierce-face-biting-battles-1287554/",
+      "summary": "A jawbone offers clues to spinosaur-on-spinosaur violence\nThe post Spinosaurs Engaged in Fierce Face-Biting Battles appeared first on Nautilus.",
+      "pubDate": "Fri, 11 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "A Look at Yo-Yo Dieting at the Molecular Level",
+      "link": "https://nautil.us/a-look-at-yo-yo-dieting-at-the-molecular-level-1287551/",
+      "summary": "The fat cells of people who lose and regain weight may be different  \nThe post A Look at Yo-Yo Dieting at the Molecular Level appeared first on Nautilus.",
+      "pubDate": "Fri, 11 Dec 2026 19:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Tony Gilroy’s Behemoth! Is a Love Letter to Human Artistry",
+      "link": "https://jacobin.com/2026/12/behemoth-film-review-art-gilroy",
+      "summary": "There’s a scene late in Tony Gilroy’s new film, , in which a fifteen-year-old musical prodigy named Viv (Alexa Swinton) invites renowned middle-aged cellist Alex Serian (Pedro Pascal) to help her with a piece she’s composing. She tells him she’s been sampling online cello music, but now, in order to",
+      "pubDate": "2026-12-11T17:25:49.922Z",
       "domain": "politics",
       "source": "Jacobin"
+    },
+    {
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.            \nThe post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+      "pubDate": "Fri, 11 Dec 2026 16:15:03 +0000",
+      "domain": "science",
+      "source": "Quanta"
+    },
+    {
+      "title": "Health Care Unions Are Taking On the University of California",
+      "link": "https://jacobin.com/2026/12/university-california-hospitals-labor-organizing",
+      "summary": "In the Emergency Department (ED) at the Parnassus campus of the University of California, San Francisco (UCSF), a man with a wound incurred surfing in the nearby Pacific Ocean receives a midnight surgery in a dimly lit hallway. In the ensuing days, he contracts a serious infection — and a .six-figur",
+      "pubDate": "2026-12-11T16:00:50.161Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "How Spy Satellites Helped Prevent Nuclear War",
+      "link": "https://daily.jstor.org/how-spy-satellites-helped-prevent-nuclear-war/",
+      "summary": "During the Cold War, Eisenhower’s “Freedom of Space” doctrine transformed military reconnaissance into a means of preserving peace.\nThe post How Spy Satellites Helped Prevent Nuclear War appeared first on JSTOR Daily.",
+      "pubDate": "Fri, 11 Dec 2026 14:27:25 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
+    },
+    {
+      "title": "The vindication of Ernst Mach?",
+      "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+      "summary": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled\n- by Katharine Mullen\nRead on Aeon",
+      "pubDate": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "domain": "philosophy",
+      "source": "Aeon"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "link": "https://arxiv.org/abs/2612.15599",
+      "summary": "arXiv:2612.15599v1 Announce Type: new \nAbstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemin",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "link": "https://arxiv.org/abs/2612.15625",
+      "summary": "arXiv:2612.15625v1 Announce Type: new \nAbstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEB",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "link": "https://arxiv.org/abs/2612.15631",
+      "summary": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal",
+      "pubDate": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "domain": "science",
+      "source": "arXiv: cs.AI"
     },
     {
       "title": "\"All things NOUN\"",
@@ -535,14 +591,6 @@
       "pubDate": "Thu, 10 Dec 2026 17:38:05 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "The Postliberals Aren’t Finished Yet",
-      "link": "https://jacobin.com/2026/12/postliberalism-gurman-authoritarian-right-dig",
-      "summary": "Postliberalism isn’t a coherent doctrine so much as an amalgam of several different tendencies: ethnonationalism on the Israeli model; Catholic integralism, which would subordinate state power to a theocratic moral vision; and reactionary feminism, which wants a return to traditional gender roles. W",
-      "pubDate": "2026-12-10T16:53:25.360Z",
-      "domain": "politics",
-      "source": "Jacobin"
     },
     {
       "title": "Six Short Stories for a Complicated Christmas",
@@ -601,28 +649,12 @@
       "source": "JSTOR Daily"
     },
     {
-      "title": "The mystery of ‘Green Arabia’",
-      "link": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
-      "summary": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate\n- by Aeon Video\nWatch on Aeon",
-      "pubDate": "Wed, 09 Dec 2026 11:01:00 GMT",
-      "domain": "philosophy",
-      "source": "Aeon"
-    },
-    {
       "title": "Licence to Share: A Q&amp;A with Creative Commons at 25\n",
       "link": "https://publicdomainreview.org/blog/2026/12/q&a-with-creative-commons-at-25",
       "summary": "A quarter century after its founding, Creative Commons reflects on its origins, its evolution as an organisation, and the challenges facing the commons in the age of AI.",
       "pubDate": "Tue, 08 Dec 2026 17:02:00 GMT",
       "domain": "history",
       "source": "Public Domain Review"
-    },
-    {
-      "title": "The Humanities as a Compass in a Post-Truth World",
-      "link": "https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/",
-      "summary": "Understanding the emotional forces behind our beliefs is just as important as distinguishing fact from fiction.\nThe post The Humanities as a Compass in a Post-Truth World appeared first on JSTOR Daily.",
-      "pubDate": "Tue, 08 Dec 2026 14:47:00 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
     },
     {
       "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
@@ -647,14 +679,6 @@
       "pubDate": "Sun, 06 Dec 2026 12:18:15 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
-      "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
-      "summary": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom.            \nThe post ‘They Should Be Dead’: How Snow Insects Survive Freezing Temps first appeared on Quanta Magazine",
-      "pubDate": "Fri, 04 Dec 2026 15:16:26 +0000",
-      "domain": "science",
-      "source": "Quanta"
     },
     {
       "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
@@ -705,25 +729,25 @@
       "source": "Sapiens"
     },
     {
-      "title": "Between reconciliation and recurrence: a qualitative content analysis of conflict and resolution strategies in adolescent romantic relationships",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2047516",
-      "summary": "Conflict is common in adolescent romantic relationships, and its resolution is related to the strategies used and the roles they play in interactions between partners. This study aimed to understand conflicts and conflict resolution strategies in romantic relationships among adolescents aged 15–17 y",
+      "title": "Critical factors affecting teachers’ involvement in service-learning: insights from multinomial logistic regression and dominance analyses",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1993012",
+      "summary": "This study examines the key factors affecting secondary school teachers’ involvement in service-learning using multinomial logistic regression and dominance analysis. The sample comprised 762 teachers from 50 secondary schools in Hong Kong. After controlling for other variables, multinomial logistic",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Soft air, living body: a review of pneumatic wearable interaction systems for embodied cognition research",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1966765",
-      "summary": "ObjectiveThis systematic review examines how pneumatic wearable technologies have been studied in relation to embodied experience, with particular attention to the distinction between demonstrated experiential outcomes and proposed psychological relevance.MethodsFollowing PRISMA principles, studies ",
+      "title": "Household chores and psychological distress among Chinese junior high school students: a repeated cross-sectional analysis of academic pressure, sleep problems, and gender",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2016228",
+      "summary": "BackgroundHousehold chores are routine in adolescence, but it is unclear whether time spent on them covaries with psychological distress and whether academic pressure or sleep problems account for part of this covariance. We examined these questions in Chinese junior high school students, treating g",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Patterns of discordance in positive youth development and well-being: caring-confidence and social support-life satisfaction among adolescents and young adults",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1965080",
-      "summary": "IntroductionAdolescence and emerging adulthood are periods of intensive psychosocial development during which social resources and positive youth development (PYD) assets are generally associated with better psychological wellbeing. However, favorable levels of selected resources do not necessarily ",
+      "title": "Understanding parental support and child physical activity in Latino families of children with and without disabilities",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1924944",
+      "summary": "PurposeThis study examined whether the association between parental support for physical activity and child physical activity differed by child disability status among Latino families. It also examined how Theory of Planned Behavior (TPB) constructs were associated with parental support among Latino",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -731,64 +755,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261216
+      "headline": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
+      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "splice": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261234
     },
     {
-      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-      "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
-      "splice": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges in the void where the revolutionary lives in the gap which separates technical progress from social totality.",
-      "seed": 20261217
+      "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "splice": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "seed": 20261235
     },
     {
-      "headline": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "Jerusalem bakers struggle to keep traditional bread heritage alive the system notes that an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261218
-    },
-    {
-      "headline": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "Can a government-backed telecoms company weaken Yemen’s Houthis? despite traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261219
-    },
-    {
-      "headline": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It.",
-      "fragment": "The simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "splice": "Violent Youth Crime Is Up in NYC. More Cops Haven’t Solved It. while the simulacrum is never that which conceals the truth—it is the truth which conceals that there is none. The simulacrum is true.",
-      "seed": 20261220
+      "headline": "How Should the Left Respond to Youth Crime?",
+      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "splice": "How Should the Left Respond to Youth Crime? ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "seed": 20261236
     },
     {
       "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "fragment": "Traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran because traditional psychoanalysis enclosed the libidinal investments of desire in the familial triangle.",
-      "seed": 20261221
+      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "seed": 20261237
     },
     {
-      "headline": "Trading Away Our Humanity to Artificial Intelligence",
+      "headline": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
       "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Trading Away Our Humanity to Artificial Intelligence consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261222
+      "splice": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261238
     },
     {
-      "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "splice": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
-      "seed": 20261223
+      "headline": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile despite why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261239
     },
     {
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "headline": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261224
+      "splice": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261240
     },
     {
-      "headline": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261225
+      "headline": "Palestinians Doubt New Israeli Leader Will Stop Settler Attacks",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Palestinians Doubt New Israeli Leader Will Stop Settler Attacks underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261241
+    },
+    {
+      "headline": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "fragment": "It is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
+      "splice": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital the signal resolves into it is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
+      "seed": 20261242
+    },
+    {
+      "headline": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
+      "splice": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide which is to say we live in a world where there is more and more information, and less and less meaning.",
+      "seed": 20261243
     }
   ]
 }
