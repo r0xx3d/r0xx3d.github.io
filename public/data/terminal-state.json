@@ -1,246 +1,246 @@
 {
-  "generated_at": "2026-12-16T16:51:32.715Z",
+  "generated_at": "2026-12-16T23:51:04.934Z",
   "threat_intel": {
     "cisa_kev": [
       {
-        "cveID": "CVE-2026-142119",
-        "vendorProject": "ONLYOFFICE",
-        "product": "Workspace",
-        "vulnerabilityName": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-        "dateAdded": "2026-12-15",
-        "shortDescription": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+        "cveID": "CVE-2022-32793",
+        "vendorProject": "Apple",
+        "product": "Multiple Products",
+        "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-18",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-        "cwes": [
-          "CWE-345",
-          "CWE-502"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-123903",
-        "vendorProject": "Broadcom",
-        "product": "VMware vCenter Server",
-        "vulnerabilityName": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-        "dateAdded": "2026-12-15",
-        "shortDescription": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-18",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-        "cwes": [
-          "CWE-287"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-140097",
-        "vendorProject": "Vite",
-        "product": "Vite",
-        "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
-        "dateAdded": "2026-12-11",
-        "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-14",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-        "cwes": [
-          "CWE-116"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-136858",
-        "vendorProject": "JetBrains",
-        "product": "TeamCity",
-        "vulnerabilityName": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-        "dateAdded": "2026-12-10",
-        "shortDescription": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-13",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-        "cwes": [
-          "CWE-639"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-147577",
-        "vendorProject": "Fortinet",
-        "product": "FortiAnalyzer and FortiManager",
-        "vulnerabilityName": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-        "dateAdded": "2026-12-10",
-        "shortDescription": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-13",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-        "cwes": [
-          "CWE-287"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-0342",
-        "vendorProject": "Palo Alto Networks",
-        "product": "PAN-OS",
-        "vulnerabilityName": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-        "dateAdded": "2026-12-10",
-        "shortDescription": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-24",
+        "dueDate": "2026-12-19",
         "knownRansomwareCampaignUse": "Unknown",
         "forensicTriage": "No",
-        "notes": "https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+        "notes": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+        "cwes": [
+          "CWE-787"
+        ]
+      },
+      {
+        "cveID": "CVE-2022-26771",
+        "vendorProject": "Apple",
+        "product": "Multiple Products",
+        "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+        "cwes": [
+          "CWE-787"
+        ]
+      },
+      {
+        "cveID": "CVE-2024-3157",
+        "vendorProject": "Google",
+        "product": "Chromium",
+        "vulnerabilityName": "Google Chromium Out-of-Bounds Write Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html ; https://issues.chromium.org/issues/331237485 ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/5EW66LXDACTB5FCHLUPZOGD2KA2J62Q2/ ; https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/EVEJEW7UCSUSK2J2FYQRZZPI74P2D3JP/ ; ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+        "cwes": [
+          "CWE-787"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-120017",
+        "vendorProject": "SAP",
+        "product": "NetWeaver AS ABAP and ABAP Platform",
+        "vulnerabilityName": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://me.sap.com/notes/3849308 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
         "cwes": [
           "CWE-347"
         ]
       },
       {
-        "cveID": "CVE-2026-105519",
-        "vendorProject": "Microsoft",
-        "product": "Windows",
-        "vulnerabilityName": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-        "dateAdded": "2026-12-10",
-        "shortDescription": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-13",
+        "cveID": "CVE-2025-29927",
+        "vendorProject": "Vercel",
+        "product": "Next.js",
+        "vulnerabilityName": "Vercel Next.js Improper Authorization Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+        "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+        "dueDate": "2026-12-19",
         "knownRansomwareCampaignUse": "Unknown",
         "forensicTriage": "Yes",
-        "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+        "notes": "https://github.com/vercel/next.js/security/advisories/GHSA-f82v-jwr5-mffw ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
         "cwes": [
-          "CWE-41"
+          "CWE-285"
         ]
       },
       {
-        "cveID": "CVE-2026-23871",
-        "vendorProject": "Meta Platforms",
-        "product": "WhatsApp",
-        "vulnerabilityName": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+        "cveID": "CVE-2026-86934",
+        "vendorProject": "Claris",
+        "product": "FileMaker Server",
+        "vulnerabilityName": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-23",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.claris.com/s/answerview?anum=000049217&language=en_US ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+        "cwes": [
+          "CWE-693"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-58072",
+        "vendorProject": "Veeam",
+        "product": "Service Provider Console",
+        "vulnerabilityName": "Veeam Service Provider Console Path Traversal Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+        "cwes": [
+          "CWE-22"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-58073",
+        "vendorProject": "Veeam",
+        "product": "Service Provider Console",
+        "vulnerabilityName": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.veeam.com/kb4893 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+        "cwes": [
+          "CWE-288"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-41225",
+        "vendorProject": "F5",
+        "product": "BIG-IP",
+        "vulnerabilityName": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://my.f5.com/manage/s/article/K000160916 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+        "cwes": [
+          "CWE-648"
+        ]
+      },
+      {
+        "cveID": "CVE-2025-54249",
+        "vendorProject": "Adobe",
+        "product": "Experience Manager",
+        "vulnerabilityName": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-30",
         "knownRansomwareCampaignUse": "Unknown",
         "forensicTriage": "No",
-        "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-        "cwes": [
-          "CWE-20"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-52910",
-        "vendorProject": "Linux",
-        "product": "Kernel",
-        "vulnerabilityName": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-12",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-        "cwes": [
-          "CWE-362"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-142748",
-        "vendorProject": "Microsoft",
-        "product": ".NET Framework",
-        "vulnerabilityName": "Microsoft .NET Framework Code Injection Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-12",
-        "knownRansomwareCampaignUse": "Known",
-        "forensicTriage": "Yes",
-        "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-        "cwes": [
-          "CWE-94"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-145717",
-        "vendorProject": "F5",
-        "product": "BIG-IP APM",
-        "vulnerabilityName": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-12",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://my.f5.com/manage/s/article/K000163963 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-        "cwes": [
-          "CWE-95"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-144435",
-        "vendorProject": "F5",
-        "product": "AI Guardrails and Red Team",
-        "vulnerabilityName": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-23",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://my.f5.com/manage/s/article/K000163962 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+        "notes": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
         "cwes": [
           "CWE-918"
         ]
       },
       {
-        "cveID": "CVE-2026-131530",
-        "vendorProject": "Cisco",
-        "product": "Secure Email Gateway",
-        "vulnerabilityName": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-        "dateAdded": "2026-12-09",
-        "shortDescription": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+        "cveID": "CVE-2025-4576",
+        "vendorProject": "Liferay",
+        "product": "Portal and DXP",
+        "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-12",
+        "dueDate": "2026-12-19",
         "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-        "cwes": [
-          "CWE-95"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-145693",
-        "vendorProject": "Microsoft",
-        "product": "Exchange Server",
-        "vulnerabilityName": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-        "dateAdded": "2026-12-07",
-        "shortDescription": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-10",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "Immediately apply and verify Microsoft’s recommended mitigations. Apply the permanent security update as soon as it becomes available. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693 ; https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+        "forensicTriage": "No",
+        "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
         "cwes": [
           "CWE-79"
         ]
       },
       {
-        "cveID": "CVE-2026-139934",
-        "vendorProject": "Microsoft",
-        "product": "Azure API Management (APIM)",
-        "vulnerabilityName": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-        "dateAdded": "2026-12-04",
-        "shortDescription": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+        "cveID": "CVE-2025-4123",
+        "vendorProject": "Grafana",
+        "product": "Grafana",
+        "vulnerabilityName": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-07",
+        "dueDate": "2026-12-30",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://grafana.com/security/security-advisories/cve-2025-4123/ ; https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+        "cwes": [
+          "CWE-79",
+          "CWE-601"
+        ]
+      },
+      {
+        "cveID": "CVE-2025-4388",
+        "vendorProject": "Liferay",
+        "product": "Portal and DXP",
+        "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+        "cwes": [
+          "CWE-79"
+        ]
+      },
+      {
+        "cveID": "CVE-2025-46337",
+        "vendorProject": "ADOdb",
+        "product": "ADOdb",
+        "vulnerabilityName": "ADOdb SQL Injection Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
         "knownRansomwareCampaignUse": "Unknown",
         "forensicTriage": "Yes",
-        "notes": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+        "notes": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
         "cwes": [
-          "CWE-863"
+          "CWE-89"
+        ]
+      },
+      {
+        "cveID": "CVE-2024-38474",
+        "vendorProject": "Apache",
+        "product": "HTTP Server",
+        "vulnerabilityName": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+        "cwes": [
+          "CWE-116"
         ]
       }
     ],
@@ -248,18 +248,74 @@
   },
   "world_monitor": [
     {
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:46:13 GMT",
-      "source": "BBC",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility."
+      "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:38:57 +0000",
+      "source": "Al Jazeera",
+      "summary": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme's original intent."
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:32:00 +0000",
+      "source": "Al Jazeera",
+      "summary": "Waste collection services were disrupted in the Lebanese capital after Hezbollah supporters blocked access to a landfill"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:40:10 GMT",
+      "pubDate": "Wed, 16 Dec 2026 21:50:42 GMT",
       "source": "BBC",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
+    },
+    {
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:48:39 +0000",
+      "source": "Al Jazeera",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies."
+    },
+    {
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:04:10 +0000",
+      "source": "Al Jazeera",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began."
+    },
+    {
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "pubDate": "Wed, 16 Dec 2026 20:59:38 +0000",
+      "source": "Al Jazeera",
+      "summary": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations."
+    },
+    {
+      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "pubDate": "Wed, 16 Dec 2026 20:51:08 +0000",
+      "source": "NYT World",
+      "summary": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape."
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 20:46:34 GMT",
+      "source": "BBC",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+    },
+    {
+      "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+      "pubDate": "Wed, 16 Dec 2026 19:45:25 +0000",
+      "source": "NYT World",
+      "summary": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters."
+    },
+    {
+      "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+      "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 19:26:16 GMT",
+      "source": "BBC",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
     },
     {
       "title": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
@@ -269,53 +325,11 @@
       "summary": "A group of abortion providers argues that the Democrats’ signature effort to enshrine the protections of Roe v. Wade doesn’t go far enough.\nThe post Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo” appeared first on The Inte"
     },
     {
-      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:20:50 +0000",
-      "source": "Al Jazeera",
-      "summary": "Israeli army says fire on peacekeepers in Syria was 'inadvertent', UN confirms deaths and injuries, says investigating."
-    },
-    {
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:15:23 +0000",
-      "source": "Al Jazeera",
-      "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza"
-    },
-    {
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:14:11 +0000",
-      "source": "Al Jazeera",
-      "summary": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel."
-    },
-    {
-      "title": "Israeli forces raid school, detain students in occupied West Bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:07:43 +0000",
-      "source": "Al Jazeera",
-      "summary": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school."
-    },
-    {
-      "title": "US states seek moratorium on AI development without safeguards",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:55:41 +0000",
-      "source": "Al Jazeera",
-      "summary": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place."
-    },
-    {
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
       "link": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
       "pubDate": "Wed, 16 Dec 2026 15:53:20 +0000",
       "source": "Bellingcat",
       "summary": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here. Livio Spani, Nicole Kies, Mathis Noizet and Riccardo Giannardi from Bellingcat’s volunteer community contributed to this report. In Septemb"
-    },
-    {
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "pubDate": "Wed, 16 Dec 2026 15:38:52 +0000",
-      "source": "NYT World",
-      "summary": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia."
     },
     {
       "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
@@ -332,7 +346,7 @@
       "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
     },
     {
-      "title": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
       "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
       "pubDate": "Wed, 16 Dec 2026 14:21:56 GMT",
       "source": "BBC",
@@ -360,13 +374,6 @@
       "summary": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism."
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 10:02:36 GMT",
-      "source": "BBC",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation."
-    },
-    {
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
       "link": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector/",
       "pubDate": "Wed, 16 Dec 2026 10:00:00 +0000",
@@ -386,13 +393,6 @@
       "pubDate": "Tue, 15 Dec 2026 22:15:22 +0000",
       "source": "The Intercept",
       "summary": "The far-right Freedom Caucus revolted against renewing FISA’s warrantless spying powers, while Democratic leadership didn’t take a position.\nThe post Hakeem Jeffries Was Ready to Cave on Domestic Spy Law, but Freedom Caucus Forced Johnson to Pull Vot"
-    },
-    {
-      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-      "pubDate": "Tue, 15 Dec 2026 16:29:07 +0000",
-      "source": "NYT World",
-      "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale."
     },
     {
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
@@ -424,6 +424,13 @@
     }
   ],
   "syndication": [
+    {
+      "title": "Pluralistic: More of something worse (16 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/16/see-you-in-2027/",
+      "pubDate": "Wed, 16 Dec 2026 22:54:32 +0000",
+      "author": "Pluralistic",
+      "content": "Today's links More of something worse: Market power plus automation equals enshittification. Hey look at this: Delights to delectate. Object permanence: Moorcock on subversive sf; Tolkein on South Africa; London cops say Occupy is as bad as Al Qaeda; UMG and Google have a secret takedown deal; \"Fold"
+    },
     {
       "title": "Hacking the Law",
       "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
@@ -467,13 +474,6 @@
       "content": "Today's links Daddy-daughter podcast, 2026 edition: A parenting time-series. Hey look at this: Delights to delectate. Object permanence: Queen plans SMS Christmas speech; Pirates of Hollywood; What tech bosses should say to Trump; Federal Wallet Inspectors; Bill Gates v DRM; Memoir of Gitmo child; S"
     },
     {
-      "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
-      "link": "https://pluralistic.net/2026/12/12/vaderism/",
-      "pubDate": "Sat, 12 Dec 2026 19:01:54 +0000",
-      "author": "Pluralistic",
-      "content": "Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding \"biological hazard\"; SCOTUS on patents for practicing medicine; Google Groups rescu"
-    },
-    {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "pubDate": "Fri, 11 Dec 2026 13:07:34 +0000",
@@ -490,26 +490,50 @@
   ],
   "syndicate_journal": [
     {
-      "title": "The Union Organizers Go to Washington",
-      "link": "https://jacobin.com/2026/12/congress-union-members-pro-act",
-      "summary": "When a young artist named Claire Valdez moved to New York City, she wanted to be able to make art. But, she tells , “it’s impossible to do that unless you have a weekend. Time off. That’s what I was really hoping to find in a job. You come to New York, and you just work every single day.” When she g",
-      "pubDate": "2026-12-16T15:55:46.314Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Why Your Holiday Memories Keep Changing",
-      "link": "https://nautil.us/why-your-holiday-memories-keep-changing-1287668/",
-      "summary": "And how misremembering together can be a gift\nThe post Why Your Holiday Memories Keep Changing appeared first on Nautilus.",
-      "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "title": "“Ghosts Tried to Murder Me”",
+      "link": "https://nautil.us/ghosts-tried-to-murder-me-1287693/",
+      "summary": "A conversation with Danish neuroscientist and author Baland Jalal about the demons people encounter in the borderlands of sleep\nThe post “Ghosts Tried to Murder Me” appeared first on Nautilus.",
+      "pubDate": "Wed, 16 Dec 2026 22:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
     {
-      "title": "Who’s Afraid of the Political Machine?",
-      "link": "https://jacobin.com/2026/12/whos-afraid-of-the-political-machine",
-      "summary": "My four decades of teaching urban politics overlapped with the field’s reassessment of the “political machine.” For the first half to two-thirds of the twentieth century, scholars, pundits, and the opinionated public treated the notion as a pejorative. It connoted a type of governance characterized ",
-      "pubDate": "2026-12-16T15:00:00.000Z",
+      "title": "The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way",
+      "link": "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688/",
+      "summary": "Stars on stars on stars\nThe post The Gaia Telescope Has Produced a Two-Billion Star Map of the Milky Way appeared first on Nautilus.",
+      "pubDate": "Wed, 16 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Neanderthals Removed the Flesh From Their Dead—But Why?",
+      "link": "https://nautil.us/neanderthals-removed-the-flesh-from-their-dead-but-why-1287677/",
+      "summary": "Was it cannibalism or culture?\nThe post Neanderthals Removed the Flesh From Their Dead—But Why? appeared first on Nautilus.",
+      "pubDate": "Wed, 16 Dec 2026 19:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Ken Paff: “Organizing Is Magic”",
+      "link": "https://jacobin.com/2026/12/paff-teamsters-democratic-union-history",
+      "summary": "Ken Paff, who died this week, leaves behind one of the most remarkable legacies of any American labor organizer of the past half century. A veteran of the civil rights movement, a longtime socialist, and a Cleveland truck driver, Paff helped found Teamsters for a Democratic Union (TDU) in 1976 and b",
+      "pubDate": "2026-12-16T17:50:58.981Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "Anwar Shaikh and the New School’s Economics Tradition",
+      "link": "https://jacobin.com/2026/12/shaikh-economics-law-politics-capitalism",
+      "summary": "This essay is both personal and intellectual. I was a student of Anwar Shaikh, and I had the privilege of working closely with him; he chaired my dissertation committee. Like many others, I am deeply aware of the legacy he has left behind.\nI saw him about a week before he died. It was a heartbreakin",
+      "pubDate": "2026-12-16T16:57:00.476Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "The Union Organizers Go to Washington",
+      "link": "https://jacobin.com/2026/12/congress-union-members-pro-act",
+      "summary": "When a young artist named Claire Valdez moved to New York City, she wanted to be able to make art. But, she tells , “it’s impossible to do that unless you have a weekend. Time off. That’s what I was really hoping to find in a job. You come to New York, and you just work every single day.” When she g",
+      "pubDate": "2026-12-16T15:55:46.314Z",
       "domain": "politics",
       "source": "Jacobin"
     },
@@ -530,28 +554,12 @@
       "source": "JSTOR Daily"
     },
     {
-      "title": "The Birth of France’s Identity Politics",
-      "link": "https://jacobin.com/2026/12/france-mitterrand-culture-national-identity",
-      "summary": "Many would prefer that we be admired for the power of our industry or the number of our guns. But we are in such need of esteem that they make do in a pinch with an admiration of our literature.\n — Jean-Paul Sartre, “The Nationalization of Literature,” 1945\n\nThe beloved French poet and screenwriter ",
-      "pubDate": "2026-12-16T14:18:15.858Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "Good AI predictions",
       "link": "https://languagelog.ldc.upenn.edu/nll/?p=74768&utm_source=rss&utm_medium=rss&utm_campaign=good-ai-predictions",
       "summary": "That's I.J. Good in the early 1960s, with \"Speculations Concerning the First Ultraintelligent Machine\". It starts this way: The survival of man depends on the early construction of an ultraintelligent machine. In order to design an nltraintelligent machine we need to understand more about the human ",
       "pubDate": "Wed, 16 Dec 2026 13:08:56 +0000",
       "domain": "linguistics",
       "source": "Language Log"
-    },
-    {
-      "title": "Eighteen Approachable, Enjoyable Books About Mathematicians",
-      "link": "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650/",
-      "summary": "These books celebrate the human face of math\nThe post Eighteen Approachable, Enjoyable Books About Mathematicians appeared first on Nautilus.",
-      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "Plato’s ship of state",
@@ -584,14 +592,6 @@
       "pubDate": "Wed, 16 Dec 2026 00:00:00 -0500",
       "domain": "science",
       "source": "arXiv: cs.AI"
-    },
-    {
-      "title": "How Bats See Around Corners",
-      "link": "https://nautil.us/how-bats-see-around-corners-1287647/",
-      "summary": "They can use acoustic “mirrors”\nThe post How Bats See Around Corners appeared first on Nautilus.",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "How Indian Textiles Changed the World",
@@ -757,63 +757,63 @@
   "misinfo_toilet": [
     {
       "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261232
-    },
-    {
-      "headline": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261233
-    },
-    {
-      "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261234
-    },
-    {
-      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261235
-    },
-    {
-      "headline": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261236
-    },
-    {
-      "headline": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Supreme Court Opened the Door for Huge Numbers of Lawsuits Against Private ICE Jails despite why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261237
-    },
-    {
-      "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "On Trump’s G20 Stage, Europe Remained in the Wings ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261238
-    },
-    {
-      "headline": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran despite it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
       "seed": 20261239
     },
     {
-      "headline": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-      "fragment": "It is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
-      "splice": "France's National Rally rejects call not to attend Auschwitz survivor tribute the signal resolves into it is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
+      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge not unlike why do men fight for their servitude as stubbornly as though it were their salvation?",
       "seed": 20261240
     },
     {
-      "headline": "Israeli forces raid school, detain students in occupied West Bank",
-      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
-      "splice": "Israeli forces raid school, detain students in occupied West Bank which is to say we live in a world where there is more and more information, and less and less meaning.",
+      "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "fragment": "Pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
+      "splice": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor which is to say pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
       "seed": 20261241
+    },
+    {
+      "headline": "Google agrees to $1bn settlement over AI use in schools",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "Google agrees to $1bn settlement over AI use in schools meanwhile an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261242
+    },
+    {
+      "headline": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+      "fragment": "Antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
+      "splice": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief therefore antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
+      "seed": 20261243
+    },
+    {
+      "headline": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis despite in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261244
+    },
+    {
+      "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "fragment": "The power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "splice": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap in the void where the power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "seed": 20261245
+    },
+    {
+      "headline": "On Trump’s G20 Stage, Europe Remained in the Wings",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "On Trump’s G20 Stage, Europe Remained in the Wings ...as simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261246
+    },
+    {
+      "headline": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo”",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "Leading Abortion Group Rejects Democrats’ Plan to Restore Roe “Status Quo” the system notes that why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261247
+    },
+    {
+      "headline": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "fragment": "It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "splice": "Thousands Flee by Sea as Haiti Gang Raid Unravels despite it is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "seed": 20261248
     }
   ]
 }
