@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:35:13.781Z",
+  "generated_at": "2026-12-18T09:16:25.159Z",
   "threat_intel": {
     "cisa_kev": [
       {
@@ -33,6 +33,22 @@
         "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
         "cwes": [
           "CWE-862"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-133146",
+        "vendorProject": "Ping Identity",
+        "product": "PingAM",
+        "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+        "cwes": [
+          "CWE-184"
         ]
       },
       {
@@ -227,131 +243,115 @@
           "CWE-79",
           "CWE-601"
         ]
-      },
-      {
-        "cveID": "CVE-2025-4388",
-        "vendorProject": "Liferay",
-        "product": "Portal and DXP",
-        "vulnerabilityName": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-        "dateAdded": "2026-12-16",
-        "shortDescription": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-19",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-        "cwes": [
-          "CWE-79"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:29:17 GMT",
-      "source": "BBC",
-      "summary": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\"."
-    },
-    {
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:16:08 +0000",
-      "source": "Al Jazeera",
-      "summary": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds."
-    },
-    {
-      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-      "link": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:28:15 +0000",
-      "source": "Al Jazeera",
-      "summary": "Protesters denounce political repression, rising living costs and deteriorating public services."
-    },
-    {
-      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "link": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:17:15 +0000",
-      "source": "Al Jazeera",
-      "summary": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care."
-    },
-    {
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:09:44 +0000",
-      "source": "Al Jazeera",
-      "summary": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files."
-    },
-    {
-      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:07:28 +0000",
-      "source": "Al Jazeera",
-      "summary": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control."
-    },
-    {
-      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "pubDate": "Thu, 17 Dec 2026 17:53:11 +0000",
+      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "pubDate": "Fri, 18 Dec 2026 09:02:25 +0000",
       "source": "NYT World",
-      "summary": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
+      "summary": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties."
     },
     {
-      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-      "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-      "pubDate": "Thu, 17 Dec 2026 17:34:05 +0000",
-      "source": "NYT World",
-      "summary": "The International Criminal Court’s first public charges in Venezuela accuse two men of overseeing torture, rape and persecution. Both remain in government roles."
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 08:44:43 +0000",
+      "source": "Al Jazeera",
+      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs."
     },
     {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "pubDate": "Thu, 17 Dec 2026 17:17:26 +0000",
-      "source": "NYT World",
-      "summary": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk."
-    },
-    {
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 15:55:52 GMT",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 08:22:27 GMT",
       "source": "BBC",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
+      "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
     },
     {
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 15:54:00 GMT",
-      "source": "BBC",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions."
-    },
-    {
-      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
-      "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
-      "pubDate": "Thu, 17 Dec 2026 15:04:01 +0000",
+      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+      "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+      "pubDate": "Fri, 18 Dec 2026 08:15:18 +0000",
       "source": "NYT World",
-      "summary": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering."
+      "summary": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might."
     },
     {
-      "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "pubDate": "Thu, 17 Dec 2026 15:03:19 +0000",
+      "title": "World Arabic Language Day: The push to promote Modern Standard Arabic",
+      "link": "https://www.aljazeera.com/features/2026/12/18/world-arabic-language-day-the-push-to-promote-modern-standard-arabic?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 08:11:17 +0000",
+      "source": "Al Jazeera",
+      "summary": "This year, the 'rich linguistic and cultural heritage' of the language spoken by 500 million is being celebrated."
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 08:07:32 GMT",
+      "source": "BBC",
+      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
+    },
+    {
+      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:57:35 +0000",
+      "source": "Al Jazeera",
+      "summary": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation."
+    },
+    {
+      "title": "Expert picks apart Trump’s defence of Epstein files veto",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/expert-picks-apart-trumps-defence-of-epstein-files-veto?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:54:49 +0000",
+      "source": "Al Jazeera",
+      "summary": "Expert picks apart Trump’s defence of Epstein files veto"
+    },
+    {
+      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:49:13 +0000",
+      "source": "Al Jazeera",
+      "summary": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria."
+    },
+    {
+      "title": "What to Know About the Air India Flight 171 Crash Investigation",
+      "link": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+      "pubDate": "Fri, 18 Dec 2026 06:48:20 +0000",
       "source": "NYT World",
-      "summary": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office."
+      "summary": "More than a year since the deadly disaster, the authorities have offered little explanation. But the findings of a final investigation could come out soon."
     },
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 14:55:05 GMT",
-      "source": "BBC",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "pubDate": "Fri, 18 Dec 2026 06:16:22 +0000",
+      "source": "NYT World",
+      "summary": "The exhaustive final report from a royal commission probe on the worst terrorist attack in Australia detailed the prevalence of antisemitism but said there was no intelligence failure."
     },
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Thu, 17 Dec 2026 11:20:14 GMT",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 05:44:39 GMT",
       "source": "BBC",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+    },
+    {
+      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "pubDate": "Fri, 18 Dec 2026 05:01:12 +0000",
+      "source": "NYT World",
+      "summary": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations."
+    },
+    {
+      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 03:13:59 GMT",
+      "source": "BBC",
+      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years."
+    },
+    {
+      "title": "We've never seen this many cyber-attacks. This is why they're happening",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 18 Dec 2026 00:32:48 GMT",
+      "source": "BBC",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
     },
     {
       "title": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
@@ -491,10 +491,26 @@
   ],
   "syndicate_journal": [
     {
-      "title": "We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before",
-      "link": "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703/",
-      "summary": "From a time when stars were made differently\nThe post We’ve Never Seen a Galaxy as Chemically “Pristine” as This One Before appeared first on Nautilus.",
-      "pubDate": "Thu, 17 Dec 2026 19:00:00 +0000",
+      "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+      "link": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+      "summary": "Science refutes what Spinal Tap might suggest \nThe post Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death? appeared first on Nautilus.",
+      "pubDate": "Thu, 17 Dec 2026 23:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Will GLP-1s Help Reduce Emissions?",
+      "link": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
+      "summary": "A new study finds mixed results\nThe post Will GLP-1s Help Reduce Emissions? appeared first on Nautilus.",
+      "pubDate": "Thu, 17 Dec 2026 22:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Stone Tools Point to Stalled Human Migration Out of Africa",
+      "link": "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708/",
+      "summary": "100,000 years ago an advantageous climate window proved to be too narrow\nThe post Stone Tools Point to Stalled Human Migration Out of Africa appeared first on Nautilus.",
+      "pubDate": "Thu, 17 Dec 2026 20:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
@@ -505,14 +521,6 @@
       "pubDate": "2026-12-17T18:03:30.677Z",
       "domain": "politics",
       "source": "Jacobin"
-    },
-    {
-      "title": "Meet the “Pit Bull of Raptors”",
-      "link": "https://nautil.us/meet-the-pit-bull-of-raptors-1287700/",
-      "summary": "The robust predator stalked the swamps of Cretaceous Canada\nThe post Meet the “Pit Bull of Raptors” appeared first on Nautilus.",
-      "pubDate": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "Israel’s Forever Wars Will Keep Going Under Eisenkot",
@@ -529,14 +537,6 @@
       "pubDate": "2026-12-17T15:34:10.084Z",
       "domain": "politics",
       "source": "Jacobin"
-    },
-    {
-      "title": "What Was the Star of Bethlehem?",
-      "link": "https://nautil.us/what-was-the-star-of-bethlehem-1287696/",
-      "summary": "It’s proved to be a frustrating puzzle for astronomers for centuries\nThe post What Was the Star of Bethlehem? appeared first on Nautilus.",
-      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "The Irreverent History of a Christmas Tradition",
@@ -561,30 +561,6 @@
       "pubDate": "Thu, 17 Dec 2026 11:00:00 GMT",
       "domain": "philosophy",
       "source": "Aeon"
-    },
-    {
-      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
-      "link": "https://arxiv.org/abs/2612.25152",
-      "summary": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph in",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "link": "https://arxiv.org/abs/2612.25160",
-      "summary": "arXiv:2612.25160v1 Announce Type: new \nAbstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted pro",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "link": "https://arxiv.org/abs/2612.25177",
-      "summary": "arXiv:2612.25177v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationsh",
-      "pubDate": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "domain": "science",
-      "source": "arXiv: cs.AI"
     },
     {
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
@@ -731,25 +707,25 @@
       "source": "Sapiens"
     },
     {
-      "title": "Cognitive illusions and existential suffering: Advaita and Dvaita Vedanta’s disputes on Avidyā through a psychological well-being lens",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1953386",
-      "summary": "IntroductionAn individual’s psychological well-being and philosophical perspectives depend heavily on their cognitive appraisal of reality. While the contemporary clinical paradigms treat emotional suffering predominantly as behavioural or affective dysfunction, in parallel, the Vedic tradition of I",
+      "title": "Knowledge structure and trend dynamics in basketball psychology: a systematic mapping review using multi-database topic modeling",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1955579",
+      "summary": "IntroductionBasketball psychology has expanded rapidly; however, its knowledge structure and the trajectories of its themes have not been quantitatively mapped across databases. This systematic mapping review identified the field’s latent topic structure and traced the rise and decline of its themes",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Chinese vocal works integration, self-efficacy, and deliberate practice: a three-wave study of vocal performance and learning outcomes among music students",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2009537",
-      "summary": "IntroductionChinese vocal works constitute a central component of conservatory and university vocal training in China, yet their educational value is often discussed in cultural or repertorial terms rather than tested through psychological mechanisms of learning. This study examined whether systemat",
+      "title": "Interacting with AI dialogue agents in educational games: Chinese college students' behavioral intention based on an extended TPB model integrating AI awareness, evaluation, aesthetics, and perceived strengths",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2035701",
+      "summary": "IntroductionAI dialogue agents hold significant potential for use in educational games. However, their adoption depends on a complex interplay of cognitive, emotional, and social factors, and empirical research in this area remains limited. This study integrates the Theory of Planned Behavior (TPB) ",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "When aggregation masks heterogeneity: higher- and lower-order personal values and employee voice in Thailand",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1974493",
-      "summary": "IntroductionResearch on the dispositional antecedents of employee voice has focused primarily on personality traits, leaving personal values largely unexamined. Applying Schwartz’s refined values theory, which distinguishes 19 lower-order values nested within four higher-order values, this explorato",
+      "title": "Resilience, interpersonal behaviors, and wellbeing in sub-elite athletes: a structural equation modeling approach",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1966112",
+      "summary": "Subjective well-being in competitive sports can be linked to individual psychological resources and interpersonal experiences within the sporting environment. The objective was to determine whether resilience and interpersonal behaviors predict well-being among soccer players participating in the 20",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -757,64 +733,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran despite it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "seed": 20261236
-    },
-    {
-      "headline": "US House votes to approve Chinese car ban, sends to Trump",
+      "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "US House votes to approve Chinese car ban, sends to Trump not unlike why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261237
+      "splice": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says consequently why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261227
     },
     {
-      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "fragment": "Pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
-      "splice": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says which is to say pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
-      "seed": 20261238
+      "headline": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "fragment": "Art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "splice": "Germany Is Set to Give Vast New Powers to Intelligence Agencies the system notes that art is everywhere, since artifice is at the very heart of reality. And so art is dead.",
+      "seed": 20261228
     },
     {
-      "headline": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "Why did Donald Trump veto the Epstein files transparency bill? meanwhile an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261239
-    },
-    {
-      "headline": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota",
-      "fragment": "Antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
-      "splice": "Second Pretti Shooter Dodged Charges Because Feds Refused to Hand Over Docs to Minnesota therefore antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
-      "seed": 20261240
-    },
-    {
-      "headline": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "Qatar grant aims to ease Gaza’s fuel crisis despite in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261241
+      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261229
     },
     {
       "headline": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
-      "fragment": "The power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
-      "splice": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped in the void where the power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
-      "seed": 20261242
+      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "splice": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
+      "seed": 20261230
     },
     {
-      "headline": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
-      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
-      "splice": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges ...as simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
-      "seed": 20261243
+      "headline": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "splice": "Qatar continuing mediation efforts between US and Iran, prime minister says ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
+      "seed": 20261231
     },
     {
-      "headline": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "headline": "What to Know About the Air India Flight 171 Crash Investigation",
+      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "splice": "What to Know About the Air India Flight 171 Crash Investigation therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "seed": 20261232
+    },
+    {
+      "headline": "World Arabic Language Day: The push to promote Modern Standard Arabic",
       "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "How Iran Uses Billions in Gold to Evade U.S. Sanctions the system notes that why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261244
+      "splice": "World Arabic Language Day: The push to promote Modern Standard Arabic in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261233
     },
     {
-      "headline": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel",
-      "fragment": "It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
-      "splice": "The New York Times Is Eagerly Laundering a Post-Netanyahu Israel despite it is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
-      "seed": 20261245
+      "headline": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset despite why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261234
+    },
+    {
+      "headline": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "splice": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
+      "seed": 20261235
+    },
+    {
+      "headline": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261236
     }
   ]
 }
