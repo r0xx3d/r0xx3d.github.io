@@ -1,14 +1,46 @@
 {
-  "generated_at": "2026-12-22T13:50:27.685Z",
+  "generated_at": "2026-12-22T20:43:04.533Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-138442",
+        "vendorProject": "ServiceNow",
+        "product": "ServiceNow AI Platform",
+        "vulnerabilityName": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+        "dateAdded": "2026-12-22",
+        "shortDescription": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-25",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+        "cwes": [
+          "CWE-470"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-145459",
+        "vendorProject": "Apple",
+        "product": "iOS and iPadOS",
+        "vulnerabilityName": "Apple iOS and iPadOS SQL Injection Vulnerability",
+        "dateAdded": "2026-12-22",
+        "shortDescription": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-25",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://support.apple.com/en-us/150281 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+        "cwes": [
+          "CWE-89"
+        ]
+      },
       {
         "cveID": "CVE-2026-152070",
         "vendorProject": "Acronis",
         "product": "Acronis Backup",
         "vulnerabilityName": "Acronis Backup Improper Authorization Vulnerability",
         "dateAdded": "2026-12-18",
-        "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+        "shortDescription": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2027-01-01",
         "knownRansomwareCampaignUse": "Unknown",
@@ -210,140 +242,115 @@
         "cwes": [
           "CWE-184"
         ]
-      },
-      {
-        "cveID": "CVE-2022-32793",
-        "vendorProject": "Apple",
-        "product": "Multiple Products",
-        "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-        "dateAdded": "2026-12-16",
-        "shortDescription": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-19",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://support.apple.com/en-us/HT213345 ; https://support.apple.com/en-us/HT213340 ; https://support.apple.com/en-us/HT213342 ; https://support.apple.com/en-us/HT213346 ; https://support.apple.com/kb/HT213446 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-        "cwes": [
-          "CWE-787"
-        ]
-      },
-      {
-        "cveID": "CVE-2022-26771",
-        "vendorProject": "Apple",
-        "product": "Multiple Products",
-        "vulnerabilityName": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-        "dateAdded": "2026-12-16",
-        "shortDescription": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-19",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://support.apple.com/en-us/HT213258 ; https://support.apple.com/en-us/HT213253 ; https://support.apple.com/en-us/HT213254 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-        "cwes": [
-          "CWE-787"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Israeli students shave heads in solidarity with detained Palestinian",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:36:17 +0000",
-      "source": "Al Jazeera",
-      "summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi"
-    },
-    {
-      "title": "Israeli drone strike kills three in central Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza?traffic_source=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:36:01 +0000",
-      "source": "Al Jazeera",
-      "summary": "This is a breaking news story."
-    },
-    {
-      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:31:45 +0000",
-      "source": "Al Jazeera",
-      "summary": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks."
-    },
-    {
-      "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-      "pubDate": "Tue, 22 Dec 2026 13:26:38 +0000",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "pubDate": "Tue, 22 Dec 2026 20:41:36 +0000",
       "source": "NYT World",
-      "summary": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation."
+      "summary": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent."
     },
     {
-      "title": "China warns the US over threats to Cuba. What can it do?",
-      "link": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do?traffic_source=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:05:01 +0000",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 20:04:03 GMT",
+      "source": "BBC",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+    },
+    {
+      "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 20:01:27 +0000",
       "source": "Al Jazeera",
-      "summary": "Beijing and Havana have long been allies but a US fuel blockade on Cuba has pushed them closer together."
+      "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US."
     },
     {
-      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "pubDate": "Tue, 22 Dec 2026 13:04:17 +0000",
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 19:57:51 +0000",
+      "source": "Al Jazeera",
+      "summary": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino."
+    },
+    {
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 19:51:49 GMT",
+      "source": "BBC",
+      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+    },
+    {
+      "title": "Can the war in Sudan widen into a regional conflict?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 19:40:30 +0000",
+      "source": "Al Jazeera",
+      "summary": "Fighting spreads across the country causing more deaths and displacement."
+    },
+    {
+      "title": "Jerusalem Daily: French FM visits Gaza crossing",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 19:39:23 +0000",
+      "source": "Al Jazeera",
+      "summary": "France’s foreign minister says Gaza’s blockade is lifted, but five babies have died from the cold this winter."
+    },
+    {
+      "title": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+      "pubDate": "Tue, 22 Dec 2026 19:30:41 +0000",
+      "source": "Al Jazeera",
+      "summary": "A video from an Israeli classroom is going viral after students denied Palestinians’ humanity and rights."
+    },
+    {
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "pubDate": "Tue, 22 Dec 2026 19:28:04 +0000",
       "source": "NYT World",
-      "summary": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare."
-    },
-    {
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:00:55 +0000",
-      "source": "Al Jazeera",
-      "summary": "Israel's new prime minister refuses to halt Gaza attacks before Florida talks as daily killings rise."
-    },
-    {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:57:35 GMT",
-      "source": "BBC",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
-    },
-    {
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:47:13 GMT",
-      "source": "BBC",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
-    },
-    {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:47:12 GMT",
-      "source": "BBC",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead."
-    },
-    {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:11:00 GMT",
-      "source": "BBC",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+      "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe."
     },
     {
       "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
       "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "pubDate": "Tue, 22 Dec 2026 10:57:52 +0000",
+      "pubDate": "Tue, 22 Dec 2026 18:31:08 +0000",
       "source": "NYT World",
       "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods."
     },
     {
-      "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
-      "pubDate": "Tue, 22 Dec 2026 10:01:41 +0000",
-      "source": "NYT World",
-      "summary": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement."
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 17:58:06 GMT",
+      "source": "BBC",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
     },
     {
-      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-      "pubDate": "Tue, 22 Dec 2026 10:00:39 +0000",
+      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+      "pubDate": "Tue, 22 Dec 2026 16:46:22 +0000",
       "source": "NYT World",
-      "summary": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations."
+      "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe."
+    },
+    {
+      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+      "pubDate": "Tue, 22 Dec 2026 15:48:40 +0000",
+      "source": "NYT World",
+      "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power."
+    },
+    {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 15:18:27 GMT",
+      "source": "BBC",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+    },
+    {
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 22 Dec 2026 14:38:28 GMT",
+      "source": "BBC",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
     },
     {
       "title": "Sailors Suffer Amid Navy Mental Health Crisis",
@@ -351,13 +358,6 @@
       "pubDate": "Tue, 22 Dec 2026 10:00:00 +0000",
       "source": "The Intercept",
       "summary": "More than 70 percent of combat-deployed sailors on one aircraft carrier suffered depression, anxiety, or PTSD, a previously unreported study reveals.\nThe post Sailors Suffer Amid Navy Mental Health Crisis appeared first on The Intercept."
-    },
-    {
-      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 06:00:17 GMT",
-      "source": "BBC",
-      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
     },
     {
       "title": "An Update on The Intercept’s Secure Tipline",
@@ -490,12 +490,60 @@
   ],
   "syndicate_journal": [
     {
-      "title": "Measles Misinformation Through the Ages",
-      "link": "https://nautil.us/measles-misinformation-through-the-ages-1287787/",
-      "summary": "RFK Jr. was far from the first to mislead about the dangerous childhood disease\nThe post Measles Misinformation Through the Ages appeared first on Nautilus.",
-      "pubDate": "Tue, 22 Dec 2026 13:00:00 +0000",
+      "title": "Colombia’s Far-Right Leader Has Chosen War Over Peace",
+      "link": "https://jacobin.com/2026/12/war-espriella-farc-peace-agreement",
+      "summary": "In the early morning of August 27, five Israeli-made Kfir jets and six Brazilian-made Super Tucano jets descended to drop a series of  on a guerrilla encampment near the small town of El Retorno in the Colombian department of Guaviare. The target was the Jorge Suárez Briceño bloc of Revolutionary Ar",
+      "pubDate": "2026-12-22T19:48:56.805Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework",
+      "link": "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833/",
+      "summary": "And we finally tracked it down\nThe post The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework appeared first on Nautilus.",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
+    },
+    {
+      "title": "Bargaining for Our Common Planet",
+      "link": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
+      "summary": "It’s old news that the climate movement is in deep trouble. Every day, we seem to pass a horrific new milestone:  on record, highest , strongest  yet. The rollback of the Inflation Reduction Act’s key provisions was a devastation, and even after their midterm wins, Democrats don’t want to  about cli",
+      "pubDate": "2026-12-22T18:57:58.956Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "Unlocking the Secrets of the Smallest Grains of Sand",
+      "link": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
+      "summary": "You might not look at sand the same way again\nThe post Unlocking the Secrets of the Smallest Grains of Sand appeared first on Nautilus.",
+      "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Jacobin’s Favorite Books We Read in 2026",
+      "link": "https://jacobin.com/2026/12/best-books-2026-literature-history-theory",
+      "summary": "2026 was a year when phrases like “postliterate society” and “the end of reading” were thrown around with alarming regularity. Call us old-fashioned, chopped, even unc: here at , we still read books. Here are some picks from our editors, columnists, and regular contributors that run the gamut from l",
+      "pubDate": "2026-12-22T16:23:34.848Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System",
+      "link": "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816/",
+      "summary": "It’s the heliosphere’s world, we’re just living in it\nThe post NASA Has Discovered Some Strange New Structures at the Edges of Our Solar System appeared first on Nautilus.",
+      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "The CrossFit Ideology",
+      "link": "https://daily.jstor.org/the-crossfit-ideology/",
+      "summary": "Behind the high-intensity workouts lies a philosophy of self-improvement rooted in neoliberal ideas about individual success.\nThe post The CrossFit Ideology appeared first on JSTOR Daily.",
+      "pubDate": "Tue, 22 Dec 2026 14:47:40 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
     },
     {
       "title": "Mapping our dynamic minds",
@@ -530,30 +578,6 @@
       "source": "arXiv: cs.AI"
     },
     {
-      "title": "99-Million-Year-Old Hairy Snail Found Trapped in Amber",
-      "link": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809/",
-      "summary": "Hairy snails are more common than you might think\nThe post 99-Million-Year-Old Hairy Snail Found Trapped in Amber appeared first on Nautilus.",
-      "pubDate": "Mon, 21 Dec 2026 22:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "When Glass Frog Dads Play Favorites",
-      "link": "https://nautil.us/when-glass-frog-dads-play-favorites-1287806/",
-      "summary": "As clutch sizes rise, younger eggs get preferential care\nThe post When Glass Frog Dads Play Favorites appeared first on Nautilus.",
-      "pubDate": "Mon, 21 Dec 2026 21:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "It’s Too Easy to Paint Serbia as Eternally Nationalist",
-      "link": "https://jacobin.com/2026/12/student-list-foreign-policy-nationalist",
-      "summary": "In the weeks since the surprise election victory of Serbia’s student movement, ousting authoritarian president Aleksandar Vučić, international commentators have focused on the many questions surrounding the new government’s foreign policy. They have made Serbia’s nationalist past and present a centr",
-      "pubDate": "2026-12-21T20:03:37.594Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
       "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
       "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.            \nThe post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
@@ -562,28 +586,12 @@
       "source": "Quanta"
     },
     {
-      "title": "US Companies Are Behind the Technologies of Death in Gaza",
-      "link": "https://jacobin.com/2026/12/tech-workers-protest-gaza-microsoft",
-      "summary": "The controversy around Microsoft’s contracts with Israel’s military won’t go away. While on stage at this month’s Game Awards 2026 in Los Angeles,  developer Jake Strasser  a boycott of Microsoft’s Xbox until the company ceases complicity in Israel’s genocide of Palestinians. Microsoft  by saying it",
-      "pubDate": "2026-12-21T15:23:41.466Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "Percy Shelley’s Steamboat Dreams",
       "link": "https://daily.jstor.org/percy-shelleys-steamboat-dreams/",
       "summary": "The Romantic poet hoped to harness the power of steam to spread his revolutionary message.\nThe post Percy Shelley’s Steamboat Dreams appeared first on JSTOR Daily.",
       "pubDate": "Mon, 21 Dec 2026 14:57:40 +0000",
       "domain": "history",
       "source": "JSTOR Daily"
-    },
-    {
-      "title": "What We Lost With the Decline of Mass Parties",
-      "link": "https://jacobin.com/2026/12/the-partys-over",
-      "summary": "When Alexis de Tocqueville toured the United States in the early 1830s, he was astounded by the degree of democratic participation in American society. He wrote memorably of New England town meetings, of citizens serving on juries, and of impromptu assemblies to determine how to repair a road. The s",
-      "pubDate": "2026-12-21T14:38:01.953Z",
-      "domain": "politics",
-      "source": "Jacobin"
     },
     {
       "title": "Lost and found",
@@ -616,14 +624,6 @@
       "pubDate": "Fri, 18 Dec 2026 14:37:27 +0000",
       "domain": "science",
       "source": "Quanta"
-    },
-    {
-      "title": "The Irreverent History of a Christmas Tradition",
-      "link": "https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/",
-      "summary": "For centuries, the Mexican American tradition of Los Pastores has brought the story of the Nativity to life through humor and political satire.\nThe post The Irreverent History of a Christmas Tradition appeared first on JSTOR Daily.",
-      "pubDate": "Thu, 17 Dec 2026 14:57:00 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
     },
     {
       "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
@@ -730,17 +730,17 @@
       "source": "Sapiens"
     },
     {
-      "title": "Creating meaning, viewing art: asymmetric longitudinal associations between active and passive art engagement and Psychological Health among Chinese art students",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2016853",
-      "summary": "ObjectiveThis study examined the asymmetric longitudinal associations of Active Creative Engagement and Passive Art Viewing Engagement with Psychological Health among Chinese art students, focusing on the parallel and sequential indirect pathways through Sense of Meaning and Emotion Regulation.Metho",
+      "title": "When typology meets social conventions: negotiating formal address among Russian heritage speakers in Germany and Israel",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1785004",
+      "summary": "This study presents the first comparative analysis of politeness strategies in heritage Russian in contact with two typologically distinct societal languages: German and Hebrew. Focusing on formal address forms in business and academic settings, it explores how structural and pragmatic contrasts bet",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Effects of human-machine collaboration in education on student learning outcomes: a systematic review and meta-analysis",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1946419",
-      "summary": "BackgroundHuman–machine collaboration in education (HMCE) – reciprocal instructional arrangements in which teachers and students work with AI systems, intelligent tutors or educational robots – has expanded rapidly, yet evidence on its effects on learning remains fragmented.ObjectiveTo estimate the ",
+      "title": "What open data cannot establish about collaborative dialogue, executive function, and higher-order thinking in piano training: an evidence-mapping and identifiability study for AI-supported instruction",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2031513",
+      "summary": "BackgroundCollaborative dialogue is widely proposed as a pathway to higher-order thinking, and artificial-intelligence (AI) tools now analyse talk and participate in it as dialogue partners. Yet no open dataset measures dialogue, executive function (EF), and a transferable higher-order outcome in th",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -756,64 +756,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "Israeli students shave heads in solidarity with detained Palestinian",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "Israeli students shave heads in solidarity with detained Palestinian ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261235
-    },
-    {
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Sailors Suffer Amid Navy Mental Health Crisis therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261236
-    },
-    {
-      "headline": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261237
-    },
-    {
-      "headline": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote despite why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261238
-    },
-    {
-      "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261239
-    },
-    {
-      "headline": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261240
-    },
-    {
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "fragment": "It is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
-      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge the signal resolves into it is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
-      "seed": 20261241
-    },
-    {
-      "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
-      "splice": "US Congress passes AI chip export restrictions in wake of Nvidia scandal which is to say we live in a world where there is more and more information, and less and less meaning.",
+      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
+      "fragment": "Pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
+      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  which is to say pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
       "seed": 20261242
     },
     {
-      "headline": "China warns the US over threats to Cuba. What can it do?",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "China warns the US over threats to Cuba. What can it do? underneath why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "headline": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM meanwhile an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
       "seed": 20261243
     },
     {
-      "headline": "An Update on The Intercept’s Secure Tipline",
-      "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "splice": "An Update on The Intercept’s Secure Tipline while it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
+      "headline": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "fragment": "Antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
+      "splice": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’ therefore antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
       "seed": 20261244
+    },
+    {
+      "headline": "Can the war in Sudan widen into a regional conflict?",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Can the war in Sudan widen into a regional conflict? despite in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261245
+    },
+    {
+      "headline": "An Update on The Intercept’s Secure Tipline",
+      "fragment": "The power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "splice": "An Update on The Intercept’s Secure Tipline in the void where the power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "seed": 20261246
+    },
+    {
+      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "Sailors Suffer Amid Navy Mental Health Crisis ...as simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261247
+    },
+    {
+      "headline": "Israeli student says he’d rather be a Nazi than an Arab in school debate",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "Israeli student says he’d rather be a Nazi than an Arab in school debate the system notes that why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261248
+    },
+    {
+      "headline": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+      "fragment": "It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "splice": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief despite it is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "seed": 20261249
+    },
+    {
+      "headline": "What we know about Ukraine's new ballistic missile",
+      "fragment": "Over the past thirty years, capitalist realism has successfully installed a 'business ontology' in which it is simply obvious that everything in society should be run as a business.",
+      "splice": "What we know about Ukraine's new ballistic missile as if over the past thirty years, capitalist realism has successfully installed a 'business ontology' in which it is simply obvious that everything in society should be run as a business.",
+      "seed": 20261250
+    },
+    {
+      "headline": "China and EU criticise US move to restrict AI chip exports",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "China and EU criticise US move to restrict AI chip exports consequently simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261251
     }
   ]
 }
