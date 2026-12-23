@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-23T09:41:02.817Z",
+  "generated_at": "2026-12-23T18:48:22.539Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-156442",
+        "vendorProject": "Quantum",
+        "product": "CatDV",
+        "vulnerabilityName": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "dateAdded": "2026-12-23",
+        "shortDescription": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+        "cwes": [
+          "CWE-89"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-156441",
+        "vendorProject": "Quantum",
+        "product": "CatDV",
+        "vulnerabilityName": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "dateAdded": "2026-12-23",
+        "shortDescription": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+        "cwes": [
+          "CWE-306"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-125615",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-23",
+        "shortDescription": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+        "cwes": [
+          "CWE-78"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-144980",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "dateAdded": "2026-12-23",
+        "shortDescription": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-26",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+        "cwes": [
+          "CWE-203"
+        ]
+      },
       {
         "cveID": "CVE-2026-138442",
         "vendorProject": "ServiceNow",
@@ -177,103 +241,122 @@
         "cwes": [
           "CWE-1188"
         ]
-      },
-      {
-        "cveID": "CVE-2026-155112",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
-        "cwes": [
-          "CWE-78"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-151754",
-        "vendorProject": "Barracuda Networks",
-        "product": "Email Security Gateway (ESG)",
-        "vulnerabilityName": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-        "dateAdded": "2026-12-17",
-        "shortDescription": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-20",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-        "cwes": [
-          "CWE-78",
-          "CWE-306"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-154269",
-        "vendorProject": "Drupal",
-        "product": "Core",
-        "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
-        "dateAdded": "2026-12-17",
-        "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-20",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-        "cwes": [
-          "CWE-862"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-133146",
-        "vendorProject": "Ping Identity",
-        "product": "PingAM",
-        "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-        "dateAdded": "2026-12-17",
-        "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-20",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-        "cwes": [
-          "CWE-184"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire ",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 09:23:59 GMT",
+      "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT",
       "source": "BBC",
-      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands."
     },
     {
-      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-      "pubDate": "Wed, 23 Dec 2026 09:11:30 +0000",
+      "title": "Argentina approves tax breaks to attract AI data centre investment",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+      "pubDate": "Wed, 23 Dec 2026 17:36:55 +0000",
       "source": "Al Jazeera",
-      "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua."
+      "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies."
     },
     {
-      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-      "link": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss",
-      "pubDate": "Wed, 23 Dec 2026 08:42:43 +0000",
+      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
       "source": "Al Jazeera",
-      "summary": "The expansion of anti-boycott legislation has been pushed by the Israeli government."
+      "summary": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments."
     },
     {
-      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss",
-      "pubDate": "Wed, 23 Dec 2026 08:33:21 +0000",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT",
+      "source": "BBC",
+      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+    },
+    {
+      "title": "People in Lebanon adapt to protests and road closures",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:38:11 +0000",
       "source": "Al Jazeera",
-      "summary": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season."
+      "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week."
+    },
+    {
+      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:34:23 +0000",
+      "source": "Al Jazeera",
+      "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians."
+    },
+    {
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "pubDate": "Wed, 23 Dec 2026 16:14:08 +0000",
+      "source": "NYT World",
+      "summary": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu."
+    },
+    {
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:12:58 +0000",
+      "source": "Al Jazeera",
+      "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands."
+    },
+    {
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 16:02:19 GMT",
+      "source": "BBC",
+      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+    },
+    {
+      "title": "He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation.",
+      "link": "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+      "pubDate": "Wed, 23 Dec 2026 15:57:06 +0000",
+      "source": "The Intercept",
+      "summary": "The arrest came about a week after Mayor Zohran Mamdani disbanded the notorious SRG unit in an effort to decouple protest policing and counterterror work. \nThe post He Brought a Protest Banner to a Parade. The NYPD Launched a Terrorism Investigation."
+    },
+    {
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "pubDate": "Wed, 23 Dec 2026 15:47:29 +0000",
+      "source": "NYT World",
+      "summary": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire."
+    },
+    {
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "pubDate": "Wed, 23 Dec 2026 15:46:51 +0000",
+      "source": "NYT World",
+      "summary": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”"
+    },
+    {
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "pubDate": "Wed, 23 Dec 2026 14:32:15 +0000",
+      "source": "NYT World",
+      "summary": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia."
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 12:36:17 GMT",
+      "source": "BBC",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+    },
+    {
+      "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+      "link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
+      "pubDate": "Wed, 23 Dec 2026 12:00:00 +0000",
+      "source": "The Intercept",
+      "summary": "Tom Engelhardt predicted 20 years ago that in a war on Iran, the “nature of the catastrophe will be evident on day one.” He was right.\nThe post This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War appeared first on The "
+    },
+    {
+      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+      "pubDate": "Wed, 23 Dec 2026 10:19:19 +0000",
+      "source": "NYT World",
+      "summary": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together."
     },
     {
       "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
@@ -283,81 +366,11 @@
       "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
     },
     {
-      "title": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
-      "pubDate": "Wed, 23 Dec 2026 07:55:34 +0000",
-      "source": "Al Jazeera",
-      "summary": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response"
-    },
-    {
-      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
-      "pubDate": "Wed, 23 Dec 2026 07:55:25 +0000",
-      "source": "Al Jazeera",
-      "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports."
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 06:15:28 GMT",
-      "source": "BBC",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 01:08:35 GMT",
-      "source": "BBC",
-      "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
-    },
-    {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 00:36:26 GMT",
-      "source": "BBC",
-      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
-    },
-    {
-      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "pubDate": "Tue, 22 Dec 2026 23:21:32 +0000",
-      "source": "NYT World",
-      "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump."
-    },
-    {
       "title": "At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans",
       "link": "https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/",
       "pubDate": "Tue, 22 Dec 2026 21:22:24 +0000",
       "source": "The Intercept",
       "summary": "A parade of top officials convened at Trump’s swanky private beach club to discuss regime change schemes in Cuba.\nThe post At Secret Mar-a-Lago Meetings, Top Trump Officials Hatch Cuba Regime Change Plans appeared first on The Intercept."
-    },
-    {
-      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "pubDate": "Tue, 22 Dec 2026 19:28:05 +0000",
-      "source": "NYT World",
-      "summary": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe."
-    },
-    {
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "pubDate": "Tue, 22 Dec 2026 18:31:08 +0000",
-      "source": "NYT World",
-      "summary": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods."
-    },
-    {
-      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-      "pubDate": "Tue, 22 Dec 2026 16:46:23 +0000",
-      "source": "NYT World",
-      "summary": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe."
-    },
-    {
-      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-      "pubDate": "Tue, 22 Dec 2026 15:48:40 +0000",
-      "source": "NYT World",
-      "summary": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power."
     },
     {
       "title": "Sailors Suffer Amid Navy Mental Health Crisis",
@@ -372,20 +385,6 @@
       "pubDate": "Mon, 21 Dec 2026 19:33:01 +0000",
       "source": "The Intercept",
       "summary": "The only Signal tipline for The Intercept is Theintercept_tips.01.\nThe post An Update on The Intercept’s Secure Tipline appeared first on The Intercept."
-    },
-    {
-      "title": "U.S. Troops Get More Lenient Sentences for Sex Crimes When They're Closer to Retirement",
-      "link": "https://theintercept.com/2026/12/21/military-sexual-assault-retirement-hegseth/",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 +0000",
-      "source": "The Intercept",
-      "summary": "An analysis of more than 650 cases found that sexual assault convictions in the military result in less jail time for service members nearing retirement. The problem has gotten worse under Pete Hegseth.\nThe post U.S. Troops Get More Lenient Sentences"
-    },
-    {
-      "title": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote",
-      "link": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
-      "pubDate": "Sun, 20 Dec 2026 18:02:37 +0000",
-      "source": "The Intercept",
-      "summary": "After a vote on Matt Zandi’s nomination was withdrawn, Trump’s controversial EEOC pick will face an uphill battle in a Democratic Senate.\nThe post Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote appeared first on Th"
     },
     {
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
@@ -425,6 +424,13 @@
   ],
   "syndication": [
     {
+      "title": "Anthropic’s Offer to Fund Biology Research",
+      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "pubDate": "2026-12-23T12:01:00.000Z",
+      "author": "Schneier on Security",
+      "content": "This essay was written with Barath Raghavan, and originally appeared in The Guardian.\nAI is coming for biology.\nLast week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic "
+    },
+    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "pubDate": "Mon, 21 Dec 2026 23:05:56 +0000",
@@ -444,13 +450,6 @@
       "pubDate": "2026-12-18T22:03:46.000Z",
       "author": "Schneier on Security",
       "content": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing.\nOne comment: “42:59 Slight traffic accident results in ink explosion and zoomies.”\nAs usual, you can also use this squid post to talk about the security stories in the news that "
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "pubDate": "2026-12-18T12:01:55.000Z",
-      "author": "Schneier on Security",
-      "content": "This technology isn’t new, but now it’s commonly available:\n6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents"
     },
     {
       "title": "Pluralistic: More of something worse (16 Dec 2026)",
@@ -490,52 +489,76 @@
   ],
   "syndicate_journal": [
     {
-      "title": "The Colorful Science Behind a Peacock’s Shimmer",
-      "link": "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829/",
-      "summary": "Iridescence in bird feathers relies on perfect stacking\nThe post The Colorful Science Behind a Peacock’s Shimmer appeared first on Nautilus.",
-      "pubDate": "Tue, 22 Dec 2026 21:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Colombia’s Far-Right Leader Has Chosen War Over Peace",
-      "link": "https://jacobin.com/2026/12/war-espriella-farc-peace-agreement",
-      "summary": "In the early morning of August 27, five Israeli-made Kfir jets and six Brazilian-made Super Tucano jets descended to drop a series of  on a guerrilla encampment near the small town of El Retorno in the Colombian department of Guaviare. The target was the Jorge Suárez Briceño bloc of Revolutionary Ar",
-      "pubDate": "2026-12-22T19:48:56.805Z",
+      "title": "Health Care Will Define the 2028 Election",
+      "link": "https://jacobin.com/2026/12/health-care-costs-presidency-democrats",
+      "summary": "Six news stories from recent weeks:\nIn , “The Affordable Care Act exchanges are shrinking”Axios\nFrom , “Disney, Albertsons and More Big Employers Drop Spouses From Company Health Plans”Bloomberg\nIn , Half of state Medicaid programs expect budget deficits in 2027: KFF”Healthcare Dive“\nIn , Americans ",
+      "pubDate": "2026-12-23T17:24:11.845Z",
       "domain": "politics",
       "source": "Jacobin"
     },
     {
-      "title": "The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework",
-      "link": "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833/",
-      "summary": "And we finally tracked it down\nThe post The Milky Way’s Last Galactic Collision Let Loose a Stellar Firework appeared first on Nautilus.",
-      "pubDate": "Tue, 22 Dec 2026 19:00:00 +0000",
+      "title": "El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms",
+      "link": "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864/",
+      "summary": "Warming oceans expand, raising sea level and making storms all the more dangerous, as California saw in 2026\nThe post El Niño Only Drove Part of 2026’s Extraordinary Heat and Storms appeared first on Nautilus.",
+      "pubDate": "Wed, 23 Dec 2026 17:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
     {
-      "title": "Bargaining for Our Common Planet",
-      "link": "https://jacobin.com/2026/12/climate-transition-labor-fossil-fuels",
-      "summary": "It’s old news that the climate movement is in deep trouble. Every day, we seem to pass a horrific new milestone:  on record, highest , strongest  yet. The rollback of the Inflation Reduction Act’s key provisions was a devastation, and even after their midterm wins, Democrats don’t want to  about cli",
-      "pubDate": "2026-12-22T18:57:58.956Z",
+      "title": "NYC Taxi Drivers Have a New Plan for the Affordability Crisis",
+      "link": "https://jacobin.com/2026/12/nyc-taxi-driver-cooperative-insurance",
+      "summary": "On Sunday afternoon, more than 520 New York City taxi and for-hire vehicle drivers gathered at the Five Star Banquet Hall in Long Island City to lay the groundwork for what organizers say will be the first driver-owned insurance company of its kind in the country. The tables were set with white tabl",
+      "pubDate": "2026-12-23T16:51:23.711Z",
       "domain": "politics",
       "source": "Jacobin"
     },
     {
-      "title": "Unlocking the Secrets of the Smallest Grains of Sand",
-      "link": "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824/",
-      "summary": "You might not look at sand the same way again\nThe post Unlocking the Secrets of the Smallest Grains of Sand appeared first on Nautilus.",
-      "pubDate": "Tue, 22 Dec 2026 17:00:00 +0000",
+      "title": "The Second Congress of Soviets and the Making of a Myth",
+      "link": "https://jacobin.com/2026/12/dustbin-history-trotsky-congress-soviet",
+      "summary": "It is perhaps the most dramatic and iconic scene of the October Revolution of 1917. At the Second Congress of Soviets in Petrograd, the Bolshevik Leon Trotsky points his finger at the exit and thunders to the Menshevik Iulii Martov: “Go! You are miserable bankrupts who belong in the dustbin of histo",
+      "pubDate": "2026-12-23T15:56:05.743Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "The Year Mathematics Changed Forever",
+      "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+      "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.             \nThe post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+      "pubDate": "Wed, 23 Dec 2026 15:18:59 +0000",
+      "domain": "science",
+      "source": "Quanta"
+    },
+    {
+      "title": "The Ancient Genetics of the Real-Life ‘Dune’ Sandworms",
+      "link": "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837/",
+      "summary": "Their genomes harken back to the oldest animals on Earth\nThe post The Ancient Genetics of the Real-Life ‘Dune’ Sandworms appeared first on Nautilus.",
+      "pubDate": "Wed, 23 Dec 2026 15:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
     {
-      "title": "Jacobin’s Favorite Books We Read in 2026",
-      "link": "https://jacobin.com/2026/12/best-books-2026-literature-history-theory",
-      "summary": "2026 was a year when phrases like “postliterate society” and “the end of reading” were thrown around with alarming regularity. Call us old-fashioned, chopped, even unc: here at , we still read books. Here are some picks from our editors, columnists, and regular contributors that run the gamut from l",
-      "pubDate": "2026-12-22T16:23:34.848Z",
-      "domain": "politics",
-      "source": "Jacobin"
+      "title": "Who is the Black Man in Washington Crossing the Delaware?",
+      "link": "https://daily.jstor.org/who-is-the-black-man-in-washington-crossing-the-delaware/",
+      "summary": "The identity of an anonymous oarsman has long intrigued historians, but his inclusion may be more significant than his name.\nThe post Who is the Black Man in Washington Crossing the Delaware? appeared first on JSTOR Daily.",
+      "pubDate": "Wed, 23 Dec 2026 14:45:00 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
+    },
+    {
+      "title": "The Best Images from the James Webb Space Telescope",
+      "link": "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840/",
+      "summary": "On the fifth anniversary of its launch\nThe post The Best Images from the James Webb Space Telescope appeared first on Nautilus.",
+      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Penny, here",
+      "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
+      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano\n- by Aeon Video\nWatch on Aeon",
+      "pubDate": "Wed, 23 Dec 2026 11:01:00 GMT",
+      "domain": "philosophy",
+      "source": "Aeon"
     },
     {
       "title": "The CrossFit Ideology",
@@ -578,34 +601,10 @@
       "source": "Aeon"
     },
     {
-      "title": "The hominin in the mirror",
-      "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’\n- by Peter Sahlins\nRead on Aeon",
-      "pubDate": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "domain": "philosophy",
-      "source": "Aeon"
-    },
-    {
-      "title": "Satish Gujral and the Making of Modern India",
-      "link": "https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/",
-      "summary": "The celebrated painter and architect transformed personal and collective trauma into a powerful body of work.\nThe post Satish Gujral and the Making of Modern India appeared first on JSTOR Daily.",
-      "pubDate": "Fri, 18 Dec 2026 14:38:00 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
-    },
-    {
       "title": "Why Does Nature Rhyme?",
       "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
       "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature.             \nThe post Why Does Nature Rhyme? first appeared on Quanta Magazine",
       "pubDate": "Fri, 18 Dec 2026 14:37:27 +0000",
-      "domain": "science",
-      "source": "Quanta"
-    },
-    {
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids.            \nThe post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
-      "pubDate": "Wed, 16 Dec 2026 14:55:43 +0000",
       "domain": "science",
       "source": "Quanta"
     },
@@ -706,25 +705,25 @@
       "source": "Sapiens"
     },
     {
-      "title": "The association between social support and psychological resilience among university students: a meta-analysis of effect sizes and measurement-related moderators",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1932032",
-      "summary": "ObjectiveThis meta-analysis aimed to quantitatively synthesize this association and examine sources of heterogeneity, with particular attention to measurement-related differences.MethodsA systematic search of Web of Science Core Collection and Scopus databases (2000–2026) identified eligible studies",
-      "pubDate": "",
-      "domain": "psychology",
-      "source": "Frontiers Psychology"
-    },
-    {
-      "title": "Nature exposure and cognitive performance in college students: a comparison of natural, artificial nature, and classroom environments",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2042072",
-      "summary": "Attention Restoration Theory provides a theoretical framework for understanding the potential cognitive benefits of natural environments. Previous research has demonstrated improvements in executive functioning following exposure to nature across several populations. Reading comprehension has also b",
-      "pubDate": "",
-      "domain": "psychology",
-      "source": "Frontiers Psychology"
-    },
-    {
       "title": "The Moderating role of cultural identity in the association among vocal performance self-efficacy, cognitive musical expressivity, and psychological well-being in university vocal students",
       "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2028924",
       "summary": "ObjectiveTo examine the associative characteristics among vocal performance self-efficacy, cognitive musical expressivity, and subjective psychological well-being among undergraduate and postgraduate vocal music majors in regular universities, and to explore the potential moderating role of musical ",
+      "pubDate": "",
+      "domain": "psychology",
+      "source": "Frontiers Psychology"
+    },
+    {
+      "title": "The bathhouse as an affective institution: bodily exposure, ritual restraint, and thermal social safety",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1940735",
+      "summary": "Communal thermal bathing places bodies in an unusual social situation. Heat, water, partial undress, and proximity may make involuntary bodily reactions visible, yet bathers sometimes experience less need to conceal or explain those reactions than they do in ordinary public life. This integrative re",
+      "pubDate": "",
+      "domain": "psychology",
+      "source": "Frontiers Psychology"
+    },
+    {
+      "title": "Perceived loneliness is closely associated with depressive symptoms in patients awaiting liver transplantation: a cross-sectional study",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2040159",
+      "summary": "IntroductionPatients on the liver transplant waiting list frequently present anxiety and depressive symptoms. Perceived loneliness, the subjective dissatisfaction with one’s social relationships, is a risk factor for mental health in chronic illness, but has scarcely been studied in this population.",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -732,64 +731,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran the signal resolves into if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261232
-    },
-    {
-      "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire ",
-      "fragment": "Reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "splice": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire  insofar as reality no longer has the time to take on the appearance of reality. It no longer even surpasses fiction: it captures every dream even before it takes on the appearance of a dream.",
-      "seed": 20261233
-    },
-    {
-      "headline": "Sailors Suffer Amid Navy Mental Health Crisis",
-      "fragment": "The breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "splice": "Sailors Suffer Amid Navy Mental Health Crisis ...as the breast is a machine that produces milk, and the mouth a machine coupled to it.",
-      "seed": 20261234
-    },
-    {
       "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  therefore this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261235
-    },
-    {
-      "headline": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned in the void where why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261236
-    },
-    {
-      "headline": "Icelandic Police Kill Polar Bears That Came Ashore",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Icelandic Police Kill Polar Bears That Came Ashore despite why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261237
-    },
-    {
-      "headline": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
-      "fragment": "If it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "splice": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’ ...as if it is true, for instance, that depression is caused by low serotonin levels, it would still be necessary to explain why particular individuals have low serotonin levels.",
-      "seed": 20261238
-    },
-    {
-      "headline": "An Update on The Intercept’s Secure Tipline",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "An Update on The Intercept’s Secure Tipline underneath in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261239
-    },
-    {
-      "headline": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "fragment": "It is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
-      "splice": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders the signal resolves into it is at work everywhere, functioning smoothly at times, at other times in fits and starts. It breathes, it heats, it eats. It shits and fucks.",
-      "seed": 20261240
-    },
-    {
-      "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
-      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
-      "splice": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? which is to say we live in a world where there is more and more information, and less and less meaning.",
+      "fragment": "Pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
+      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  which is to say pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
       "seed": 20261241
+    },
+    {
+      "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches ",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches  meanwhile an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261242
+    },
+    {
+      "headline": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "fragment": "Antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
+      "splice": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights therefore antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
+      "seed": 20261243
+    },
+    {
+      "headline": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "splice": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’ despite in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
+      "seed": 20261244
+    },
+    {
+      "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "fragment": "The power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "splice": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić in the void where the power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
+      "seed": 20261245
+    },
+    {
+      "headline": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "Syria’s Rich Diversity: A Source of Strength or Strife? ...as simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261246
+    },
+    {
+      "headline": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "splice": "Spain withdraws from Eurovision over Gaza for second consecutive year the system notes that why do men fight for their servitude as stubbornly as though it were their salvation?",
+      "seed": 20261247
+    },
+    {
+      "headline": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
+      "fragment": "It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "splice": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief despite it is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
+      "seed": 20261248
+    },
+    {
+      "headline": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "fragment": "Over the past thirty years, capitalist realism has successfully installed a 'business ontology' in which it is simply obvious that everything in society should be run as a business.",
+      "splice": "Is NATO still fit for purpose? Military chief on a changing threat as if over the past thirty years, capitalist realism has successfully installed a 'business ontology' in which it is simply obvious that everything in society should be run as a business.",
+      "seed": 20261249
+    },
+    {
+      "headline": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "splice": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War consequently simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
+      "seed": 20261250
     }
   ]
 }
