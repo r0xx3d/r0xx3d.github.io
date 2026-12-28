@@ -1,7 +1,56 @@
 {
-  "generated_at": "2026-12-28T10:58:32.334Z",
+  "generated_at": "2026-12-28T22:07:48.810Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-152654",
+        "vendorProject": "SonicWall",
+        "product": "SMA1000 Appliances",
+        "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+        "cwes": [
+          "CWE-288"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-139968",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; https://movabletype.org/news/2026/12/mt-933-released.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+        "cwes": [
+          "CWE-94"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-155261",
+        "vendorProject": "Rocket Software",
+        "product": "Rocket Terminal Emulator",
+        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "No",
+        "notes": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+        "cwes": [
+          "CWE-306",
+          "CWE-441"
+        ]
+      },
       {
         "cveID": "CVE-2026-156442",
         "vendorProject": "Quantum",
@@ -193,105 +242,106 @@
         "cwes": [
           "CWE-78"
         ]
-      },
-      {
-        "cveID": "CVE-2026-146857",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
-        "cwes": [
-          "CWE-89"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-155117",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
-        "cwes": [
-          "CWE-426"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-155111",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
-        "cwes": [
-          "CWE-1188"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "pubDate": "Mon, 28 Dec 2026 10:51:31 +0000",
+      "pubDate": "Mon, 28 Dec 2026 21:52:06 +0000",
       "source": "NYT World",
-      "summary": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation."
+      "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty."
     },
     {
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
-      "pubDate": "Mon, 28 Dec 2026 10:29:32 +0000",
+      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 20:42:01 +0000",
       "source": "Al Jazeera",
-      "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'."
+      "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move."
     },
     {
-      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "link": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
-      "pubDate": "Mon, 28 Dec 2026 10:15:52 +0000",
+      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 20:28:14 +0000",
       "source": "Al Jazeera",
-      "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many."
+      "summary": "Ousted prime minister seeks to return despite facing death sentence at home."
     },
     {
-      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "link": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
-      "pubDate": "Mon, 28 Dec 2026 09:50:18 +0000",
+      "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 20:28:00 +0000",
       "source": "Al Jazeera",
-      "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington."
+      "summary": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety."
     },
     {
-      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
-      "pubDate": "Mon, 28 Dec 2026 09:41:47 +0000",
+      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 20:23:58 +0000",
       "source": "Al Jazeera",
-      "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court."
+      "summary": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency."
     },
     {
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "link": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-      "pubDate": "Mon, 28 Dec 2026 09:06:26 +0000",
+      "title": "Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S.",
+      "link": "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
+      "pubDate": "Mon, 28 Dec 2026 20:20:31 +0000",
+      "source": "The Intercept",
+      "summary": "Trump plunged Cuba into rolling blackouts with a blockade before he attacked. He accused the cash-strapped country of “funding and fueling” anti-ICE protests in Minnesota and Black Lives Matter.\nThe post Trump Claims Island He Starved and Bombed “Spe"
+    },
+    {
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "link": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+      "pubDate": "Mon, 28 Dec 2026 20:02:11 +0000",
       "source": "Al Jazeera",
-      "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'"
+      "summary": "Congressional Democrats vow action as international law experts call on the international community to condemn."
+    },
+    {
+      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "pubDate": "Mon, 28 Dec 2026 19:55:18 +0000",
+      "source": "NYT World",
+      "summary": "In President Trump’s second term, Latin America has been divided into staunch allies and cautious opponents of Washington’s militarized agenda for the region."
+    },
+    {
+      "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
+      "link": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
+      "pubDate": "Mon, 28 Dec 2026 18:06:53 +0000",
+      "source": "The Intercept",
+      "summary": "Chuck Schumer and Hakeem Jeffries vowed to rein in Trump with process. Critics argue they should cut off war funding.\nThe post Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure appeared first on The Intercept."
+    },
+    {
+      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+      "pubDate": "Mon, 28 Dec 2026 16:53:47 +0000",
+      "source": "NYT World",
+      "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder."
+    },
+    {
+      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "pubDate": "Mon, 28 Dec 2026 15:58:43 +0000",
+      "source": "NYT World",
+      "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives."
+    },
+    {
+      "title": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
+      "link": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
+      "pubDate": "Mon, 28 Dec 2026 15:12:44 +0000",
+      "source": "The Intercept",
+      "summary": "The self-proclaimed peace president has attacked more than 20 countries in his two terms. A U.S. official called his rationale for striking Cuba “an outright lie.”\nThe post U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” appear"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 10:58:53 GMT",
+      "source": "BBC",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
     },
     {
       "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
       "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-      "pubDate": "Mon, 28 Dec 2026 08:31:13 +0000",
+      "pubDate": "Mon, 28 Dec 2026 08:31:14 +0000",
       "source": "NYT World",
       "summary": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous."
     },
@@ -301,20 +351,6 @@
       "pubDate": "Mon, 28 Dec 2026 08:29:23 GMT",
       "source": "BBC",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-    },
-    {
-      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-      "pubDate": "Mon, 28 Dec 2026 06:39:55 +0000",
-      "source": "NYT World",
-      "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland."
-    },
-    {
-      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-      "pubDate": "Mon, 28 Dec 2026 05:01:08 +0000",
-      "source": "NYT World",
-      "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder."
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -331,13 +367,6 @@
       "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
     },
     {
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Mon, 28 Dec 2026 01:13:42 GMT",
-      "source": "BBC",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
-    },
-    {
       "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
       "pubDate": "Sun, 27 Dec 2026 23:05:52 GMT",
@@ -352,39 +381,11 @@
       "summary": "Internal “talking points” obtained by The Intercept reveal “CBP and ICE agents may use the Mobile Fortify app to identify minors.”\nThe post Immigration Agents Can Use Facial Recognition on Kids, Document Reveals appeared first on The Intercept."
     },
     {
-      "title": "How Ukraine Is Fighting Russia Around the World",
-      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-      "pubDate": "Sun, 27 Dec 2026 10:01:00 +0000",
-      "source": "NYT World",
-      "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East."
-    },
-    {
       "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
       "link": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
       "pubDate": "Sat, 26 Dec 2026 11:00:00 +0000",
       "source": "The Intercept",
       "summary": "“The election happened. It was obviously in many ways related to data centers. And for these folks to be doing this is very inappropriate.”\nThe post Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats appeared first on The Inter"
-    },
-    {
-      "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
-      "link": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
-      "pubDate": "Fri, 25 Dec 2026 11:00:00 +0000",
-      "source": "The Intercept",
-      "summary": "We tested several ways to remove personal information from old phones, including resetting the devices and melting them with thermite.\nThe post Got a New Phone? Here’s How to Melt Your Old One With Thermite appeared first on The Intercept."
-    },
-    {
-      "title": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
-      "link": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon/",
-      "pubDate": "Thu, 24 Dec 2026 21:41:09 +0000",
-      "source": "The Intercept",
-      "summary": "After a Christmas speech cheering civilian killings, Hegseth’s latest move shows the entrenchment of far-right Christian ideology within the Pentagon.\nThe post Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Relig"
-    },
-    {
-      "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
-      "link": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
-      "pubDate": "Thu, 24 Dec 2026 20:33:40 +0000",
-      "source": "The Intercept",
-      "summary": "The beret-clad vigilante and also-ran GOP mayoral candidate Curtis Sliwa owes tens of thousands of dollars in back pay, former staffers allege.\nThe post Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages appeared first on"
     },
     {
       "title": "Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief",
@@ -424,6 +425,13 @@
   ],
   "syndication": [
     {
+      "title": "Backdoor in Debian Linux",
+      "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "pubDate": "2026-12-28T12:03:41.000Z",
+      "author": "Schneier on Security",
+      "content": "Google just discovered a backdoor in Debian Linux:\nDuring an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but pre"
+    },
+    {
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
       "pubDate": "2026-12-25T22:01:41.000Z",
@@ -436,13 +444,6 @@
       "pubDate": "2026-12-24T12:07:46.000Z",
       "author": "Schneier on Security",
       "content": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive:\nTakeaway:\nAI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in thi"
-    },
-    {
-      "title": "Anthropic’s Offer to Fund Biology Research",
-      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "pubDate": "2026-12-23T12:01:00.000Z",
-      "author": "Schneier on Security",
-      "content": "This essay was written with Barath Raghavan, and originally appeared in The Guardian.\nAI is coming for biology.\nLast week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic "
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -489,12 +490,60 @@
   ],
   "syndicate_journal": [
     {
-      "title": "How Equality Became Egalitarian",
-      "link": "https://jacobin.com/2026/12/how-equality-became-egalitarian",
-      "summary": "The conviction that all individuals are naturally equal has shaped much of the modern world. From the Declaration of Independence’s proclamation that “all men are created equal” to the Marxist G. A. Cohen’s complaint that even many socialists fail to take our  obligations seriously, it has become on",
-      "pubDate": "2026-12-27T14:13:01.953Z",
+      "title": "Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere",
+      "link": "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950/",
+      "summary": "We’ve never seen this before\nThe post Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere appeared first on Nautilus.",
+      "pubDate": "Mon, 28 Dec 2026 21:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Trump Needed a Win, so He Bombed Cuba",
+      "link": "https://jacobin.com/2026/12/cuba-war-trump-rubio-democrats",
+      "summary": "There’s a fire sale on right-wing pipe dreams right now, and everything must go.\nDonald Trump is a failed president mired in a failed war. He’s days away from losing control of Congress. His movement is internally divided and hated by most of the public. His heir apparent’s political future is in pe",
+      "pubDate": "2026-12-28T20:29:26.163Z",
       "domain": "politics",
       "source": "Jacobin"
+    },
+    {
+      "title": "Zombie-Ant Fungus Victims Tend to Linger in “Graveyards”",
+      "link": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944/",
+      "summary": "A new 10-month census shows they have remarkable staying power \nThe post Zombie-Ant Fungus Victims Tend to Linger in “Graveyards” appeared first on Nautilus.",
+      "pubDate": "Mon, 28 Dec 2026 20:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Is It Possible to Slow or Reverse Aging? When It Comes to Your Heart, the Answer Is Yes",
+      "link": "https://nautil.us/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-1287939/",
+      "summary": "Regular exercise can help keep your heart young\nThe post Is It Possible to Slow or Reverse Aging? When It Comes to Your Heart, the Answer Is Yes appeared first on Nautilus.",
+      "pubDate": "Mon, 28 Dec 2026 19:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "Search Platforms Have Turned Job Hunting Into a Toxic Game",
+      "link": "https://jacobin.com/2026/12/platforms-job-hunting-linkedin-unemployment",
+      "summary": "Job hunters today need more than a good CV to find employment. Employers want to see that candidates are excited to work for them.\nThis is more than a display of motivation. It demands that a job hunter shows evidence of believing deep down that the job will transform them by taking them along a sor",
+      "pubDate": "2026-12-28T16:43:09.065Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "The US Blockade Is Hollowing Out Cuba’s Schools",
+      "link": "https://jacobin.com/2026/12/cuba-havana-education-us-blockade",
+      "summary": "On New Year’s Day in 1959, Cuba’s ousted dictator, Fulgencio Batista, boarded a plane at a military base in Havana and fled the country with his wealth. Shortly after taking power, Fidel Castro converted the base into Ciudad Escolar Libertad, or “Freedom School City.” Now, the sprawling campus serve",
+      "pubDate": "2026-12-28T15:39:45.231Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "How Children’s Books Celebrated Destruction",
+      "link": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+      "summary": "The friendly bulldozers of postwar picture books masked the devastating consequences of urban renewal.\nThe post How Children’s Books Celebrated Destruction appeared first on JSTOR Daily.",
+      "pubDate": "Mon, 28 Dec 2026 14:37:50 +0000",
+      "domain": "history",
+      "source": "JSTOR Daily"
     },
     {
       "title": "Metaphors of the week",
@@ -505,52 +554,12 @@
       "source": "Language Log"
     },
     {
-      "title": "West Papua Has Never Accepted Indonesia’s Colonial Rule",
-      "link": "https://jacobin.com/2026/12/west-papua-indonesia-colonialism-repression",
-      "summary": "“Treason!” was the cry that greeted a group of West Papuan students as they unfurled the Morning Star flag in the Indonesian city of Kendari on December 1. Flanked on the one side by police and on the other by a fulminating Indonesian militia, the students were marking the sixty-fifth anniversary of",
-      "pubDate": "2026-12-27T14:00:00.030Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Class Politics Is Vital for Struggles Against Oppression",
-      "link": "https://jacobin.com/2026/12/socialism-class-capitalism-patriarchy-racism",
-      "summary": "In Europe, North America, and Japan, wage and salary earners now account for 80 to 90 percent of the economically active population, compared with 40 to 60 percent in the 1920s. Yet this numerical expansion has been accompanied by a dramatic decline in the level of independent working-class organiza",
-      "pubDate": "2026-12-27T13:30:00.073Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
-      "link": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
-      "summary": "Hydrodynamics tell another story about its Permian lifestyle\nThe post Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All appeared first on Nautilus.",
-      "pubDate": "Sun, 27 Dec 2026 13:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
       "title": "Top 10 Most Read Pieces from 2026\n",
       "link": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
       "summary": "From Renaissance dogs to magical study aids, a rundown of the ten most read pieces we published this year.",
       "pubDate": "Sun, 27 Dec 2026 09:49:00 GMT",
       "domain": "history",
       "source": "Public Domain Review"
-    },
-    {
-      "title": "750-Year-Old Key Lime Found in Ancient Cave",
-      "link": "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874/",
-      "summary": "Key limes aren’t from the Florida Keys\nThe post 750-Year-Old Key Lime Found in Ancient Cave appeared first on Nautilus.",
-      "pubDate": "Sat, 26 Dec 2026 13:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
-      "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912/",
-      "summary": "Needless to say, moving a 6,000 metric ton structure isn’t quick or easy\nThe post Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn appeared first on Nautilus.",
-      "pubDate": "Fri, 25 Dec 2026 17:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
     },
     {
       "title": "Our Most Popular Stories of 2026",
@@ -599,14 +608,6 @@
       "pubDate": "Wed, 23 Dec 2026 11:01:00 GMT",
       "domain": "philosophy",
       "source": "Aeon"
-    },
-    {
-      "title": "The CrossFit Ideology",
-      "link": "https://daily.jstor.org/the-crossfit-ideology/",
-      "summary": "Behind the high-intensity workouts lies a philosophy of self-improvement rooted in neoliberal ideas about individual success.\nThe post The CrossFit Ideology appeared first on JSTOR Daily.",
-      "pubDate": "Tue, 22 Dec 2026 14:47:40 +0000",
-      "domain": "history",
-      "source": "JSTOR Daily"
     },
     {
       "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
@@ -705,25 +706,25 @@
       "source": "Sapiens"
     },
     {
-      "title": "Acute cognitive–motor dual-task interference and long-term training adaptations in athletes: a systematic review and three-level meta-analysis",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2043581",
-      "summary": "BackgroundConcurrent cognitive and motor demands may impair athletic performance, whereas repeated cognitive–motor dual-task (CMDT) training may promote adaptations. The magnitude and consistency of these effects remain unclear.ObjectiveTo quantify acute CMDT interference and long-term training adap",
+      "title": "Teacher job satisfaction across one school year in nine TIMSS education systems",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2018248",
+      "summary": "BackgroundCross-sectional associations between teacher job satisfaction and working conditions do not establish whether baseline conditions predict subsequent change.MethodsGrade 4 (2023) and Grade 5 (2024) teacher records from the Trends in International Mathematics and Science Study (TIMSS) 2023 L",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2030624",
-      "summary": "Generative artificial intelligence (AI) can raise performance while support is available, but independent performance after support is withdrawn remains a separate outcome. This five-wave three-arm study compared No-AI, AI available first (AI-Avail), and a Self-First+AI protocol in which students wo",
+      "title": "Organizational identification and job stress among healthcare employees: the mediating role of psychological resilience and the moderating role of exercise self-efficacy",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2026451",
+      "summary": "IntroductionHealthcare employees face considerable psychosocial demands, highlighting the importance of understanding organizational and personal resources associated with job stress. Drawing on Conservation of Resources Theory, Social Identity Theory, and Social Cognitive Theory, this cross-section",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
     },
     {
-      "title": "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education – a randomized controlled trial",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1926078",
-      "summary": "BackgroundGenerative artificial intelligence (GenAI) is embedded in arts and design education, and studies report that it can support students’ critical thinking. Tool-like use, however, encourages cognitive offloading and may erode it, whereas dialogic, inquiry-oriented use supports it. This study ",
+      "title": "Perceived digital management–related techno-overload and work-related burnout among full-time faculty at a Chinese university: a cross-sectional analysis of statistical indirect associations involving work-to-family conflict and psychological detachment",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2041679",
+      "summary": "BackgroundEvidence remains limited on statistical indirect associations linking perceived digital management–related techno-overload with work-related burnout through work-to-family conflict and psychological detachment among university faculty. This study examined these associations among full-time",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -731,64 +732,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "headline": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
       "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran despite it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "seed": 20261238
+      "splice": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford? while it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
+      "seed": 20261250
     },
     {
-      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge not unlike why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261239
+      "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+      "fragment": "To dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
+      "splice": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear despite to dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
+      "seed": 20261251
     },
     {
-      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "fragment": "Pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
-      "splice": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals which is to say pretending, or dissimulating, leaves the principle of reality intact: the difference is always clear, it is simply masked.",
-      "seed": 20261240
+      "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
+      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "splice": "Trump says he will not sign bill that puts tight limits on AI chip exports  because this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "seed": 20261252
     },
     {
-      "headline": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "splice": "US strikes Cuba: The Caribbean island explained in maps and charts meanwhile an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
-      "seed": 20261241
-    },
-    {
-      "headline": "Serbia's student-led movement declares victory in presidential election",
-      "fragment": "Antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
-      "splice": "Serbia's student-led movement declares victory in presidential election therefore antagonism is not now located externally, in the face-off between class blocs, but internally, in the psychology of the worker.",
-      "seed": 20261242
-    },
-    {
-      "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "fragment": "In the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "splice": "Organisers detained after 21 die at Tiakola concert crush in Cameroon despite in the entrepreneurial fantasy society, the delusion is fostered that anyone can be Alan Sugar or Bill Gates... if you do not succeed, there is only one person to blame.",
-      "seed": 20261243
-    },
-    {
-      "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "fragment": "The power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
-      "splice": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles in the void where the power of capitalist realism derives in part from the way that capitalism subsumes and consumes all of previous history.",
-      "seed": 20261244
-    },
-    {
-      "headline": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
-      "fragment": "Simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
-      "splice": "Got a New Phone? Here’s How to Melt Your Old One With Thermite ...as simulation threatens the difference between the 'true' and the 'false,' the 'real' and the 'imaginary.'",
-      "seed": 20261245
-    },
-    {
-      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal the system notes that why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261246
+      "headline": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+      "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "splice": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders underneath there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "seed": 20261253
     },
     {
       "headline": "Taiwan Rejects Trump’s Claim that Island is Part of China",
-      "fragment": "It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
-      "splice": "Taiwan Rejects Trump’s Claim that Island is Part of China despite it is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory.",
-      "seed": 20261247
+      "fragment": "The privatization of the organs will only begin with the shame felt by man at the sight of man.",
+      "splice": "Taiwan Rejects Trump’s Claim that Island is Part of China while the privatization of the organs will only begin with the shame felt by man at the sight of man.",
+      "seed": 20261254
+    },
+    {
+      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
+      "fragment": "Everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
+      "splice": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals despite everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
+      "seed": 20261255
+    },
+    {
+      "headline": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+      "fragment": "Underneath all reason lies delirium and drift.",
+      "splice": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret. consequently underneath all reason lies delirium and drift.",
+      "seed": 20261256
+    },
+    {
+      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
+      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge insofar as we live in a world where there is more and more information, and less and less meaning.",
+      "seed": 20261257
+    },
+    {
+      "headline": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
+      "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
+      "splice": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure insofar as the revolutionary lives in the gap which separates technical progress from social totality.",
+      "seed": 20261258
+    },
+    {
+      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran underneath an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261259
     }
   ]
 }
