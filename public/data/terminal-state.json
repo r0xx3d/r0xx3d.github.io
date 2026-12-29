@@ -1,7 +1,73 @@
 {
-  "generated_at": "2026-12-29T16:59:37.233Z",
+  "generated_at": "2026-12-29T23:14:50.150Z",
   "threat_intel": {
     "cisa_kev": [
+      {
+        "cveID": "CVE-2026-161211",
+        "vendorProject": "Validator",
+        "product": "Nu.Validator",
+        "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://github.com/validator/validator/releases/tag/26.12.22 ; https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+        "cwes": [
+          "CWE-73",
+          "CWE-94"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-52728",
+        "vendorProject": "pluginsGLPI",
+        "product": "GenericObject",
+        "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://github.com/pluginsGLPI/genericobject/security/advisories/GHSA-6r3j-74pf-v7q5 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+        "cwes": [
+          "CWE-78",
+          "CWE-94"
+        ]
+      },
+      {
+        "cveID": "CVE-2020-15175",
+        "vendorProject": "GLPI Project / Teclib",
+        "product": "GLPI",
+        "vulnerabilityName": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://github.com/glpi-project/glpi/security/advisories/GHSA-rm52-jx9h-rwcp ; https://www.glpi-project.org/en/glpi-9-5-2; https://github.com/glpi-project/glpi/security ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+        "cwes": [
+          "CWE-552"
+        ]
+      },
+      {
+        "cveID": "CVE-2026-149358",
+        "vendorProject": "CAREL",
+        "product": "boss Supervisors",
+        "vulnerabilityName": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown",
+        "forensicTriage": "Yes",
+        "notes": "https://cmslr.carel.com/documents/d/global/202673_security_advisory ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+        "cwes": [
+          "CWE-1391"
+        ]
+      },
       {
         "cveID": "CVE-2026-152654",
         "vendorProject": "SonicWall",
@@ -178,81 +244,73 @@
         "cwes": [
           "CWE-78"
         ]
-      },
-      {
-        "cveID": "CVE-2026-146888",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
-        "cwes": [
-          "CWE-78"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-146879",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "No",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-        "cwes": [
-          "CWE-798"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-146868",
-        "vendorProject": "Mitel",
-        "product": "MiCollab and MiVoice",
-        "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
-        "cwes": [
-          "CWE-434"
-        ]
-      },
-      {
-        "cveID": "CVE-2026-146859",
-        "vendorProject": "Mitel",
-        "product": "MiCollab",
-        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
-        "dateAdded": "2026-12-18",
-        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
-        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-        "dueDate": "2026-12-21",
-        "knownRansomwareCampaignUse": "Unknown",
-        "forensicTriage": "Yes",
-        "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-        "cwes": [
-          "CWE-78"
-        ]
       }
     ],
     "urlhaus": []
   },
   "world_monitor": [
     {
-      "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+      "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
       "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "pubDate": "Tue, 29 Dec 2026 16:52:54 +0000",
+      "pubDate": "Tue, 29 Dec 2026 22:50:36 +0000",
       "source": "NYT World",
-      "summary": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana."
+      "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country with no intention or ability to attack the U.S."
+    },
+    {
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:44:57 +0000",
+      "source": "Al Jazeera",
+      "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy."
+    },
+    {
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:39:58 +0000",
+      "source": "Al Jazeera",
+      "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby."
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:34:32 GMT",
+      "source": "BBC",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next."
+    },
+    {
+      "title": "Driver rescued alive after four days buried under snow in Kashmir",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:17:55 +0000",
+      "source": "Al Jazeera",
+      "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris."
+    },
+    {
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:06:31 +0000",
+      "source": "Al Jazeera",
+      "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors."
+    },
+    {
+      "title": "Why a white man is fighting to keep a Caribbean island Black",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+      "pubDate": "Tue, 29 Dec 2026 20:45:22 +0000",
+      "source": "Al Jazeera",
+      "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis."
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 20:40:58 GMT",
+      "source": "BBC",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike."
+    },
+    {
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 17:54:00 GMT",
+      "source": "BBC",
+      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
     },
     {
       "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
@@ -262,46 +320,11 @@
       "summary": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support."
     },
     {
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "pubDate": "Tue, 29 Dec 2026 16:39:01 +0000",
-      "source": "Al Jazeera",
-      "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza."
-    },
-    {
-      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-      "pubDate": "Tue, 29 Dec 2026 16:15:34 +0000",
-      "source": "Al Jazeera",
-      "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power."
-    },
-    {
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:53:32 +0000",
-      "source": "Al Jazeera",
-      "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile."
-    },
-    {
-      "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:52:50 +0000",
-      "source": "Al Jazeera",
-      "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15."
-    },
-    {
       "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
       "pubDate": "Tue, 29 Dec 2026 15:51:46 +0000",
       "source": "NYT World",
       "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild."
-    },
-    {
-      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:50:54 +0000",
-      "source": "Al Jazeera",
-      "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short."
     },
     {
       "title": "One dead and five injured after California Sikh temple shooting",
@@ -311,25 +334,11 @@
       "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted."
     },
     {
-      "title": "US strike on Havana in maps and images",
-      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:34:52 GMT",
-      "source": "BBC",
-      "summary": "Satellite images showed at least one building had been almost entirely destroyed."
-    },
-    {
       "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
       "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
       "pubDate": "Tue, 29 Dec 2026 13:03:00 +0000",
       "source": "NYT World",
       "summary": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana."
-    },
-    {
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:19:52 GMT",
-      "source": "BBC",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
     },
     {
       "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
@@ -351,13 +360,6 @@
       "pubDate": "Tue, 29 Dec 2026 01:41:10 GMT",
       "source": "BBC",
       "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 00:02:30 GMT",
-      "source": "BBC",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
     },
     {
       "title": "Trump Claims Island He Starved and Bombed “Spent a Lot of Money” Funding Left-Wing Protests in U.S.",
@@ -490,28 +492,44 @@
   ],
   "syndicate_journal": [
     {
+      "title": "The New York Times Wants You to Be Scared of Socialism",
+      "link": "https://jacobin.com/2026/12/nytimes-op-ed-socialism-capitalism-liberty",
+      "summary": "Christmas is traditionally a time for reflections on compassion, universal kinship, and goodwill to all. This year, though,   decided that it would be the perfect day to  a bit of hand-wringing about how young people care  about economic inequality, and this has led them to abandon “capitalist value",
+      "pubDate": "2026-12-29T19:01:50.863Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "A Tiny Gender-Bending Worm Proves Even Stranger Than Expected",
+      "link": "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069/",
+      "summary": "As embryos develop, this nematode throws out most of its DNA\nThe post A Tiny Gender-Bending Worm Proves Even Stranger Than Expected appeared first on Nautilus.",
+      "pubDate": "Tue, 29 Dec 2026 19:00:00 +0000",
+      "domain": "science",
+      "source": "Nautilus"
+    },
+    {
+      "title": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
+      "link": "https://jacobin.com/2026/12/imperialism-europe-trump-cuba-attack",
+      "summary": "In recent years, we’ve heard a lot about the European Union becoming less subservient to Washington.\nDonald Trump’s unreliable support for Ukraine, the argument goes, has forced EU leaders to toughen up and take a firmer stand for their values. Last month’s , where Trump stood proudly alongside Vlad",
+      "pubDate": "2026-12-29T18:03:20.768Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
+      "title": "AI Is an Object Lesson in Capitalist Domination",
+      "link": "https://jacobin.com/2026/12/capitalism-market-domination-workplace-ai",
+      "summary": "One positive thing that AI has done for all of us, particularly those of us who teach and write and are involved in politics, is to give us a perfect, real-life example of what capitalism does — specifically, the harm or injury it does — which we can point to when we try to make concrete the problem",
+      "pubDate": "2026-12-29T17:07:07.663Z",
+      "domain": "politics",
+      "source": "Jacobin"
+    },
+    {
       "title": "An Anthropologist on a New Way to Slow Down and Change How We Live",
       "link": "https://nautil.us/an-anthropologist-on-a-new-way-to-slow-down-and-change-how-we-live-1287973/",
       "summary": "A conversation with author Vincent Ialenti about deep time and the future of humanity\nThe post An Anthropologist on a New Way to Slow Down and Change How We Live appeared first on Nautilus.",
       "pubDate": "Tue, 29 Dec 2026 16:00:00 +0000",
       "domain": "science",
       "source": "Nautilus"
-    },
-    {
-      "title": "Friends of the IDF Is Best Friends With Corporate America",
-      "link": "https://jacobin.com/2026/12/friends-idf-jpmorganchase-support-war",
-      "summary": "A US charity backed by well-known brands has raised millions in funding to support Israeli soldiers — including brigades accused of major human rights abuses, such as killing paramedics and burning Palestinian schools.\nThe New York–based Friends of the Israel Defense Forces (FIDF) reported $652 mill",
-      "pubDate": "2026-12-29T15:58:56.949Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
-      "title": "A Farewell to LinkedIn",
-      "link": "https://jacobin.com/2026/12/a-farewell-to-linkedin",
-      "summary": "Does anyone actually  LinkedIn? Recently, I scrolled through my feed on the site for the first time. I had only ever used the platform reluctantly, to update my résumé or quick-apply to a job listing. I’m not alone: according to the company, nine thousand job applications are submitted through the p",
-      "pubDate": "2026-12-29T15:00:00.000Z",
-      "domain": "politics",
-      "source": "Jacobin"
     },
     {
       "title": "The Masculinity of Debt",
@@ -522,26 +540,10 @@
       "source": "JSTOR Daily"
     },
     {
-      "title": "Clint Eastwood Outlasted His America",
-      "link": "https://jacobin.com/2026/12/clint-eastwood-institutions-hollywood-obituary",
-      "summary": "In 1986, amid the hell of Ronald Reagan’s vise grip on America, another Hollywood actor ran for mayor of wealthy,  Carmel-by-the-Sea, California. Clinton Eastwood Jr received 72 percent of the popular vote. His aims were appropriately provincial for a town that prided itself on resisting streetlight",
-      "pubDate": "2026-12-29T14:18:16.238Z",
-      "domain": "politics",
-      "source": "Jacobin"
-    },
-    {
       "title": "Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment",
       "link": "https://nautil.us/fitness-trackers-substitute-scores-for-health-goals-stressing-you-out-and-undermining-your-judgment-1287954/",
       "summary": "Your fitness tracker wants you to chase numbers, which are not the same as health\nThe post Fitness Trackers Substitute Scores for Health Goals—Stressing You Out and Undermining Your Judgment appeared first on Nautilus.",
       "pubDate": "Tue, 29 Dec 2026 13:00:00 +0000",
-      "domain": "science",
-      "source": "Nautilus"
-    },
-    {
-      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
-      "link": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
-      "summary": "But it’s still hard\nThe post More People Keep Their New Year’s Resolutions Than You Might Think appeared first on Nautilus.",
-      "pubDate": "Mon, 28 Dec 2026 23:30:00 +0000",
       "domain": "science",
       "source": "Nautilus"
     },
@@ -706,14 +708,6 @@
       "source": "Sapiens"
     },
     {
-      "title": "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education – a randomized controlled trial",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1926078",
-      "summary": "BackgroundGenerative artificial intelligence (GenAI) is embedded in arts and design education, and studies report that it can support students’ critical thinking. Tool-like use, however, encourages cognitive offloading and may erode it, whereas dialogic, inquiry-oriented use supports it. This study ",
-      "pubDate": "",
-      "domain": "psychology",
-      "source": "Frontiers Psychology"
-    },
-    {
       "title": "Acute cognitive–motor dual-task interference and long-term training adaptations in athletes: a systematic review and three-level meta-analysis",
       "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2043581",
       "summary": "BackgroundConcurrent cognitive and motor demands may impair athletic performance, whereas repeated cognitive–motor dual-task (CMDT) training may promote adaptations. The magnitude and consistency of these effects remain unclear.ObjectiveTo quantify acute CMDT interference and long-term training adap",
@@ -722,9 +716,17 @@
       "source": "Frontiers Psychology"
     },
     {
-      "title": "Acoustic speech correlates of MoCA-defined mild cognitive impairment in older adults: a principal component analysis",
-      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1982146",
-      "summary": "BackgroundMild cognitive impairment (MCI) offers a critical window for early Alzheimer’s intervention, yet practical screening tools for older adults remain scarce. Speech acoustics, being non-invasive and automatable, present a promising solution.MethodsA total of 449 older adults (257 with MoCA-de",
+      "title": "Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2030624",
+      "summary": "Generative artificial intelligence (AI) can raise performance while support is available, but independent performance after support is withdrawn remains a separate outcome. This five-wave three-arm study compared No-AI, AI available first (AI-Avail), and a Self-First+AI protocol in which students wo",
+      "pubDate": "",
+      "domain": "psychology",
+      "source": "Frontiers Psychology"
+    },
+    {
+      "title": "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education – a randomized controlled trial",
+      "link": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1926078",
+      "summary": "BackgroundGenerative artificial intelligence (GenAI) is embedded in arts and design education, and studies report that it can support students’ critical thinking. Tool-like use, however, encourages cognitive offloading and may erode it, whereas dialogic, inquiry-oriented use supports it. This study ",
       "pubDate": "",
       "domain": "psychology",
       "source": "Frontiers Psychology"
@@ -732,64 +734,64 @@
   ],
   "misinfo_toilet": [
     {
-      "headline": "Rival leaders manoeuvre for power as Libya unity talks falter",
-      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
-      "splice": "Rival leaders manoeuvre for power as Libya unity talks falter which is to say we live in a world where there is more and more information, and less and less meaning.",
-      "seed": 20261246
-    },
-    {
-      "headline": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "fragment": "Why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "splice": "Pope welcomes Chow Chow puppy Max to Vatican underneath why do men fight for their servitude as stubbornly as though it were their salvation?",
-      "seed": 20261247
-    },
-    {
-      "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "headline": "Why a white man is fighting to keep a Caribbean island Black",
       "fragment": "It is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "splice": "Hasina's foiled homecoming tests India's gamble on Bangladesh while it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
-      "seed": 20261248
-    },
-    {
-      "headline": "US strike on Havana in maps and images",
-      "fragment": "To dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
-      "splice": "US strike on Havana in maps and images despite to dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
-      "seed": 20261249
-    },
-    {
-      "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "splice": "Democrats push war powers measure after Trump's strikes on Cuba because this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
-      "seed": 20261250
-    },
-    {
-      "headline": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals",
-      "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
-      "splice": "Immigration Agents Can Use Facial Recognition on Kids, Document Reveals underneath there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
-      "seed": 20261251
-    },
-    {
-      "headline": "Many Cubans Worry More About Daily Survival Than Further Attacks",
-      "fragment": "The privatization of the organs will only begin with the shame felt by man at the sight of man.",
-      "splice": "Many Cubans Worry More About Daily Survival Than Further Attacks while the privatization of the organs will only begin with the shame felt by man at the sight of man.",
+      "splice": "Why a white man is fighting to keep a Caribbean island Black while it is impossible to conceive of fascism or Stalinism without propaganda, but capitalism can proceed perfectly well, in some ways better, without anyone making a case for it.",
       "seed": 20261252
     },
     {
-      "headline": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say ",
-      "fragment": "Everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
-      "splice": "Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say  despite everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
+      "headline": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+      "fragment": "To dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
+      "splice": "Live Updates: U.S. and Cuba Spar at U.N. Meeting despite to dissimulate is to pretend not to have what one has. To simulate is to feign to have what one doesn't have. One implies a presence, the other an absence.",
       "seed": 20261253
     },
     {
-      "headline": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "fragment": "Underneath all reason lies delirium and drift.",
-      "splice": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza consequently underneath all reason lies delirium and drift.",
+      "headline": "2026 Was a Year of Gold-Fueled Chaos",
+      "fragment": "This is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
+      "splice": "2026 Was a Year of Gold-Fueled Chaos because this is what terrorism is occupied with as well: making real, palpable violence surface in opposition to the invisible violence of security.",
       "seed": 20261254
     },
     {
-      "headline": "2026 Was a Year of Gold-Fueled Chaos",
-      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
-      "splice": "2026 Was a Year of Gold-Fueled Chaos insofar as we live in a world where there is more and more information, and less and less meaning.",
+      "headline": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "fragment": "There is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
+      "splice": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria underneath there is no such thing as either man or nature now, only a process that produces the one within the other and couples the machines together.",
       "seed": 20261255
+    },
+    {
+      "headline": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
+      "fragment": "The privatization of the organs will only begin with the shame felt by man at the sight of man.",
+      "splice": "Can Sanctions on Israel Stop Illegal West Bank Settlements? while the privatization of the organs will only begin with the shame felt by man at the sight of man.",
+      "seed": 20261256
+    },
+    {
+      "headline": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
+      "fragment": "Everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
+      "splice": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat” despite everywhere it is machines—real ones, not figurative ones: machines driving other machines, machines being driven by other machines, with all the necessary couplings and connections.",
+      "seed": 20261257
+    },
+    {
+      "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "fragment": "Underneath all reason lies delirium and drift.",
+      "splice": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine? consequently underneath all reason lies delirium and drift.",
+      "seed": 20261258
+    },
+    {
+      "headline": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "fragment": "We live in a world where there is more and more information, and less and less meaning.",
+      "splice": "The December Daily: Test Yourself With Our Geolocation Challenge insofar as we live in a world where there is more and more information, and less and less meaning.",
+      "seed": 20261259
+    },
+    {
+      "headline": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "fragment": "The revolutionary lives in the gap which separates technical progress from social totality.",
+      "splice": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say insofar as the revolutionary lives in the gap which separates technical progress from social totality.",
+      "seed": 20261260
+    },
+    {
+      "headline": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
+      "fragment": "An ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "splice": "How Online Maps Lay Bare the US Military Bases Targeted by Iran underneath an ideological position can never be really successful until it is naturalized, and it cannot be naturalized while it is still thought of as a value rather than a fact.",
+      "seed": 20261261
     }
   ]
 }
