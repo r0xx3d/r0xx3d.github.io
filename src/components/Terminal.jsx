@@ -1,75 +1,68 @@
-import { useState, useEffect } from 'react';
-import ThreatMatrix from './ThreatMatrix.jsx';
-import WorldMonitor from './WorldMonitor.jsx';
-import SyndicationNode from './SyndicationNode.jsx';
-import MisinfoToilet from './MisinfoToilet.jsx';
-import SyndicateJournal from './SyndicateJournal.jsx';
+import { useCallback, useEffect, useState } from 'react';
+import { notes, posts } from '../content/index.js';
+import useRoute from '../useRoute.js';
+import Article from './Article.jsx';
+import BootScreen from './BootScreen.jsx';
+import EntryIndex from './EntryIndex.jsx';
 
-const NAV_NODES = [
-  { id: 'MISINFORMATION_COLUMN', label: 'TOILET_OF_BABEL',  icon: '⌬' },
-  { id: 'WORLD_MONITOR',         label: 'WORLD_MONITOR',    icon: '◉' },
-  { id: 'THREAT_INTEL',          label: 'CTI_DASHBOARD',    icon: '◈' },
-  { id: 'SYNDICATION',           label: 'SYNDICATION_NODE', icon: '▣' },
-  { id: 'SYNDICATE_JOURNAL',     label: 'SYNDICATE_JOURNAL',icon: '▧' },
+const SITE = 'Toilet of Babel';
+
+const SECTIONS = [
+  {
+    id: 'blog',
+    title: 'Blog',
+    icon: '▧',
+    tagline: 'Malware development and red team write-ups',
+    entries: posts,
+  },
+  {
+    id: 'notes',
+    title: 'Notes',
+    icon: '▣',
+    tagline: 'Field references, in the order you would reach for them',
+    entries: notes,
+  },
 ];
 
+// The boot sequence plays once per browser session, so shared links and
+// refreshes open straight away. Storage can throw when cookies are blocked.
+const BOOT_KEY = 'toilet-booted';
+function shouldBoot() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
+  try {
+    return !sessionStorage.getItem(BOOT_KEY);
+  } catch {
+    return true;
+  }
+}
+
 export default function Terminal() {
-  const [activeNode, setActiveNode] = useState('MISINFORMATION_COLUMN');
-  const [isExpanded, setIsExpanded] = useState(true);
-  const [data, setData] = useState(null);
-  const [bootPhase, setBootPhase] = useState(0);
+  const [booting, setBooting] = useState(shouldBoot);
+  const [isExpanded, setIsExpanded] = useState(() => window.innerWidth >= 768);
+  const { section, slug, heading } = useRoute();
+
+  const current = SECTIONS.find((s) => s.id === section);
+  const entry = slug ? current?.entries.find((e) => e.slug === slug) : null;
+  const found = current && (!slug || entry);
+  const pageTitle = found ? (entry ?? current).title : 'Not found';
 
   useEffect(() => {
-    // Boot sequence animation
-    const timers = [
-      setTimeout(() => setBootPhase(1), 300),
-      setTimeout(() => setBootPhase(2), 800),
-      setTimeout(() => setBootPhase(3), 1400),
-      setTimeout(() => setBootPhase(4), 2000),
-    ];
+    document.title = `${pageTitle} | ${SITE}`;
+  }, [pageTitle]);
 
-    fetch('./data/terminal-state.json')
-      .then(res => res.json())
-      .then(d => {
-        setTimeout(() => setData(d), 2200);
-      })
-      .catch(() => {
-        console.warn('System offline. Awaiting chronological sync.');
-        // Still exit boot after delay
-        setTimeout(() => setBootPhase(5), 2500);
-      });
-
-    return () => timers.forEach(clearTimeout);
+  const finishBoot = useCallback(() => {
+    try {
+      sessionStorage.setItem(BOOT_KEY, '1');
+    } catch {
+      // Storage blocked: the boot sequence just plays again next time.
+    }
+    setBooting(false);
   }, []);
 
-  // ── Boot Screen ──
-  if (!data) {
-    return (
-      <div className="h-screen bg-black text-obsidian-200 font-mono flex flex-col items-center justify-center scan-overlay">
-        <div className="space-y-2 text-xs tracking-wider uppercase">
-          <p className={`transition-opacity duration-300 ${bootPhase >= 0 ? 'opacity-100' : 'opacity-0'}`}>
-            <span className="text-obsidian-500">[INIT]</span> CONSOLE SECURE BOOT v1
-          </p>
-          <p className={`transition-opacity duration-300 ${bootPhase >= 1 ? 'opacity-100' : 'opacity-0'}`}>
-            <span className="text-obsidian-500">[SYNC]</span> Establishing data streams...
-          </p>
-          <p className={`transition-opacity duration-300 ${bootPhase >= 2 ? 'opacity-100' : 'opacity-0'}`}>
-            <span className="text-obsidian-500">[LOAD]</span> Parsing threat intelligence...
-          </p>
-          <p className={`transition-opacity duration-300 ${bootPhase >= 3 ? 'opacity-100' : 'opacity-0'}`}>
-            <span className="text-obsidian-500">[EXEC]</span> Initializing hauntological engine...
-          </p>
-          <p className={`transition-opacity duration-300 ${bootPhase >= 4 ? 'opacity-100' : 'opacity-0'}`}>
-            <span className="text-obsidian-400 boot-cursor">READY_</span>
-          </p>
-        </div>
-      </div>
-    );
-  }
+  if (booting) return <BootScreen onDone={finishBoot} />;
 
-  // ── Main Terminal ──
   return (
-    <div className="flex h-screen bg-black text-obsidian-300 font-sans text-sm selection:bg-white selection:text-black overflow-hidden scan-overlay">
+    <div className="flex h-dvh bg-black text-obsidian-300 font-sans text-sm selection:bg-white selection:text-black overflow-hidden scan-overlay">
 
       {/* ═══ LEFT BLOCK: Collapsible Obsidian Index ═══ */}
       <aside
@@ -84,13 +77,16 @@ export default function Terminal() {
         {/* Header */}
         <div className="h-12 border-b border-obsidian-700 flex items-center justify-between px-3 shrink-0">
           {isExpanded && (
-            <h1 className="text-white font-bold tracking-[0.25em] text-[11px] uppercase font-mono">
-              CONSOLE
-            </h1>
+            <a
+              href="#/blog"
+              className="text-white font-bold tracking-[0.2em] text-[11px] uppercase font-mono whitespace-nowrap"
+            >
+              {SITE}
+            </a>
           )}
           <button
             onClick={() => setIsExpanded(!isExpanded)}
-            className="text-obsidian-500 hover:text-white transition-colors duration-200 focus:outline-none flex items-center justify-center w-6 h-6 bg-obsidian-900 border border-obsidian-700 hover:border-obsidian-500"
+            className="text-obsidian-500 hover:text-white transition-colors duration-200 focus:outline-none focus-visible:border-obsidian-400 flex items-center justify-center w-6 h-6 bg-obsidian-900 border border-obsidian-700 hover:border-obsidian-500"
             aria-label={isExpanded ? 'Collapse sidebar' : 'Expand sidebar'}
           >
             {isExpanded ? '«' : '»'}
@@ -99,37 +95,33 @@ export default function Terminal() {
 
         {/* Navigation */}
         <nav className="flex-1 py-3 flex flex-col gap-0.5 overflow-hidden">
-          {NAV_NODES.map((node, index) => (
-            <button
-              key={node.id}
-              id={`nav-${node.id.toLowerCase()}`}
-              onClick={() => setActiveNode(node.id)}
-              className={`w-full text-left flex items-center px-3 py-2.5 border-l-2 ${
-                activeNode === node.id
+          {SECTIONS.map((s, index) => (
+            <a
+              key={s.id}
+              href={`#/${s.id}`}
+              aria-label={s.title}
+              aria-current={section === s.id ? 'page' : undefined}
+              className={`w-full flex items-center px-3 py-2.5 border-l-2 ${
+                section === s.id
                   ? 'border-l-obsidian-400 bg-obsidian-900/80 text-white font-medium'
                   : 'border-l-transparent text-obsidian-500 hover:bg-obsidian-900/40 hover:text-obsidian-300'
-              } transition-all duration-200 uppercase tracking-wider focus:outline-none whitespace-nowrap`}
+              } transition-all duration-200 uppercase tracking-wider focus:outline-none focus-visible:text-white whitespace-nowrap`}
             >
-              <span className="text-[10px] font-mono mr-2.5 opacity-40 w-4 text-center">
-                {node.icon}
-              </span>
+              <span className="text-[10px] font-mono mr-2.5 opacity-40 w-4 text-center">{s.icon}</span>
               {isExpanded ? (
-                <span className="text-[11px] font-mono">{node.label}</span>
+                <span className="text-[11px] font-mono">{s.title}</span>
               ) : (
-                <span className="text-[10px] font-mono opacity-50">
-                  0{index + 1}
-                </span>
+                <span className="text-[10px] font-mono opacity-50">0{index + 1}</span>
               )}
-            </button>
+            </a>
           ))}
         </nav>
 
         {/* Footer */}
         {isExpanded && (
-          <div className="p-3 border-t border-obsidian-700 text-[9px] text-obsidian-500 tracking-wider font-mono space-y-1">
-            <p>SYNC: {data.generated_at || new Date().toISOString()}</p>
+          <div className="p-3 border-t border-obsidian-700 text-[9px] text-obsidian-500 tracking-wider font-mono space-y-1 whitespace-nowrap">
             <p>STATUS: <span className="text-emerald-600">OPERATIONAL</span></p>
-            <p>NODE: {activeNode}</p>
+            <p>NODE: {section.toUpperCase()}</p>
           </div>
         )}
       </aside>
@@ -137,31 +129,36 @@ export default function Terminal() {
       {/* ═══ RIGHT BLOCK: Main Viewport ═══ */}
       <main className="flex-1 flex flex-col relative bg-black min-w-0">
         {/* Header Bar */}
-        <header className="h-12 border-b border-obsidian-700 flex items-center justify-between px-6 shrink-0 z-10"
+        <header
+          className="h-12 border-b border-obsidian-700 flex items-center justify-between gap-4 px-4 sm:px-6 shrink-0 z-10"
           style={{ background: 'linear-gradient(90deg, #09090b, #050506)' }}
         >
-          <h2 className="text-white text-[11px] font-bold tracking-[0.2em] uppercase font-mono">
-            {activeNode.replace(/_/g, '.')}
-          </h2>
-          <div className="flex items-center gap-4 text-[9px] text-obsidian-500 font-mono tracking-wider">
-            <span>UTC {new Date().toISOString().slice(11, 19)}</span>
-            <span className="w-1.5 h-1.5 bg-emerald-600 rounded-full animate-pulse-slow" />
-          </div>
+          <p className="text-white text-[11px] font-bold tracking-[0.2em] uppercase font-mono truncate">
+            {[section, slug].filter(Boolean).join('/')}
+          </p>
+          <Clock />
         </header>
 
-        {/* Content Area */}
+        {/* Content Area: keyed by page so each one opens at the top */}
         <div
-          className="flex-1 p-6 lg:p-8 overflow-y-auto custom-scrollbar"
+          key={`${section}/${slug}`}
+          data-scroller
+          className="flex-1 p-4 sm:p-6 lg:p-8 overflow-y-auto custom-scrollbar"
           style={{
             background: 'radial-gradient(ellipse at top right, rgba(24, 24, 27, 0.15), #000000 60%)',
           }}
         >
-          <div className="max-w-6xl mx-auto animate-fade-in">
-            {activeNode === 'THREAT_INTEL'      && <ThreatMatrix data={data.threat_intel} />}
-            {activeNode === 'WORLD_MONITOR'     && <WorldMonitor data={data.world_monitor} />}
-            {activeNode === 'SYNDICATION'       && <SyndicationNode data={data.syndication} />}
-            {activeNode === 'SYNDICATE_JOURNAL' && <SyndicateJournal data={data.syndicate_journal} />}
-            {activeNode === 'MISINFORMATION_COLUMN'    && <MisinfoToilet data={data.misinfo_toilet} />}
+          <div className="max-w-6xl mx-auto">
+            {!found && <NotFound />}
+            {found && !entry && (
+              <EntryIndex
+                section={section}
+                title={current.title}
+                tagline={current.tagline}
+                entries={current.entries}
+              />
+            )}
+            {entry && <Article section={section} entry={entry} heading={heading} />}
           </div>
         </div>
       </main>
@@ -169,3 +166,27 @@ export default function Terminal() {
   );
 }
 
+function NotFound() {
+  return (
+    <p className="text-obsidian-500 text-[10px] uppercase tracking-[0.2em] font-mono text-center py-16">
+      &gt; 404: flushed.{' '}
+      <a href="#/blog" className="text-obsidian-300 hover:text-white underline underline-offset-4">
+        Back to the blog
+      </a>
+    </p>
+  );
+}
+
+function Clock() {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+  return (
+    <div className="flex items-center gap-4 text-[9px] text-obsidian-500 font-mono tracking-wider whitespace-nowrap">
+      <span>UTC {now.toISOString().slice(11, 19)}</span>
+      <span className="w-1.5 h-1.5 bg-emerald-600 rounded-full animate-pulse-slow" />
+    </div>
+  );
+}

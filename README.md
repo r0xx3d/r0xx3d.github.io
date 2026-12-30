@@ -1,18 +1,40 @@
-# React + Vite
+# Toilet of Babel
+
 There are no thoughts behind this, its literally just a toilet
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Red team and malware development blog, plus field notes. React + Vite, deployed
+to GitHub Pages on every push to `main`.
 
-Currently, two official plugins are available:
+## Adding a post or a note
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Drop a Markdown file into `src/content/blog/` or `src/content/notes/`. The file
+name becomes the link: `caro-kann.md` is served at `#/blog/caro-kann`.
 
-## React Compiler
+```markdown
+---
+title: Caro-Kann Process Injection
+summary: One or two lines for the list page.
+date: 2026-12-30
+tags: [maldev, process-injection]
+draft: true
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## First heading
 
-## Expanding the ESLint configuration
+Text, tables, lists, and fenced code blocks (c, cpp, x86asm, python, powershell...).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Caption](/img/caro-kann/example.png)
+```
 
+- Only `title` is required. With no text below it, the post is listed as "In progress".
+- `draft: true` shows the page in `npm run dev` and leaves it out of the live site.
+- Images go in `public/img/<post>/`.
+- Notes also take `group` (the heading they sit under), `order`, and `lang` (the
+  highlighting used for code blocks that don't name a language).
+
+## Running it
+
+```
+npm install
+npm run dev
+```

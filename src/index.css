@@ -246,3 +246,147 @@ body {
   overflow: hidden;
 }
 
+
+/* ═══════════════════════════════════════════════
+   Article Body: rendered markdown (posts + notes)
+   ═══════════════════════════════════════════════ */
+
+.article {
+  color: var(--color-obsidian-300);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.article > *:first-child { margin-top: 0; }
+.article p,
+.article ul,
+.article ol,
+.article blockquote { margin: 0 0 1rem; }
+
+.article h2,
+.article h3,
+.article h4 {
+  color: #ffffff;
+  font-weight: 600;
+  line-height: 1.35;
+  scroll-margin-top: 1rem;
+}
+.article h2 { font-size: 1.25rem; margin: 2.75rem 0 1rem; }
+.article h3 { font-size: 1rem; margin: 2rem 0 0.75rem; color: var(--color-obsidian-100); }
+.article h4 { font-size: 0.9375rem; margin: 1.5rem 0 0.5rem; color: var(--color-obsidian-200); }
+
+.article hr {
+  border: 0;
+  border-top: 1px solid var(--color-obsidian-800);
+  margin: 2.5rem 0;
+}
+.article hr + h2 { margin-top: 0; }
+
+.article strong { color: var(--color-obsidian-100); font-weight: 600; }
+
+.article a {
+  color: var(--color-obsidian-100);
+  text-decoration: underline;
+  text-decoration-color: var(--color-obsidian-600);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.article a:hover { color: #ffffff; text-decoration-color: currentColor; }
+
+.article ul { list-style: square; padding-left: 1.25rem; }
+.article ol { list-style: decimal; padding-left: 1.5rem; }
+.article li { margin: 0.3rem 0; }
+.article li::marker { color: var(--color-obsidian-500); }
+.article li:has(> input[type='checkbox']) { list-style: none; margin-left: -1.25rem; }
+.article li > input[type='checkbox'] {
+  appearance: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.55rem;
+  border: 1px solid var(--color-obsidian-500);
+}
+.article li > input[type='checkbox']:checked { background: var(--color-obsidian-300); }
+
+.article blockquote {
+  border-left: 2px solid var(--color-obsidian-600);
+  padding-left: 1rem;
+  color: var(--color-obsidian-400);
+}
+
+.article img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--color-obsidian-700);
+}
+
+/* Ligatures off: they draw -- and -> as single glyphs, which misreads in commands. */
+.article code { font-family: var(--font-mono); font-size: 0.8125rem; font-variant-ligatures: none; }
+.article :not(pre) > code {
+  background: var(--color-obsidian-800);
+  color: var(--color-obsidian-100);
+  padding: 0.1rem 0.35rem;
+}
+
+.code-block { position: relative; margin: 0 0 1.25rem; }
+.code-block pre {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  background: var(--color-obsidian-900);
+  border: 1px solid var(--color-obsidian-700);
+  border-left: 2px solid var(--color-obsidian-600);
+  color: var(--color-obsidian-200);
+  line-height: 1.6;
+}
+.copy-btn {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  padding: 0.15rem 0.5rem;
+  background: var(--color-obsidian-900);
+  border: 1px solid var(--color-obsidian-700);
+  color: var(--color-obsidian-400);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+.copy-btn:hover { color: #ffffff; border-color: var(--color-obsidian-500); }
+@media (hover: hover) {
+  .copy-btn { opacity: 0; }
+  .code-block:hover .copy-btn,
+  .copy-btn:focus-visible { opacity: 1; }
+}
+
+.table-wrap { overflow-x: auto; margin: 0 0 1.25rem; border: 1px solid var(--color-obsidian-700); }
+.article table { width: 100%; border-collapse: collapse; font-size: 0.8125rem; line-height: 1.5; }
+.article th,
+.article td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-obsidian-800);
+}
+.article tr:last-child td { border-bottom: 0; }
+.article th {
+  background: var(--color-obsidian-900);
+  color: var(--color-obsidian-400);
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Syntax highlighting */
+.hljs-comment, .hljs-quote { color: var(--color-obsidian-400); }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal, .hljs-meta { color: var(--color-domain-philosophy); }
+.hljs-string, .hljs-regexp { color: var(--color-domain-science); }
+.hljs-number, .hljs-symbol { color: var(--color-domain-anthropology); }
+.hljs-built_in, .hljs-type, .hljs-class { color: var(--color-domain-linguistics); }
+.hljs-variable, .hljs-template-variable, .hljs-params { color: var(--color-domain-history); }
+.hljs-title, .hljs-section { color: #ffffff; }
